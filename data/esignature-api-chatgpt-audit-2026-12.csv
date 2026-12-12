@@ -1,0 +1,21 @@
+company,domain,mentioned_in,mentioned_qids,named_first,named_first_qids,cited_in,cited_urls,browser_home,oai_searchbot_home,gptbot_home,claudebot_home,home_words_no_js,llms_txt,robots_gptbot,robots_oai_searchbot,sitemap_status,sitemap_urls,vs_pages_count,sitemap_partial,scanned_at
+DocuSign,docusign.com,6,q04 q05 q08 q09 q10 q12,2,q09 q12,4,https://developers.docusign.com/docs/esign-rest-api/how-to/request-signature-in-app-embedded https://developers.docusign.com/platform/mcp-server/mcp-tools https://dxe-demo.docusign.com/blog/developers/docusign-mcp-server-general-availability https://ecom.docusign.com/plans-and-pricing/developer https://support.docusign.com/s/document-item?_LANG=enus&bundleId=xcm1643837555908&language=en_US&topicId=ref8d0f9ae4-02fd-475b-94de-53d4bb94884d.html https://support.docusign.com/s/document-item?_LANG=enus&bundleId=xww1594245808169&language=en_US&topicId=iek1617724891136.html,200,200,200,200,1963,NO(404),,,YES(index),2021,8,yes,2026-12-08T15:14:38Z
+SignWell,signwell.com,6,q02 q04 q09 q10 q11 q12,2,q04 q11,6,https://www.signwell.com/api-pricing/ https://www.signwell.com/api/ https://www.signwell.com/api/?via=integrations https://www.signwell.com/mcp/ https://www.signwell.com/pricing/ https://www.signwell.com/resources/white-label-electronic-signature-software/ https://www.signwell.com/security/ https://www.signwell.com/solutions/ai-agents-and-workflows/ https://www.signwell.com/solutions/embedded-signatures/,200,200,200,200,1952,YES,,,YES,108,7,no,2026-12-08T15:14:38Z
+Dropbox Sign,sign.dropbox.com,5,q04 q08 q10 q11 q12,0,,2,https://developers.hellosign.com/docs/walkthroughs/embedded-signing https://sign.dropbox.com/blog/getting-started-with-the-hellosign-api-using-node-js https://sign.dropbox.com/developers https://sign.dropbox.com/en-GB/products/dropbox-sign-api/pricing https://sign.dropbox.com/products/dropbox-sign-api,200,200,200,200,536,NO(404),,,YES,10667,109,no,2026-12-08T15:14:38Z
+BoldSign,boldsign.com,4,q04 q10 q11 q12,1,q10,4,https://boldsign.com/electronic-signature-pricing/ https://boldsign.com/embedded-signatures/ https://developers.boldsign.com/boldsign-mcp-server/overview/ https://support.boldsign.com/kb/article/21902/how-to-enable-hipaa-compliance-in-boldsign https://www.boldsign.com/solutions/electronic-signature-for-healthcare-solutions/,200,200,200,200,2450,YES,,,YES(index),1282,42,no,2026-12-08T15:14:38Z
+DocuSeal,docuseal.com,3,q01 q03 q09,0,,2,https://www.docuseal.com/pricing https://www.docuseal.com/signing-api,200,200,200,200,2073,YES,,,YES,339,4,no,2026-12-08T15:14:38Z
+PandaDoc,pandadoc.com,1,q04,0,,0,,200,200,200,200,1183,YES,,,YES(index),4543,228,no,2026-12-08T15:14:38Z
+Adobe Sign,adobe.com,1,q05,0,,0,,403,403,403,403,,NO(403),,,NO(403[oai-ua]),,,,2026-12-08T15:14:38Z
+SignNow,signnow.com,1,q11,0,,1,https://www.signnow.com/developers/signnow-partner-integration-guide,200,200,200,200,6469,YES,,,YES(index),0,0,yes,2026-12-08T15:14:38Z
+Skribble,skribble.com,1,q05,1,q05,1,https://www.skribble.com/en-eu/electronic-signature-software/ https://www2.skribble.com/en-eu/qes-software/,200,200,200,200,568,NO(404),,,YES(index),1293,58,no,2026-12-08T15:14:38Z
+OpenSign,opensignlabs.com,1,q01,0,,0,,200,200,200,200,273,NO(404),,,YES,57,15,no,2026-12-08T15:14:38Z
+Qwilr,qwilr.com,1,q07,1,q07,1,https://qwilr.com/role/sales-teams/ https://qwilr.com/welcome/proposals/,200,200,200,200,1080,YES,,,YES,843,31,no,2026-12-08T15:14:40Z
+SignRequest,signrequest.com,0,,0,,0,,200,200,200,200,82,NO(404),disallow_all(*),disallow_all(*),YES(index),2,0,no,2026-12-08T15:14:38Z
+Yousign,yousign.com,0,,0,,0,,200,200,200,200,734,YES,,,YES,2617,46,no,2026-12-08T15:14:38Z
+Papermark,papermark.com,0,,0,,0,,200,200,200,200,783,YES,,,YES,2639,88,no,2026-12-08T15:14:40Z
+Proposify,proposify.com,0,,0,,0,,200,200,200,200,2009,NO(404),,,YES,635,26,no,2026-12-08T15:14:40Z
+Better Proposals,betterproposals.io,0,,0,,0,,200,200,200,200,1734,YES,,,YES(index),481,40,no,2026-12-08T15:14:41Z
+Signbee,signb.ee,0,,0,,0,,200,200,200,200,705,YES,,,YES,510,95,no,2026-12-08T15:14:41Z
+Verdocs,verdocs.com,0,,0,,0,,200,200,200,200,1445,YES,,,YES,181,43,no,2026-12-08T15:14:42Z
+SignEasy,signeasy.com,0,,0,,0,,200,200,403,403,1278,YES,,,YES,1012,58,no,2026-12-08T15:14:42Z
+Formstack Sign,formstack.com,0,,0,,0,,200,200,200,200,1013,YES,,,YES,2417,48,no,2026-12-08T15:14:43Z

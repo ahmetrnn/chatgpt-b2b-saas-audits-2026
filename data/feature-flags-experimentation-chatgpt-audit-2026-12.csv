@@ -1,0 +1,22 @@
+company,domain,mentioned_in,mentioned_qids,named_first,named_first_qids,cited_in,cited_urls,browser_home,oai_searchbot_home,gptbot_home,claudebot_home,home_words_no_js,llms_txt,robots_gptbot,robots_oai_searchbot,sitemap_status,sitemap_urls,vs_pages_count,sitemap_partial,scanned_at
+LaunchDarkly,launchdarkly.com,11,q02 q03 q04 q05 q06 q07 q08 q09 q10 q11 q12,4,q02 q05 q08 q11,5,https://launchdarkly.com/blog/managing-entitlements-in-launchdarkly/ https://launchdarkly.com/blog/what-to-expect-launchdarkly-sdks/ https://launchdarkly.com/docs/home/account/plans https://launchdarkly.com/pricing/ https://support.launchdarkly.com/hc/en-us/articles/13696020189339-How-to-improve-implementation-to-be-resilient-to-network-failures,200,200,200,200,1091,YES,,,YES(index),1741,35,yes,2026-12-08T16:19:55Z
+GrowthBook,growthbook.io,9,q01 q02 q03 q04 q06 q07 q10 q11 q12,2,q03 q12,2,https://www.growthbook.io//pricing https://www.growthbook.io/insights/best-warehouse-native-ab-testing-tools https://www.growthbook.io/insights/growthbook-vs-launchdarkly-vs-statsig https://www.growthbook.io/platform/warehouse-native,200,200,200,200,1831,YES,,,YES,964,104,no,2026-12-08T16:19:55Z
+Statsig,statsig.com,7,q02 q03 q05 q07 q10 q11 q12,1,q07,2,https://docs.statsig.com/integrations/vercel https://statsig.com/blog/openai-acquisition https://statsig.com/pricing,200,200,200,200,1930,NO(404),,,YES,300,8,no,2026-12-08T16:19:55Z
+Flagsmith,flagsmith.com,7,q01 q02 q04 q06 q08 q10 q12,0,,3,https://www.flagsmith.com/industries/b2b-feature-flags https://www.flagsmith.com/pricing https://www.flagsmith.com/self-hosted,200,200,200,200,1591,YES,,,YES,406,26,no,2026-12-08T16:19:55Z
+Unleash,getunleash.io,7,q01 q02 q04 q05 q06 q08 q12,2,q01 q04,1,https://docs.getunleash.io/privacy-and-compliance/compliance-overview https://docs.getunleash.io/privacy-and-compliance/soc2 https://www.getunleash.io/self-hosted-feature-flags,200,200,200,200,1942,YES,,,YES,489,26,no,2026-12-08T16:19:55Z
+PostHog,posthog.com,5,q02 q05 q06 q08 q12,1,q06,2,https://posthog.com/docs/billing/what-you-pay-for-per-feature-flag https://posthog.com/feature-flags https://posthog.com/pricing,200,200,200,200,1593,YES,,,YES(index),5087,123,no,2026-12-08T16:19:55Z
+ConfigCat,configcat.com,5,q02 q05 q06 q10 q12,1,q10,2,https://configcat.com/architecture/ https://configcat.com/docs/advanced/caching/ https://configcat.com/docs/sdk-reference/ios/ https://configcat.com/docs/sdk-reference/kotlin/ https://configcat.com/pricing/,200,200,200,200,3482,NO(404),,,YES,79,3,no,2026-12-08T16:19:55Z
+DevCycle,devcycle.com,2,q02 q12,0,,0,,200,200,200,200,1230,YES,,,YES(index),40,2,no,2026-12-08T16:19:55Z
+Harness FME (Split),harness.io,2,q02 q03,0,,1,https://www.harness.io/products/feature-management-experimentation/warehouse-native-experimentation,200,200,200,200,1412,YES,,,YES,2425,107,no,2026-12-08T16:19:55Z
+FeatBit,featbit.co,2,q01 q02,0,,0,,200,200,200,200,1946,YES,,,YES,361,42,no,2026-12-08T16:19:58Z
+Optimizely,optimizely.com,1,q02,0,,0,,200,200,200,200,690,YES,,,YES(index),4778,81,no,2026-12-08T16:19:55Z
+Amplitude Experiment,amplitude.com,1,q11,0,,1,https://www.amplitude.com/blog/amplitude-and-statsig-partnership,200,200,200,200,1003,YES,,,YES(index),5316,168,yes,2026-12-08T16:19:57Z
+Eppo (Datadog),geteppo.com,1,q03,0,,1,https://docs.datadoghq.com/experiments/ https://docs.datadoghq.com/experiments/guide/connecting_a_data_warehouse/,200,200,200,200,792,NO(404),,,YES,321,23,no,2026-12-08T16:19:57Z
+Reflag,reflag.com,1,q02,0,,0,,200,200,200,200,479,YES,,,YES,250,9,no,2026-12-08T16:19:57Z
+Tggl,tggl.io,1,q02,0,,0,,200,200,200,200,989,NO(404),,,YES(index),288,21,no,2026-12-08T16:19:58Z
+Flipt,flipt.io,1,q02,0,,0,,200,200,200,200,1186,NO(404),,,YES,2,0,no,2026-12-08T16:19:58Z
+"Wingify (VWO, AB Tasty)",wingify.com,0,,0,,0,,200,200,200,200,2485,YES,,,YES(index),2715,98,yes,2026-12-08T16:19:55Z
+Kameleoon,kameleoon.com,0,,0,,0,,200,200,200,200,2075,YES,,,YES,2214,32,no,2026-12-08T16:19:55Z
+CloudBees Feature Management,cloudbees.com,0,,0,,0,,200,200,200,200,1346,YES,,,YES,1835,26,no,2026-12-08T16:19:57Z
+Quonfig (formerly Prefab),quonfig.com,0,,0,,0,,200,200,200,200,1293,YES,,,YES,69,7,no,2026-12-08T16:19:57Z
+Varify.io,varify.io,0,,0,,0,,200,200,200,200,2417,YES,,,YES,1960,203,no,2026-12-08T16:19:59Z

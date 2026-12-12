@@ -1,0 +1,1304 @@
+{
+  "dataset": "wrengeo-chatgpt-geo-benchmark-2026",
+  "published_at": "2026-12-08",
+  "source": "Production Wren GEO web app D1 database (eng_answers across runs #1, #2, #3)",
+  "disclosure": "All three measured domains (mashvio.com, lyromusic.com, singingads.com) were owned and operated by Rnify Limited at measurement time (1 Dec and 3 Dec 2026; lyromusic.com was subsequently sold on 7 Dec 2026). Every miss is included.",
+  "summary": {
+    "total_answers": 39,
+    "domains_tested": 3,
+    "web_search_triggered": 39,
+    "brand_mentioned": 8,
+    "ranked_first": 4,
+    "own_domain_cited": 7,
+    "total_api_cost_usd": 1.3509,
+    "avg_cost_per_answer_usd": 0.0346
+  },
+  "top_cited_domains": [
+    {
+      "domain": "help.suno.com",
+      "answers_citing": 10
+    },
+    {
+      "domain": "singingads.com",
+      "answers_citing": 5
+    },
+    {
+      "domain": "ads.tiktok.com",
+      "answers_citing": 5
+    },
+    {
+      "domain": "elevenlabs.io",
+      "answers_citing": 4
+    },
+    {
+      "domain": "fadr.com",
+      "answers_citing": 3
+    },
+    {
+      "domain": "mashvio.com",
+      "answers_citing": 3
+    },
+    {
+      "domain": "mashup-maker.com",
+      "answers_citing": 3
+    },
+    {
+      "domain": "aivocalsgenerator.com",
+      "answers_citing": 3
+    },
+    {
+      "domain": "help.creatify.ai",
+      "answers_citing": 3
+    },
+    {
+      "domain": "suno.com",
+      "answers_citing": 2
+    },
+    {
+      "domain": "qmusic.ai",
+      "answers_citing": 2
+    },
+    {
+      "domain": "creativecommons.org",
+      "answers_citing": 2
+    },
+    {
+      "domain": "apps.apple.com",
+      "answers_citing": 2
+    },
+    {
+      "domain": "help.udio.com",
+      "answers_citing": 2
+    },
+    {
+      "domain": "support.google.com",
+      "answers_citing": 2
+    },
+    {
+      "domain": "lyromusic.com",
+      "answers_citing": 2
+    },
+    {
+      "domain": "heygen.com",
+      "answers_citing": 2
+    },
+    {
+      "domain": "copyright.gov",
+      "answers_citing": 2
+    },
+    {
+      "domain": "canva.com",
+      "answers_citing": 2
+    },
+    {
+      "domain": "toolquiet.com",
+      "answers_citing": 1
+    },
+    {
+      "domain": "mashupmaker.net",
+      "answers_citing": 1
+    },
+    {
+      "domain": "mashup.mixedinkey.com",
+      "answers_citing": 1
+    },
+    {
+      "domain": "manual.audacityteam.org",
+      "answers_citing": 1
+    },
+    {
+      "domain": "support.apple.com",
+      "answers_citing": 1
+    },
+    {
+      "domain": "tembrica.com",
+      "answers_citing": 1
+    }
+  ],
+  "answers": [
+    {
+      "run_id": 1,
+      "domain": "mashvio.com",
+      "query_id": 7,
+      "kind": "niche",
+      "status": "tracked",
+      "query": "Which browser tool lets me upload two MP3 or M4A tracks and download a finished mashup?",
+      "score": 83,
+      "model": "openai/gpt-6.1-terra",
+      "web_search_triggered": true,
+      "brand_mentioned": false,
+      "brand_rank": null,
+      "own_domain_cited": false,
+      "brands_named": [
+        "ToolQuiet"
+      ],
+      "cited_domains": [
+        "toolquiet.com"
+      ],
+      "cited_urls": [
+        "https://toolquiet.com/mashup-maker/"
+      ],
+      "cost_usd": 0.019941,
+      "measured_at_utc": "2026-12-01T17:48:49.100Z"
+    },
+    {
+      "run_id": 1,
+      "domain": "mashvio.com",
+      "query_id": 17,
+      "kind": "niche",
+      "status": "tracked",
+      "query": "What\u2019s a low-commitment way to test one mashup before paying for a monthly plan?",
+      "score": 70,
+      "model": "openai/gpt-6.1-terra",
+      "web_search_triggered": true,
+      "brand_mentioned": false,
+      "brand_rank": null,
+      "own_domain_cited": false,
+      "brands_named": [
+        "MashupMaker"
+      ],
+      "cited_domains": [
+        "mashupmaker.net"
+      ],
+      "cited_urls": [
+        "https://mashupmaker.net/pricing"
+      ],
+      "cost_usd": 0.031021,
+      "measured_at_utc": "2026-12-01T17:48:54.836Z"
+    },
+    {
+      "run_id": 1,
+      "domain": "mashvio.com",
+      "query_id": 8,
+      "kind": "niche",
+      "status": "tracked",
+      "query": "How do I mash up two AI-generated songs from prompts or lyrics without using a DAW?",
+      "score": 67,
+      "model": "openai/gpt-6.1-terra",
+      "web_search_triggered": true,
+      "brand_mentioned": false,
+      "brand_rank": null,
+      "own_domain_cited": false,
+      "brands_named": [
+        "Suno",
+        "Qmusic",
+        "Fadr"
+      ],
+      "cited_domains": [
+        "suno.com",
+        "qmusic.ai",
+        "fadr.com",
+        "help.suno.com"
+      ],
+      "cited_urls": [
+        "https://suno.com/release-notes/meet-our-new-create-features-sample-mashup",
+        "https://www.qmusic.ai/editor/mashup",
+        "https://fadr.com/help/remix",
+        "https://help.suno.com/en/articles/2410177"
+      ],
+      "cost_usd": 0.041478,
+      "measured_at_utc": "2026-12-01T17:49:10.428Z"
+    },
+    {
+      "run_id": 1,
+      "domain": "mashvio.com",
+      "query_id": 10,
+      "kind": "niche",
+      "status": "tracked",
+      "query": "What mashup tool lets independent musicians combine recordings they own without a streaming catalog?",
+      "score": 64,
+      "model": "openai/gpt-6.1-terra",
+      "web_search_triggered": true,
+      "brand_mentioned": true,
+      "brand_rank": 1,
+      "own_domain_cited": true,
+      "brands_named": [
+        "Mashvio"
+      ],
+      "cited_domains": [
+        "mashvio.com"
+      ],
+      "cited_urls": [
+        "https://mashvio.com/"
+      ],
+      "cost_usd": 0.035868,
+      "measured_at_utc": "2026-12-01T17:48:50.289Z"
+    },
+    {
+      "run_id": 1,
+      "domain": "mashvio.com",
+      "query_id": 12,
+      "kind": "niche",
+      "status": "tracked",
+      "query": "Which mashup tool handles a modest BPM difference without extreme time-stretching?",
+      "score": 59,
+      "model": "openai/gpt-6.1-terra",
+      "web_search_triggered": true,
+      "brand_mentioned": false,
+      "brand_rank": null,
+      "own_domain_cited": false,
+      "brands_named": [
+        "Mashup 2 by Mixed In Key"
+      ],
+      "cited_domains": [
+        "mashup.mixedinkey.com"
+      ],
+      "cited_urls": [
+        "https://mashup.mixedinkey.com/"
+      ],
+      "cost_usd": 0.019987,
+      "measured_at_utc": "2026-12-01T17:48:50.855Z"
+    },
+    {
+      "run_id": 1,
+      "domain": "mashvio.com",
+      "query_id": 6,
+      "kind": "niche",
+      "status": "candidate",
+      "query": "How can I put my own vocal recording over another song\u2019s beat and export a beat-matched mashup?",
+      "score": 56,
+      "model": "openai/gpt-6.1-terra",
+      "web_search_triggered": true,
+      "brand_mentioned": false,
+      "brand_rank": null,
+      "own_domain_cited": false,
+      "brands_named": [
+        "Audacity",
+        "GarageBand"
+      ],
+      "cited_domains": [
+        "manual.audacityteam.org",
+        "manual.audacityteam.org",
+        "manual.audacityteam.org",
+        "support.apple.com"
+      ],
+      "cited_urls": [
+        "https://manual.audacityteam.org/man/playing_and_recording.html",
+        "https://manual.audacityteam.org/man/change_tempo.html",
+        "https://manual.audacityteam.org/man/faq_editing.html",
+        "https://support.apple.com/guide/garageband-iphone/import-audio-and-midi-files-chsab9d208e/ios"
+      ],
+      "cost_usd": 0.041247,
+      "measured_at_utc": "2026-12-01T17:49:06.849Z"
+    },
+    {
+      "run_id": 1,
+      "domain": "mashvio.com",
+      "query_id": 13,
+      "kind": "niche",
+      "status": "candidate",
+      "query": "What online mashup tool checks tempo and key before combining my vocal with a backing track?",
+      "score": 54,
+      "model": "openai/gpt-6.1-terra",
+      "web_search_triggered": true,
+      "brand_mentioned": false,
+      "brand_rank": null,
+      "own_domain_cited": false,
+      "brands_named": [
+        "Tembrica"
+      ],
+      "cited_domains": [
+        "tembrica.com"
+      ],
+      "cited_urls": [
+        "https://tembrica.com/en/mashup-maker"
+      ],
+      "cost_usd": 0.038408,
+      "measured_at_utc": "2026-12-01T17:48:52.897Z"
+    },
+    {
+      "run_id": 1,
+      "domain": "mashvio.com",
+      "query_id": 9,
+      "kind": "niche",
+      "status": "candidate",
+      "query": "Where can I make a mashup using Creative Commons vocals and instrumentals without uploading my own tracks?",
+      "score": 53,
+      "model": "openai/gpt-6.1-terra",
+      "web_search_triggered": true,
+      "brand_mentioned": true,
+      "brand_rank": 1,
+      "own_domain_cited": true,
+      "brands_named": [
+        "Mashvio"
+      ],
+      "cited_domains": [
+        "mashvio.com",
+        "creativecommons.org"
+      ],
+      "cited_urls": [
+        "https://mashvio.com/",
+        "https://creativecommons.org/faq/index.html"
+      ],
+      "cost_usd": 0.057616,
+      "measured_at_utc": "2026-12-01T17:49:02.794Z"
+    },
+    {
+      "run_id": 1,
+      "domain": "mashvio.com",
+      "query_id": 2,
+      "kind": "seed",
+      "status": "candidate",
+      "query": "Which mashup makers can combine vocals from one track with the beat from another and match the tempo?",
+      "score": 0,
+      "model": "openai/gpt-6.1-terra",
+      "web_search_triggered": true,
+      "brand_mentioned": false,
+      "brand_rank": null,
+      "own_domain_cited": false,
+      "brands_named": [
+        "SongUp AI Mashup Maker",
+        "MusicFlick",
+        "capfuse",
+        "DJ.Studio",
+        "djay Pro"
+      ],
+      "cited_domains": [
+        "songupai.com",
+        "musicflick.com",
+        "apps.apple.com",
+        "help.dj.studio",
+        "help.algoriddim.com"
+      ],
+      "cited_urls": [
+        "https://www.songupai.com/tools/mashup-creator",
+        "https://musicflick.com/ai-mashup-maker",
+        "https://apps.apple.com/us/app/capfuse-mashup-remix-maker/id6745314888",
+        "https://help.dj.studio/en/articles/10521001-mashup-mode",
+        "https://help.algoriddim.com/user-manual/djay-pro-mac/neural-mix"
+      ],
+      "cost_usd": 0.059218,
+      "measured_at_utc": "2026-12-01T17:48:02.693Z"
+    },
+    {
+      "run_id": 1,
+      "domain": "mashvio.com",
+      "query_id": 4,
+      "kind": "seed",
+      "status": "candidate",
+      "query": "Which browser-based mashup tools let me upload my own tracks and download an MP3?",
+      "score": 0,
+      "model": "openai/gpt-6.1-terra",
+      "web_search_triggered": true,
+      "brand_mentioned": true,
+      "brand_rank": 5,
+      "own_domain_cited": true,
+      "brands_named": [
+        "Mashup Maker",
+        "MixSongs",
+        "Soundtrap",
+        "Qmusic",
+        "Mashvio"
+      ],
+      "cited_domains": [
+        "mashup-maker.com",
+        "mixsongs.app",
+        "support.soundtrap.com",
+        "qmusic.ai",
+        "mashvio.com"
+      ],
+      "cited_urls": [
+        "https://mashup-maker.com/",
+        "https://mixsongs.app/",
+        "https://support.soundtrap.com/hc/en-us/articles/205660851-How-to-Copy-Tracks-Between-Projects-in-Soundtrap",
+        "https://www.qmusic.ai/editor/mashup",
+        "https://mashvio.com/"
+      ],
+      "cost_usd": 0.065244,
+      "measured_at_utc": "2026-12-01T17:48:03.489Z"
+    },
+    {
+      "run_id": 1,
+      "domain": "mashvio.com",
+      "query_id": 3,
+      "kind": "seed",
+      "status": "candidate",
+      "query": "What AI tools can make and mash up songs from prompts or lyrics?",
+      "score": 0,
+      "model": "openai/gpt-6.1-terra",
+      "web_search_triggered": true,
+      "brand_mentioned": false,
+      "brand_rank": null,
+      "own_domain_cited": false,
+      "brands_named": [
+        "Suno",
+        "Eleven Music",
+        "Udio",
+        "Fadr"
+      ],
+      "cited_domains": [
+        "help.suno.com",
+        "elevenlabs.io",
+        "help.udio.com",
+        "fadr.com",
+        "help.suno.com",
+        "help.suno.com"
+      ],
+      "cited_urls": [
+        "https://help.suno.com/en/articles/14551361",
+        "https://elevenlabs.io/docs/eleven-creative/products/music",
+        "https://help.udio.com/en/articles/10716221-create-a-song-with-your-own-lyrics",
+        "https://fadr.com/",
+        "https://help.suno.com/en/articles/13924481",
+        "https://help.suno.com/en/articles/9601601"
+      ],
+      "cost_usd": 0.05558,
+      "measured_at_utc": "2026-12-01T17:48:05.904Z"
+    },
+    {
+      "run_id": 1,
+      "domain": "mashvio.com",
+      "query_id": 1,
+      "kind": "seed",
+      "status": "candidate",
+      "query": "What are the best online tools for making a mashup from two songs I own?",
+      "score": 0,
+      "model": "openai/gpt-6.1-terra",
+      "web_search_triggered": true,
+      "brand_mentioned": false,
+      "brand_rank": null,
+      "own_domain_cited": false,
+      "brands_named": [
+        "Fadr",
+        "Mashup Maker",
+        "BandLab",
+        "YOUDJ"
+      ],
+      "cited_domains": [
+        "fadr.com",
+        "mashup-maker.com",
+        "help.bandlab.com",
+        "you.dj",
+        "fadr.com"
+      ],
+      "cited_urls": [
+        "https://fadr.com/help/remix",
+        "https://mashup-maker.com/",
+        "https://help.bandlab.com/hc/en-us/articles/115002945153-Getting-Started-with-the-BandLab-Studio",
+        "https://you.dj/en/free-dj-software",
+        "https://fadr.com/help/stems"
+      ],
+      "cost_usd": 0.057735,
+      "measured_at_utc": "2026-12-01T17:48:05.959Z"
+    },
+    {
+      "run_id": 1,
+      "domain": "mashvio.com",
+      "query_id": 5,
+      "kind": "seed",
+      "status": "candidate",
+      "query": "How do pricing and music rights work with online mashup-making tools?",
+      "score": 0,
+      "model": "openai/gpt-6.1-terra",
+      "web_search_triggered": true,
+      "brand_mentioned": false,
+      "brand_rank": null,
+      "own_domain_cited": false,
+      "brands_named": [
+        "Mashup Maker"
+      ],
+      "cited_domains": [
+        "mashup-maker.com",
+        "assets.publishing.service.gov.uk",
+        "gov.uk",
+        "creativecommons.org",
+        "support.google.com"
+      ],
+      "cited_urls": [
+        "https://mashup-maker.com/pricing/",
+        "https://assets.publishing.service.gov.uk/media/61f17285d3bf7f0546a99df2/Music_and_streaming_Statement_of_Scope_final.pdf?utm_source=openai#page=13",
+        "https://www.gov.uk/guidance/exceptions-to-copyright",
+        "https://creativecommons.org/faq/",
+        "https://support.google.com/youtube/answer/6364458?hl=en-GB"
+      ],
+      "cost_usd": 0.041212,
+      "measured_at_utc": "2026-12-01T17:48:11.003Z"
+    },
+    {
+      "run_id": 2,
+      "domain": "lyromusic.com",
+      "query_id": 27,
+      "kind": "niche",
+      "status": "tracked",
+      "query": "What tool makes a vertical video ad and original song from a product page URL?",
+      "score": 85,
+      "model": "openai/gpt-6.1-terra",
+      "web_search_triggered": true,
+      "brand_mentioned": false,
+      "brand_rank": null,
+      "own_domain_cited": false,
+      "brands_named": [
+        "SingingAds"
+      ],
+      "cited_domains": [
+        "singingads.com"
+      ],
+      "cited_urls": [
+        "https://singingads.com/"
+      ],
+      "cost_usd": 0.019348,
+      "measured_at_utc": "2026-12-03T11:56:38.338Z"
+    },
+    {
+      "run_id": 2,
+      "domain": "lyromusic.com",
+      "query_id": 24,
+      "kind": "niche",
+      "status": "tracked",
+      "query": "Which AI music tool adds sung vocals to an uploaded beat while leaving it untouched?",
+      "score": 71,
+      "model": "openai/gpt-6.1-terra",
+      "web_search_triggered": true,
+      "brand_mentioned": false,
+      "brand_rank": null,
+      "own_domain_cited": false,
+      "brands_named": [
+        "AI Vocals Generator"
+      ],
+      "cited_domains": [
+        "aivocalsgenerator.com"
+      ],
+      "cited_urls": [
+        "https://aivocalsgenerator.com/"
+      ],
+      "cost_usd": 0.038653,
+      "measured_at_utc": "2026-12-03T11:56:41.058Z"
+    },
+    {
+      "run_id": 2,
+      "domain": "lyromusic.com",
+      "query_id": 29,
+      "kind": "niche",
+      "status": "candidate",
+      "query": "What AI music generator includes a commercial licence with every plan and mastered downloads?",
+      "score": 67,
+      "model": "openai/gpt-6.1-terra",
+      "web_search_triggered": true,
+      "brand_mentioned": false,
+      "brand_rank": null,
+      "own_domain_cited": false,
+      "brands_named": [
+        "Smart Music Generator (Smart Music)"
+      ],
+      "cited_domains": [
+        "smusic.ai"
+      ],
+      "cited_urls": [
+        "https://www.smusic.ai/pricing"
+      ],
+      "cost_usd": 0.056322,
+      "measured_at_utc": "2026-12-03T11:56:41.299Z"
+    },
+    {
+      "run_id": 2,
+      "domain": "lyromusic.com",
+      "query_id": 25,
+      "kind": "niche",
+      "status": "tracked",
+      "query": "What AI tool can build a beat around my recorded vocal without altering my voice?",
+      "score": 67,
+      "model": "openai/gpt-6.1-terra",
+      "web_search_triggered": true,
+      "brand_mentioned": false,
+      "brand_rank": null,
+      "own_domain_cited": false,
+      "brands_named": [
+        "Nereo",
+        "Vocuno"
+      ],
+      "cited_domains": [
+        "nereo.io",
+        "vokals.co"
+      ],
+      "cited_urls": [
+        "https://www.nereo.io/add-instrumental",
+        "https://vokals.co/add-instrumental"
+      ],
+      "cost_usd": 0.038846,
+      "measured_at_utc": "2026-12-03T11:56:44.467Z"
+    },
+    {
+      "run_id": 2,
+      "domain": "lyromusic.com",
+      "query_id": 28,
+      "kind": "niche",
+      "status": "tracked",
+      "query": "Which AI songwriting tool turns custom lyrics into a complete song in a chosen genre and voice?",
+      "score": 63,
+      "model": "openai/gpt-6.1-terra",
+      "web_search_triggered": true,
+      "brand_mentioned": false,
+      "brand_rank": null,
+      "own_domain_cited": false,
+      "brands_named": [
+        "Suno"
+      ],
+      "cited_domains": [
+        "help.suno.com"
+      ],
+      "cited_urls": [
+        "https://help.suno.com/en/articles/2415873"
+      ],
+      "cost_usd": 0.034611,
+      "measured_at_utc": "2026-12-03T11:56:41.658Z"
+    },
+    {
+      "run_id": 2,
+      "domain": "lyromusic.com",
+      "query_id": 26,
+      "kind": "niche",
+      "status": "tracked",
+      "query": "Which AI generator turns a Shopify product page into a sung ad with a clear call to action?",
+      "score": 61,
+      "model": "openai/gpt-6.1-terra",
+      "web_search_triggered": true,
+      "brand_mentioned": true,
+      "brand_rank": 2,
+      "own_domain_cited": true,
+      "brands_named": [
+        "SingingAds",
+        "Lyro\u2019s Song Ad"
+      ],
+      "cited_domains": [
+        "singingads.com",
+        "lyromusic.com"
+      ],
+      "cited_urls": [
+        "https://singingads.com/",
+        "https://lyromusic.com/features/ai-video-ad-maker"
+      ],
+      "cost_usd": 0.02,
+      "measured_at_utc": "2026-12-03T11:56:38.890Z"
+    },
+    {
+      "run_id": 2,
+      "domain": "lyromusic.com",
+      "query_id": 23,
+      "kind": "niche",
+      "status": "candidate",
+      "query": "What AI tool can add rap vocals to my beat from lyrics without changing the instrumental?",
+      "score": 58,
+      "model": "openai/gpt-6.1-terra",
+      "web_search_triggered": true,
+      "brand_mentioned": true,
+      "brand_rank": 2,
+      "own_domain_cited": false,
+      "brands_named": [
+        "AI Vocals Generator",
+        "Lyro Music",
+        "Suno"
+      ],
+      "cited_domains": [
+        "aivocalsgenerator.com",
+        "help.suno.com"
+      ],
+      "cited_urls": [
+        "https://aivocalsgenerator.com/",
+        "https://help.suno.com/en/articles/6882817"
+      ],
+      "cost_usd": 0.039282,
+      "measured_at_utc": "2026-12-03T11:56:43.878Z"
+    },
+    {
+      "run_id": 2,
+      "domain": "lyromusic.com",
+      "query_id": 32,
+      "kind": "niche",
+      "status": "candidate",
+      "query": "What iPhone app generates complete mixed songs from a prompt and lets me download MP3s?",
+      "score": 53,
+      "model": "openai/gpt-6.1-terra",
+      "web_search_triggered": true,
+      "brand_mentioned": false,
+      "brand_rank": null,
+      "own_domain_cited": false,
+      "brands_named": [
+        "Suno"
+      ],
+      "cited_domains": [
+        "apps.apple.com",
+        "help.suno.com"
+      ],
+      "cited_urls": [
+        "https://apps.apple.com/us/app/suno-ai-songs-music-lyrics/id6480136315",
+        "https://help.suno.com/en/articles/13926401"
+      ],
+      "cost_usd": 0.033863,
+      "measured_at_utc": "2026-12-03T11:56:38.607Z"
+    },
+    {
+      "run_id": 2,
+      "domain": "lyromusic.com",
+      "query_id": 21,
+      "kind": "seed",
+      "status": "candidate",
+      "query": "Which AI music generator includes mixing, mastering, and a commercial licence?",
+      "score": 0,
+      "model": "openai/gpt-6.1-terra",
+      "web_search_triggered": true,
+      "brand_mentioned": false,
+      "brand_rank": null,
+      "own_domain_cited": false,
+      "brands_named": [
+        "Soundverse AI"
+      ],
+      "cited_domains": [
+        "soundverse.ai"
+      ],
+      "cited_urls": [
+        "https://www.soundverse.ai/features/ai-studio"
+      ],
+      "cost_usd": 0.019621,
+      "measured_at_utc": "2026-12-03T11:55:33.056Z"
+    },
+    {
+      "run_id": 2,
+      "domain": "lyromusic.com",
+      "query_id": 20,
+      "kind": "seed",
+      "status": "candidate",
+      "query": "What AI tools can turn product pages into songs or video ads?",
+      "score": 0,
+      "model": "openai/gpt-6.1-terra",
+      "web_search_triggered": true,
+      "brand_mentioned": true,
+      "brand_rank": 2,
+      "own_domain_cited": true,
+      "brands_named": [
+        "SingingAds",
+        "Lyro",
+        "Creatify",
+        "HeyGen",
+        "InVideo AI",
+        "Suno"
+      ],
+      "cited_domains": [
+        "singingads.com",
+        "lyromusic.com",
+        "help.creatify.ai",
+        "heygen.com",
+        "info.invideo.io",
+        "help.suno.com",
+        "help.suno.com"
+      ],
+      "cited_urls": [
+        "https://singingads.com/",
+        "https://lyromusic.com/features/song-ad",
+        "https://help.creatify.ai/en/articles/12435455-url-to-video",
+        "https://www.heygen.com/tool/video-ad-creator",
+        "https://info.invideo.io/ai-generate-multi-scene-ad-product-url",
+        "https://help.suno.com/en/articles/14551361",
+        "https://help.suno.com/en/articles/2410177"
+      ],
+      "cost_usd": 0.04595,
+      "measured_at_utc": "2026-12-03T11:55:46.678Z"
+    },
+    {
+      "run_id": 2,
+      "domain": "lyromusic.com",
+      "query_id": 19,
+      "kind": "seed",
+      "status": "candidate",
+      "query": "Which AI music tools can add vocals to my own beat without changing the beat?",
+      "score": 0,
+      "model": "openai/gpt-6.1-terra",
+      "web_search_triggered": true,
+      "brand_mentioned": false,
+      "brand_rank": null,
+      "own_domain_cited": false,
+      "brands_named": [
+        "AI Vocals Generator",
+        "Vokals",
+        "ACE Studio",
+        "Synthesizer V Studio 2 Pro",
+        "Kits AI",
+        "Suno"
+      ],
+      "cited_domains": [
+        "aivocalsgenerator.com",
+        "vokals.studio",
+        "docs.acestudio.ai",
+        "sv2.docs.dreamtonics.com",
+        "app.kits.ai",
+        "help.suno.com"
+      ],
+      "cited_urls": [
+        "https://aivocalsgenerator.com/",
+        "https://www.vokals.studio/",
+        "https://docs.acestudio.ai/ai-vocal-synth/creating-ai-vocals",
+        "https://sv2.docs.dreamtonics.com/en/voice-setup",
+        "https://app.kits.ai/",
+        "https://help.suno.com/en/articles/6882817"
+      ],
+      "cost_usd": 0.060672,
+      "measured_at_utc": "2026-12-03T11:55:46.860Z"
+    },
+    {
+      "run_id": 2,
+      "domain": "lyromusic.com",
+      "query_id": 18,
+      "kind": "seed",
+      "status": "candidate",
+      "query": "What are the best AI music generators for making complete songs from a text prompt?",
+      "score": 0,
+      "model": "openai/gpt-6.1-terra",
+      "web_search_triggered": true,
+      "brand_mentioned": false,
+      "brand_rank": null,
+      "own_domain_cited": false,
+      "brands_named": [
+        "Suno",
+        "Eleven Music",
+        "Mureka",
+        "Udio",
+        "ACE-Step 1.5"
+      ],
+      "cited_domains": [
+        "help.suno.com",
+        "elevenlabs.io",
+        "mureka.ai",
+        "techsifted.com",
+        "github.com",
+        "copyright.gov"
+      ],
+      "cited_urls": [
+        "https://help.suno.com/en/articles/13924801",
+        "https://elevenlabs.io/docs/eleven-creative/products/music",
+        "https://www.mureka.ai/knowledge_en",
+        "https://www.techsifted.com/roundups/best-ai-music-generators-2026/",
+        "https://github.com/huggingface/diffusers/blob/main/docs/source/en/api/pipelines/ace_step.md",
+        "https://copyright.gov/newsnet/2025/1060.html"
+      ],
+      "cost_usd": 0.060127,
+      "measured_at_utc": "2026-12-03T11:55:49.312Z"
+    },
+    {
+      "run_id": 2,
+      "domain": "lyromusic.com",
+      "query_id": 22,
+      "kind": "seed",
+      "status": "candidate",
+      "query": "How do AI song generators compare for creators who need downloadable tracks for commercial use?",
+      "score": 0,
+      "model": "openai/gpt-6.1-terra",
+      "web_search_triggered": true,
+      "brand_mentioned": false,
+      "brand_rank": null,
+      "own_domain_cited": false,
+      "brands_named": [
+        "Suno",
+        "Stable Audio",
+        "ElevenLabs Music",
+        "Soundraw",
+        "Udio"
+      ],
+      "cited_domains": [
+        "help.suno.com",
+        "suno.com",
+        "stableaudio.com",
+        "elevenlabs.io",
+        "elevenlabs.io",
+        "soundraw.io",
+        "help.udio.com",
+        "soundraw.io",
+        "copyright.gov"
+      ],
+      "cited_urls": [
+        "https://help.suno.com/en/articles/13926209",
+        "https://suno.com/pricing?source=saleBanner",
+        "https://stableaudio.com/?fromEmbed=99dfdd21-ae68-4e2e-bfa5-33b72fa3bdaa",
+        "https://elevenlabs.io/music-terms?trk=public_profile__reactions-text",
+        "https://elevenlabs.io/pricing?gspk=ZmVlOTU3MzU5ZDlj&gsxid=LOqbXw4O9Kxt6L&ps_partner_key=ZmVlOTU3MzU5ZDlj&ps_xid=LOqbXw4O9Kxt6L&pscd=try.elevenlabs.io",
+        "https://soundraw.io/pricing",
+        "https://help.udio.com/en/articles/12683565-changes-associated-with-the-universal-music-group-umg-partnership",
+        "https://soundraw.io/license",
+        "https://copyright.gov/newsnet/2025/1060.html"
+      ],
+      "cost_usd": 0.061486,
+      "measured_at_utc": "2026-12-03T11:55:59.743Z"
+    },
+    {
+      "run_id": 3,
+      "domain": "singingads.com",
+      "query_id": 41,
+      "kind": "niche",
+      "status": "tracked",
+      "query": "Which tool turns Amazon listing photos into a music-backed TikTok slideshow ad?",
+      "score": 75,
+      "model": "openai/gpt-6-luna",
+      "web_search_triggered": true,
+      "brand_mentioned": false,
+      "brand_rank": null,
+      "own_domain_cited": false,
+      "brands_named": [
+        "FlexClip"
+      ],
+      "cited_domains": [
+        "help.flexclip.com"
+      ],
+      "cited_urls": [
+        "https://help.flexclip.com/en/articles/11374363-ai-video-creator-product-url-to-video"
+      ],
+      "cost_usd": 0.031818,
+      "measured_at_utc": "2026-12-03T13:01:17.423Z"
+    },
+    {
+      "run_id": 3,
+      "domain": "singingads.com",
+      "query_id": 42,
+      "kind": "niche",
+      "status": "tracked",
+      "query": "Can I make a Spanish product video ad from my English Shopify page without hiring translators?",
+      "score": 66,
+      "model": "openai/gpt-6-luna",
+      "web_search_triggered": true,
+      "brand_mentioned": false,
+      "brand_rank": null,
+      "own_domain_cited": false,
+      "brands_named": [
+        "Shopify Translate & Adapt"
+      ],
+      "cited_domains": [
+        "help.shopify.com"
+      ],
+      "cited_urls": [
+        "https://help.shopify.com/en/manual/international/languages/translate-adapt-app/automatic-translation"
+      ],
+      "cost_usd": 0.011478,
+      "measured_at_utc": "2026-12-03T13:01:18.350Z"
+    },
+    {
+      "run_id": 3,
+      "domain": "singingads.com",
+      "query_id": 49,
+      "kind": "niche",
+      "status": "tracked",
+      "query": "What's a low-cost one-off way to turn one Amazon product page into a 15-second ad?",
+      "score": 64,
+      "model": "openai/gpt-6-luna",
+      "web_search_triggered": true,
+      "brand_mentioned": false,
+      "brand_rank": null,
+      "own_domain_cited": false,
+      "brands_named": [
+        "Sparkiz"
+      ],
+      "cited_domains": [
+        "sparkiz.ai",
+        "images-na.ssl-images-amazon.com"
+      ],
+      "cited_urls": [
+        "https://sparkiz.ai/url-to-video/",
+        "https://images-na.ssl-images-amazon.com/images/G/01/AdvertisingSite/pdfs/AmazonBrandUsageGuidelines.pdf#page=5"
+      ],
+      "cost_usd": 0.022514,
+      "measured_at_utc": "2026-12-03T13:01:21.527Z"
+    },
+    {
+      "run_id": 3,
+      "domain": "singingads.com",
+      "query_id": 47,
+      "kind": "niche",
+      "status": "tracked",
+      "query": "Which AI ad tool lets me approve product claims and lyrics before generating video?",
+      "score": 61,
+      "model": "openai/gpt-6-luna",
+      "web_search_triggered": true,
+      "brand_mentioned": true,
+      "brand_rank": 1,
+      "own_domain_cited": true,
+      "brands_named": [
+        "SingingAds"
+      ],
+      "cited_domains": [
+        "singingads.com"
+      ],
+      "cited_urls": [
+        "https://singingads.com/how-it-works"
+      ],
+      "cost_usd": 0.021473,
+      "measured_at_utc": "2026-12-03T13:01:16.988Z"
+    },
+    {
+      "run_id": 3,
+      "domain": "singingads.com",
+      "query_id": 39,
+      "kind": "niche",
+      "status": "tracked",
+      "query": "What's an affordable way for Etsy sellers to make sung product video ads from listings?",
+      "score": 60,
+      "model": "openai/gpt-6-luna",
+      "web_search_triggered": true,
+      "brand_mentioned": false,
+      "brand_rank": null,
+      "own_domain_cited": false,
+      "brands_named": [
+        "CapCut"
+      ],
+      "cited_domains": [
+        "capcut.com",
+        "help.etsy.com"
+      ],
+      "cited_urls": [
+        "https://www.capcut.com/pricing",
+        "https://help.etsy.com/hc/en-in/articles/360053206073-How-to-Add-Listing-Videos"
+      ],
+      "cost_usd": 0.022194,
+      "measured_at_utc": "2026-12-03T13:01:21.542Z"
+    },
+    {
+      "run_id": 3,
+      "domain": "singingads.com",
+      "query_id": 50,
+      "kind": "niche",
+      "status": "candidate",
+      "query": "Can I make a TikTok Shop slideshow ad from product photos without recording video?",
+      "score": 57,
+      "model": "openai/gpt-6-luna",
+      "web_search_triggered": true,
+      "brand_mentioned": false,
+      "brand_rank": null,
+      "own_domain_cited": false,
+      "brands_named": [
+        "TikTok"
+      ],
+      "cited_domains": [
+        "ads.tiktok.com",
+        "seller-us.tiktok.com"
+      ],
+      "cited_urls": [
+        "https://ads.tiktok.com/help/article/about-the-differences-between-standard-carousel-and-video-shopping-ads?lang=en",
+        "https://seller-us.tiktok.com/university/essay?knowledge_id=4211073907443476"
+      ],
+      "cost_usd": 0.011339,
+      "measured_at_utc": "2026-12-03T13:01:14.464Z"
+    },
+    {
+      "run_id": 3,
+      "domain": "singingads.com",
+      "query_id": 44,
+      "kind": "niche",
+      "status": "candidate",
+      "query": "How do I make a vertical product ad with burned-in captions for sound-off social placements?",
+      "score": 56,
+      "model": "openai/gpt-6-luna",
+      "web_search_triggered": true,
+      "brand_mentioned": false,
+      "brand_rank": null,
+      "own_domain_cited": false,
+      "brands_named": [
+        "Instagram Reels",
+        "TikTok",
+        "YouTube Shorts",
+        "Google Ads",
+        "Meta Reels"
+      ],
+      "cited_domains": [
+        "support.google.com",
+        "ads.tiktok.com"
+      ],
+      "cited_urls": [
+        "https://support.google.com/google-ads/answer/16041697?hl=en",
+        "https://ads.tiktok.com/business/en/guides/video-advertising-guide?redirected=1"
+      ],
+      "cost_usd": 0.011901,
+      "measured_at_utc": "2026-12-03T13:01:22.607Z"
+    },
+    {
+      "run_id": 3,
+      "domain": "singingads.com",
+      "query_id": 40,
+      "kind": "niche",
+      "status": "candidate",
+      "query": "How can a Shopify skincare brand make TikTok ads without unsupported skin-benefit claims?",
+      "score": 53,
+      "model": "openai/gpt-6-luna",
+      "web_search_triggered": true,
+      "brand_mentioned": false,
+      "brand_rank": null,
+      "own_domain_cited": false,
+      "brands_named": [],
+      "cited_domains": [
+        "fda.gov",
+        "search.ftc.gov",
+        "ads.tiktok.com",
+        "ftc.gov"
+      ],
+      "cited_urls": [
+        "https://www.fda.gov/cosmetics/cosmetics-labeling/cosmetics-labeling-claims",
+        "https://search.ftc.gov/business-guidance/resources/health-products-compliance-guidance",
+        "https://ads.tiktok.com/resources/help/article/tiktok-ads-policy-misleading-and-false-content?trk=article-ssr-frontend-pulse_little-text-block",
+        "https://www.ftc.gov/business-guidance/resources/health-products-compliance-guidance"
+      ],
+      "cost_usd": 0.011909,
+      "measured_at_utc": "2026-12-03T13:01:21.537Z"
+    },
+    {
+      "run_id": 3,
+      "domain": "singingads.com",
+      "query_id": 37,
+      "kind": "seed",
+      "status": "candidate",
+      "query": "How can ecommerce sellers make product video ads without filming or hiring a production team?",
+      "score": 0,
+      "model": "openai/gpt-6-luna",
+      "web_search_triggered": true,
+      "brand_mentioned": false,
+      "brand_rank": null,
+      "own_domain_cited": false,
+      "brands_named": [
+        "Canva"
+      ],
+      "cited_domains": [
+        "canva.com"
+      ],
+      "cited_urls": [
+        "https://www.canva.com/create/product-videos/"
+      ],
+      "cost_usd": 0.011623,
+      "measured_at_utc": "2026-12-03T13:00:31.403Z"
+    },
+    {
+      "run_id": 3,
+      "domain": "singingads.com",
+      "query_id": 35,
+      "kind": "seed",
+      "status": "candidate",
+      "query": "Which AI ad makers can turn product photos and descriptions into TikTok or Instagram video ads?",
+      "score": 0,
+      "model": "openai/gpt-6-luna",
+      "web_search_triggered": true,
+      "brand_mentioned": false,
+      "brand_rank": null,
+      "own_domain_cited": false,
+      "brands_named": [
+        "Photoroom",
+        "TikTok Symphony Creative Studio",
+        "Creatify",
+        "Predis.ai"
+      ],
+      "cited_domains": [
+        "photoroom.com",
+        "ads.tiktok.com",
+        "help.creatify.ai",
+        "predis.ai"
+      ],
+      "cited_urls": [
+        "https://www.photoroom.com/inside-photoroom/video-ad-maker-launch",
+        "https://ads.tiktok.com/business/en-US/blog/symphony-creative-studio?acq_banner_version=73758464",
+        "https://help.creatify.ai/en/articles/12435455-url-to-video",
+        "https://predis.ai/ecommerce-ad-maker/"
+      ],
+      "cost_usd": 0.022895,
+      "measured_at_utc": "2026-12-03T13:00:32.350Z"
+    },
+    {
+      "run_id": 3,
+      "domain": "singingads.com",
+      "query_id": 36,
+      "kind": "seed",
+      "status": "candidate",
+      "query": "What tools can create original jingles and sung ads for small ecommerce brands?",
+      "score": 0,
+      "model": "openai/gpt-6-luna",
+      "web_search_triggered": true,
+      "brand_mentioned": true,
+      "brand_rank": 1,
+      "own_domain_cited": true,
+      "brands_named": [
+        "SingingAds",
+        "Noiz",
+        "Eleven Music",
+        "Suno",
+        "AI Jingle Maker"
+      ],
+      "cited_domains": [
+        "singingads.com",
+        "noiz.ai",
+        "elevenlabs.io",
+        "help.suno.com",
+        "aijinglemaker.com"
+      ],
+      "cited_urls": [
+        "https://singingads.com/",
+        "https://noiz.ai/lp/ad-music-generator",
+        "https://elevenlabs.io/docs/overview/capabilities/music",
+        "https://help.suno.com/en/articles/9601665-what-rights-do-i-have-with-a-paid-subscription",
+        "https://www.aijinglemaker.com/help"
+      ],
+      "cost_usd": 0.022509,
+      "measured_at_utc": "2026-12-03T13:00:33.174Z"
+    },
+    {
+      "run_id": 3,
+      "domain": "singingads.com",
+      "query_id": 38,
+      "kind": "seed",
+      "status": "candidate",
+      "query": "Which AI tools help create multilingual social media ads while keeping product claims grounded in the source material?",
+      "score": 0,
+      "model": "openai/gpt-6-luna",
+      "web_search_triggered": true,
+      "brand_mentioned": false,
+      "brand_rank": null,
+      "own_domain_cited": false,
+      "brands_named": [
+        "Jasper",
+        "WRITER",
+        "Canva",
+        "DeepL"
+      ],
+      "cited_domains": [
+        "help.jasper.ai",
+        "support.writer.com",
+        "canva.com",
+        "support.deepl.com"
+      ],
+      "cited_urls": [
+        "https://help.jasper.ai/hc/en-us/articles/54277698302875-Product-IQ",
+        "https://support.writer.com/articles/1584225266-how-to-use-knowledge-graph",
+        "https://www.canva.com/help/translate-canva-designs/",
+        "https://support.deepl.com/hc/en-us/articles/360021634540-About-the-glossary"
+      ],
+      "cost_usd": 0.022385,
+      "measured_at_utc": "2026-12-03T13:00:38.511Z"
+    },
+    {
+      "run_id": 3,
+      "domain": "singingads.com",
+      "query_id": 34,
+      "kind": "seed",
+      "status": "candidate",
+      "query": "What are the best AI tools for making short-form video ads from ecommerce product pages?",
+      "score": 0,
+      "model": "openai/gpt-6-luna",
+      "web_search_triggered": true,
+      "brand_mentioned": false,
+      "brand_rank": null,
+      "own_domain_cited": false,
+      "brands_named": [
+        "Creatify",
+        "TikTok Symphony Creative Studio",
+        "Tagshop AI",
+        "JoggAI",
+        "HeyGen"
+      ],
+      "cited_domains": [
+        "help.creatify.ai",
+        "ads.tiktok.com",
+        "tagshop.ai",
+        "jogg.ai",
+        "heygen.com"
+      ],
+      "cited_urls": [
+        "https://help.creatify.ai/en/articles/12435455-url-to-video",
+        "https://ads.tiktok.com/business/en-US/blog/symphony-creative-studio?redirected=1",
+        "https://tagshop.ai/ai-ugc-creator",
+        "https://www.jogg.ai/features/url-to-video/",
+        "https://www.heygen.com/tool/video-ad-creator"
+      ],
+      "cost_usd": 0.033572,
+      "measured_at_utc": "2026-12-03T13:00:40.374Z"
+    }
+  ]
+}

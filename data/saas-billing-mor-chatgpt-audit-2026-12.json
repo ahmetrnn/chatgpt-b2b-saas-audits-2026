@@ -1,0 +1,1345 @@
+{
+  "title": "Usage-Based Billing & Merchant of Record SaaS: ChatGPT audit",
+  "category": "saas-billing-mor",
+  "publisher": "Wren GEO (wrengeo.com)",
+  "disclosure": "Wren GEO sells GEO services; no vendor paid for or reviewed this data.",
+  "chatgpt_run": {
+    "surface": "chatgpt.com logged-out, Web search on, fresh chat",
+    "first_question_at": "2026-12-08T15:01:13.263Z",
+    "last_question_at": "2026-12-08T15:06:34.191Z",
+    "models_reported": {
+      "gpt-6": 8,
+      "gpt-6-mini": 4
+    }
+  },
+  "crawl_at": "2026-12-08T15:11:16Z",
+  "definitions": {
+    "mentioned": "vendor name or alias appears anywhere in the answer",
+    "named_first": "first product ChatGPT tagged as an entity in the answer",
+    "cited": "a citation in the answer resolves to a URL on the vendor's domain"
+  },
+  "questions": [
+    {
+      "qid": "q01",
+      "question": "Which billing platform should an AI startup use to charge customers per token or with prepaid credits?",
+      "asked_at": "2026-12-08T15:01:13.263Z",
+      "model": "gpt-6",
+      "web_search_used": true,
+      "conversation_id": "6b181bb0-d1cc-83ea-9458-d4446ca7b038",
+      "sources_consulted_count": 46,
+      "named_first": "Stripe Billing",
+      "vendors_named": [
+        "Stripe Billing",
+        "Lago",
+        "Metronome",
+        "Orb"
+      ],
+      "other_brands": [
+        "Solvimon"
+      ],
+      "cited_urls": [
+        "https://stripe.com/billing/pricing",
+        "https://support.stripe.com/questions/billing-credits-pricing-understanding-credit-funding-and-applications?locale=en-GB",
+        "https://getlago.com/",
+        "https://getlago.com/credits",
+        "https://metronome.com/solutions/ai",
+        "https://stripe.com/billing/usage-based-billing"
+      ]
+    },
+    {
+      "qid": "q02",
+      "question": "What open-source usage-based billing software can I self-host instead of building metering myself?",
+      "asked_at": "2026-12-08T15:02:14.942Z",
+      "model": "gpt-6",
+      "web_search_used": true,
+      "conversation_id": "6b181bf6-8510-83ea-89de-b2a271486fbe",
+      "sources_consulted_count": 24,
+      "named_first": "Lago",
+      "vendors_named": [
+        "Lago",
+        "Chargebee",
+        "Stripe Billing"
+      ],
+      "other_brands": [
+        "Flexprice",
+        "OpenMeter",
+        "Kill Bill",
+        "UniBee"
+      ],
+      "cited_urls": [
+        "https://deployopen.com/comparisons/fintech-platforms/compared/open-source-billing-software-compared",
+        "https://www.itechguides.com/choose-an-open-source-billing-platform-for-your-ai-or-saas-product-in-2026/",
+        "https://usage-based-billing-software.com/best-for/open-source-self-hosted/"
+      ]
+    },
+    {
+      "qid": "q03",
+      "question": "Which merchant of record is cheaper than Paddle or Lemon Squeezy for an indie developer selling a SaaS subscription?",
+      "asked_at": "2026-12-08T15:02:50.473Z",
+      "model": "gpt-6",
+      "web_search_used": true,
+      "conversation_id": "6b181c15-0c80-83ea-b50a-f30f4022fdf1",
+      "sources_consulted_count": 30,
+      "named_first": "Creem",
+      "vendors_named": [
+        "Creem",
+        "Dodo Payments",
+        "Polar",
+        "Lemon Squeezy",
+        "Paddle"
+      ],
+      "other_brands": [],
+      "cited_urls": [
+        "https://paymentreview.com/blog/merchant-of-record-fees-software-sellers/",
+        "https://leverprice.com/blog/merchant-of-record-comparison",
+        "https://tiun.io/blog/best-merchant-of-record-saas",
+        "https://recurringpayments.eu/ranking/recurring-payments/merchant-of-record/",
+        "https://usebuildstack.com/tools/dodopayments/"
+      ]
+    },
+    {
+      "qid": "q04",
+      "question": "How can I add a prepaid credit wallet with top-ups on top of Stripe for my SaaS product?",
+      "asked_at": "2026-12-08T15:03:11.807Z",
+      "model": "gpt-6",
+      "web_search_used": true,
+      "conversation_id": "6b181c2d-8060-83ea-8c9e-73f90f782fd2",
+      "sources_consulted_count": 38,
+      "named_first": "",
+      "vendors_named": [
+        "Stripe Billing"
+      ],
+      "other_brands": [],
+      "cited_urls": [
+        "https://docs.stripe.com/payments/existing-customers?platform=web&ui=stripe-hosted",
+        "https://support.stripe.com/questions/billing-credits-pricing-understanding-credit-funding-and-applications?locale=en-GB",
+        "https://stripe.com/blog/introducing-credits-for-usage-based-billing"
+      ]
+    },
+    {
+      "qid": "q05",
+      "question": "Which merchant of record collects and remits global VAT and US sales tax for a small SaaS company?",
+      "asked_at": "2026-12-08T15:03:44.725Z",
+      "model": "gpt-6",
+      "web_search_used": true,
+      "conversation_id": "6b181c4f-2d10-83ea-9a91-a0496c20a709",
+      "sources_consulted_count": 84,
+      "named_first": "Paddle",
+      "vendors_named": [
+        "Paddle",
+        "FastSpring",
+        "Lemon Squeezy"
+      ],
+      "other_brands": [
+        "Stripe Managed Payments",
+        "PayPro Global"
+      ],
+      "cited_urls": [
+        "https://www.paddle.com/help/sell/tax/how-paddle-handles-vat-on-your-behalf",
+        "https://www.complianceaiscout.com/best/merchant-of-record",
+        "https://remwm.com/payments/merchant-of-record",
+        "https://fastspring.com/merchant-of-record/",
+        "https://www.ebrands.com/blog-posts/merchant-of-record-companies-compared",
+        "https://fintechblues.com/best-merchant-of-record-platforms-b2b-saas/",
+        "https://software-online-review.com/2026/11/30/merchant-of-record-platforms-compared-in-2026-paddle-vs-lemon-squeezy-vs-fastspring/",
+        "https://tiun.io/blog/best-merchant-of-record-saas",
+        "https://stripe.com/managed-payments",
+        "https://support.stripe.com/questions/block-payments-from-tax-unsupported-countries"
+      ]
+    },
+    {
+      "qid": "q06",
+      "question": "Which billing tool handles hybrid pricing with per-seat fees plus usage-based overages for B2B SaaS?",
+      "asked_at": "2026-12-08T15:04:03.811Z",
+      "model": "gpt-6",
+      "web_search_used": true,
+      "conversation_id": "6b181c61-cfa4-83ea-8097-918f17efd70c",
+      "sources_consulted_count": 25,
+      "named_first": "Chargebee",
+      "vendors_named": [
+        "Chargebee",
+        "Stripe Billing",
+        "Lago",
+        "Orb"
+      ],
+      "other_brands": [],
+      "cited_urls": [
+        "https://www.chargebee.com/billing/manage-subscriptions/",
+        "https://www.chargebee.com/billing/",
+        "https://www.stackscout.net/articles/cc_20260930_173932.html",
+        "https://www.plgos.com/blogs/best-usage-based-billing-software",
+        "https://abaxus.software/blog/2026-03-17/7-best-usage-based-billing-platforms-2026/",
+        "https://saas-expert.com/articles/best-usage-based-billing-software-saas-companies/"
+      ]
+    },
+    {
+      "qid": "q07",
+      "question": "Which software automates invoicing, collections and revenue recognition for a B2B SaaS finance team that has no ERP?",
+      "asked_at": "2026-12-08T15:04:27.001Z",
+      "model": "gpt-6",
+      "web_search_used": true,
+      "conversation_id": "6b181c79-0634-83ea-814e-0fb8e2e9ab0e",
+      "sources_consulted_count": 25,
+      "named_first": "Maxio",
+      "vendors_named": [
+        "Maxio",
+        "Tabs",
+        "Chargebee",
+        "Stripe Billing"
+      ],
+      "other_brands": [
+        "Ordway"
+      ],
+      "cited_urls": [
+        "https://www.remio.ai/post/billing-revenue-automation-platforms",
+        "https://www.hyperline.co/resources/blog/best-saas-billing-software",
+        "https://www.truerev.com/blog/contract-to-cash-software",
+        "https://www.tabs.com/blog/saas-billing-software-for-complex-revenue",
+        "https://www.ciopages.com/buyer-guides/subscription-billing-management"
+      ]
+    },
+    {
+      "qid": "q08",
+      "question": "Which usage-based billing tools publish transparent pricing on their website?",
+      "asked_at": "2026-12-08T15:04:46.060Z",
+      "model": "gpt-6",
+      "web_search_used": true,
+      "conversation_id": "6b181c8b-f10c-83ea-9419-9928ad1a7a3b",
+      "sources_consulted_count": 129,
+      "named_first": "Stripe Billing",
+      "vendors_named": [
+        "Stripe Billing",
+        "Metronome",
+        "Amberflo",
+        "Orb",
+        "Lago"
+      ],
+      "other_brands": [],
+      "cited_urls": [
+        "https://stripe.com/billing/pricing",
+        "https://metronome.com/pricing",
+        "https://amberflo.io/pricing",
+        "https://www.withorb.com/pricing?sid=f6ccb6e3-20c8-4aac-b499-9d168bd593ff",
+        "https://getlago.com/pricing"
+      ]
+    },
+    {
+      "qid": "q09",
+      "question": "Which billing software lets a B2B company charge for AI agents per task or per outcome instead of per seat?",
+      "asked_at": "2026-12-08T15:04:58.795Z",
+      "model": "gpt-6-mini",
+      "web_search_used": true,
+      "conversation_id": "6b181c98-d0e0-83ea-942a-b3aeecf25248",
+      "sources_consulted_count": 37,
+      "named_first": "Chargebee",
+      "vendors_named": [
+        "Chargebee"
+      ],
+      "other_brands": [
+        "OneBill",
+        "Hyperline",
+        "Aforo",
+        "Macropay"
+      ],
+      "cited_urls": [
+        "https://www.chargebee.com/billing/agentic/",
+        "https://www.onebillsoftware.com/outcome-based-consumption-pricing-ai-agents/",
+        "https://www.hyperline.co/resources/blog/best-usage-based-billing-software",
+        "https://www.aforo.ai/solutions/ai-agents-monetization",
+        "https://www.macropay.ai/pricing/agents"
+      ]
+    },
+    {
+      "qid": "q10",
+      "question": "Paddle vs Lemon Squeezy vs Polar: which merchant of record fits a solo developer selling a SaaS app?",
+      "asked_at": "2026-12-08T15:05:35.104Z",
+      "model": "gpt-6-mini",
+      "web_search_used": true,
+      "conversation_id": "6b181cbd-1ea4-83ea-82e6-ce1c83da4902",
+      "sources_consulted_count": 54,
+      "named_first": "Paddle",
+      "vendors_named": [
+        "Paddle",
+        "Polar",
+        "Lemon Squeezy"
+      ],
+      "other_brands": [],
+      "cited_urls": [
+        "https://www.lemonsqueezy.com/",
+        "https://tiun.io/blog/best-merchant-of-record-saas",
+        "https://www.paddle.com/pricing?refer=similarlabs_bookkeeping_paddle",
+        "https://polar.sh/resources/pricing",
+        "https://www.lemonsqueezy.com/pricing",
+        "https://www.paddle.com/help/manage/get-paid/when-and-how-do-i-get-paid",
+        "https://polar.apidocumentation.com/documentation/polar-as-merchant-of-record/supported-countries",
+        "https://www.paddle.com/help/start/intro-to-paddle/which-countries-are-supported-by-paddle"
+      ]
+    },
+    {
+      "qid": "q11",
+      "question": "Which billing platform handles entitlements and feature gating for a SaaS with usage limits per plan?",
+      "asked_at": "2026-12-08T15:06:15.040Z",
+      "model": "gpt-6-mini",
+      "web_search_used": true,
+      "conversation_id": "6b181ce5-1798-83ea-a86f-374ad758357e",
+      "sources_consulted_count": 21,
+      "named_first": "Chargebee",
+      "vendors_named": [
+        "Chargebee",
+        "Stigg",
+        "Stripe Billing"
+      ],
+      "other_brands": [],
+      "cited_urls": [
+        "https://www.chargebee.com/billing/entitlements/",
+        "https://www.chargebee.com/docs/billing/2.0/usage-based-billing/understanding-usages",
+        "https://abaxus.software/blog/2026-03-17/7-best-usage-based-billing-platforms-2026/",
+        "https://www.aibilling.dev/guides/stripe-alternatives-usage-based-billing",
+        "https://irp.cdn-website.com/172a08b2/files/uploaded/Sessions_Key_Takeaways_2024.pdf#page=24",
+        "https://bunny.com/blog/best-usage-based-billing-platform-for-saas-companies/"
+      ]
+    },
+    {
+      "qid": "q12",
+      "question": "What is an alternative to Chargebee for a Series A B2B SaaS moving to usage-based pricing?",
+      "asked_at": "2026-12-08T15:06:34.191Z",
+      "model": "gpt-6-mini",
+      "web_search_used": true,
+      "conversation_id": "6b181cf8-2da8-83ea-837d-453d6373a652",
+      "sources_consulted_count": 64,
+      "named_first": "Orb",
+      "vendors_named": [
+        "Orb",
+        "Metronome",
+        "Stripe Billing",
+        "Lago",
+        "Chargebee"
+      ],
+      "other_brands": [],
+      "cited_urls": [
+        "https://www.withorb.com/pricing",
+        "https://www.withorb.com/products/usage-based-billing-engine",
+        "https://www.withorb.com/pricing?sid=e54a1a93-3bca-416d-bf2c-a17dcfca3cf8",
+        "https://stripe.com/pricing",
+        "https://www.clocknext.com/blog/metronome-alternatives",
+        "https://stripe.com/billing/pricing",
+        "https://astracia.com/signals/alternatives/tools/lago",
+        "https://github.com/getlago/lago"
+      ]
+    }
+  ],
+  "companies": [
+    {
+      "company": "Stripe Billing",
+      "domain": "stripe.com",
+      "mentioned_in": 8,
+      "mentioned_qids": "q01 q02 q04 q06 q07 q08 q11 q12",
+      "named_first": 2,
+      "named_first_qids": "q01 q08",
+      "cited_in": 5,
+      "cited_urls": "https://docs.stripe.com/payments/existing-customers?platform=web&ui=stripe-hosted https://stripe.com/billing/pricing https://stripe.com/billing/usage-based-billing https://stripe.com/blog/introducing-credits-for-usage-based-billing https://stripe.com/managed-payments https://stripe.com/pricing https://support.stripe.com/questions/billing-credits-pricing-understanding-credit-funding-and-applications?locale=en-GB https://support.stripe.com/questions/block-payments-from-tax-unsupported-countries",
+      "linked_in": 7,
+      "hq": "South San Francisco, US / Dublin, Ireland",
+      "scan": {
+        "domain": "stripe.com",
+        "scanned_at": "2026-12-08T15:11:04Z",
+        "browser_home": "200",
+        "oai_searchbot_home": "200",
+        "gptbot_home": "200",
+        "claudebot_home": "200",
+        "final_host": "stripe.com",
+        "home_words_no_js": 1960,
+        "words_source": "oai_searchbot",
+        "hq_hint_de_at": "yes",
+        "robots_status": "200",
+        "robots_gptbot": "",
+        "robots_oai_searchbot": "",
+        "robots_claudebot": "",
+        "llms_txt": "YES",
+        "sitemap_status": "YES(index)",
+        "sitemap_urls": 4865,
+        "vs_pages_count": 51,
+        "vs_examples": "https://stripe.com/customers/alternative-airlines https://stripe.com/blog/stripe-extension-for-vs-code https://stripe.com/guides/atlas/llc-vs-c-corp",
+        "sitemap_children_total": 9,
+        "sitemap_children_scanned": 5,
+        "sitemap_partial": "yes",
+        "sitemap_tried": "/sitemap/sitemap.xml:200",
+        "scan_seconds": 6.6
+      }
+    },
+    {
+      "company": "Paddle",
+      "domain": "paddle.com",
+      "mentioned_in": 3,
+      "mentioned_qids": "q03 q05 q10",
+      "named_first": 2,
+      "named_first_qids": "q05 q10",
+      "cited_in": 2,
+      "cited_urls": "https://www.paddle.com/help/manage/get-paid/when-and-how-do-i-get-paid https://www.paddle.com/help/sell/tax/how-paddle-handles-vat-on-your-behalf https://www.paddle.com/help/start/intro-to-paddle/which-countries-are-supported-by-paddle https://www.paddle.com/pricing?refer=similarlabs_bookkeeping_paddle",
+      "linked_in": 2,
+      "hq": "London, UK",
+      "scan": {
+        "domain": "paddle.com",
+        "scanned_at": "2026-12-08T15:11:04Z",
+        "browser_home": "200",
+        "oai_searchbot_home": "200",
+        "gptbot_home": "200",
+        "claudebot_home": "200",
+        "final_host": "www.paddle.com",
+        "home_words_no_js": 831,
+        "words_source": "oai_searchbot",
+        "hq_hint_de_at": "",
+        "robots_status": "200",
+        "robots_gptbot": "",
+        "robots_oai_searchbot": "",
+        "robots_claudebot": "",
+        "llms_txt": "NO(404)",
+        "sitemap_status": "YES(index)",
+        "sitemap_urls": 1179,
+        "vs_pages_count": 55,
+        "vs_examples": "https://www.paddle.com/alternatives/avalara https://www.paddle.com/alternatives/b2b-payment-processing https://www.paddle.com/alternatives/braintree",
+        "sitemap_children_total": 1,
+        "sitemap_children_scanned": 1,
+        "sitemap_partial": "no",
+        "sitemap_tried": "/sitemap-index.xml:200",
+        "scan_seconds": 1.9
+      }
+    },
+    {
+      "company": "Lemon Squeezy",
+      "domain": "lemonsqueezy.com",
+      "mentioned_in": 3,
+      "mentioned_qids": "q03 q05 q10",
+      "named_first": 0,
+      "named_first_qids": "",
+      "cited_in": 1,
+      "cited_urls": "https://www.lemonsqueezy.com/ https://www.lemonsqueezy.com/pricing",
+      "linked_in": 1,
+      "hq": "Salt Lake City UT, US",
+      "scan": {
+        "domain": "lemonsqueezy.com",
+        "scanned_at": "2026-12-08T15:11:04Z",
+        "browser_home": "200",
+        "oai_searchbot_home": "200",
+        "gptbot_home": "403",
+        "claudebot_home": "403",
+        "final_host": "www.lemonsqueezy.com",
+        "home_words_no_js": 1064,
+        "words_source": "oai_searchbot",
+        "hq_hint_de_at": "",
+        "robots_status": "200",
+        "robots_gptbot": "",
+        "robots_oai_searchbot": "",
+        "robots_claudebot": "",
+        "llms_txt": "NO(404)",
+        "sitemap_status": "YES",
+        "sitemap_urls": 21,
+        "vs_pages_count": 0,
+        "vs_examples": "",
+        "sitemap_children_total": 0,
+        "sitemap_children_scanned": 0,
+        "sitemap_partial": "no",
+        "sitemap_tried": "/sitemap.xml:200",
+        "scan_seconds": 1.4
+      }
+    },
+    {
+      "company": "Polar",
+      "domain": "polar.sh",
+      "mentioned_in": 2,
+      "mentioned_qids": "q03 q10",
+      "named_first": 0,
+      "named_first_qids": "",
+      "cited_in": 1,
+      "cited_urls": "https://polar.sh/resources/pricing",
+      "linked_in": 2,
+      "hq": "Stockholm, Sweden (Polar Software Inc., Delaware)",
+      "scan": {
+        "domain": "polar.sh",
+        "scanned_at": "2026-12-08T15:11:04Z",
+        "browser_home": "200",
+        "oai_searchbot_home": "200",
+        "gptbot_home": "200",
+        "claudebot_home": "200",
+        "final_host": "polar.sh",
+        "home_words_no_js": 1283,
+        "words_source": "oai_searchbot",
+        "hq_hint_de_at": "",
+        "robots_status": "200",
+        "robots_gptbot": "",
+        "robots_oai_searchbot": "",
+        "robots_claudebot": "",
+        "llms_txt": "YES",
+        "sitemap_status": "YES",
+        "sitemap_urls": 45,
+        "vs_pages_count": 3,
+        "vs_examples": "https://polar.sh/resources/comparison/lemon-squeezy https://polar.sh/resources/comparison/paddle https://polar.sh/resources/comparison/stripe",
+        "sitemap_children_total": 0,
+        "sitemap_children_scanned": 0,
+        "sitemap_partial": "no",
+        "sitemap_tried": "/sitemap.xml:200",
+        "scan_seconds": 2.5
+      }
+    },
+    {
+      "company": "Lago",
+      "domain": "getlago.com",
+      "mentioned_in": 5,
+      "mentioned_qids": "q01 q02 q06 q08 q12",
+      "named_first": 1,
+      "named_first_qids": "q02",
+      "cited_in": 2,
+      "cited_urls": "https://getlago.com/ https://getlago.com/credits https://getlago.com/pricing",
+      "linked_in": 4,
+      "hq": "Paris, France / San Francisco, US",
+      "scan": {
+        "domain": "getlago.com",
+        "scanned_at": "2026-12-08T15:11:04Z",
+        "browser_home": "200",
+        "oai_searchbot_home": "200",
+        "gptbot_home": "200",
+        "claudebot_home": "200",
+        "final_host": "getlago.com",
+        "home_words_no_js": 2020,
+        "words_source": "oai_searchbot",
+        "hq_hint_de_at": "",
+        "robots_status": "200",
+        "robots_gptbot": "",
+        "robots_oai_searchbot": "",
+        "robots_claudebot": "",
+        "llms_txt": "YES",
+        "sitemap_status": "YES",
+        "sitemap_urls": 368,
+        "vs_pages_count": 22,
+        "vs_examples": "https://getlago.com/academy/self-hosted-vs-cloud https://getlago.com/compare https://getlago.com/blog/lago-vs-chargebee",
+        "sitemap_children_total": 0,
+        "sitemap_children_scanned": 0,
+        "sitemap_partial": "no",
+        "sitemap_tried": "/sitemap.xml:200",
+        "scan_seconds": 1.6
+      }
+    },
+    {
+      "company": "Autumn",
+      "domain": "useautumn.com",
+      "mentioned_in": 0,
+      "mentioned_qids": "",
+      "named_first": 0,
+      "named_first_qids": "",
+      "cited_in": 0,
+      "cited_urls": "",
+      "linked_in": 0,
+      "hq": "London, UK (YC S25, Recase Inc. dba Autumn)",
+      "scan": {
+        "domain": "useautumn.com",
+        "scanned_at": "2026-12-08T15:11:04Z",
+        "browser_home": "200",
+        "oai_searchbot_home": "200",
+        "gptbot_home": "200",
+        "claudebot_home": "200",
+        "final_host": "useautumn.com",
+        "home_words_no_js": 1535,
+        "words_source": "oai_searchbot",
+        "hq_hint_de_at": "",
+        "robots_status": "200",
+        "robots_gptbot": "",
+        "robots_oai_searchbot": "",
+        "robots_claudebot": "",
+        "llms_txt": "YES",
+        "sitemap_status": "YES",
+        "sitemap_urls": 44,
+        "vs_pages_count": 4,
+        "vs_examples": "https://useautumn.com/blog/autumn-vs-stripe-billing https://useautumn.com/blog/autumn-vs-orb https://useautumn.com/blog/autumn-vs-metronome",
+        "sitemap_children_total": 0,
+        "sitemap_children_scanned": 0,
+        "sitemap_partial": "no",
+        "sitemap_tried": "/sitemap.xml:200",
+        "scan_seconds": 1.6
+      }
+    },
+    {
+      "company": "Metronome",
+      "domain": "metronome.com",
+      "mentioned_in": 3,
+      "mentioned_qids": "q01 q08 q12",
+      "named_first": 0,
+      "named_first_qids": "",
+      "cited_in": 2,
+      "cited_urls": "https://metronome.com/pricing https://metronome.com/solutions/ai",
+      "linked_in": 2,
+      "hq": "San Francisco, US",
+      "scan": {
+        "domain": "metronome.com",
+        "scanned_at": "2026-12-08T15:11:04Z",
+        "browser_home": "200",
+        "oai_searchbot_home": "200",
+        "gptbot_home": "200",
+        "claudebot_home": "200",
+        "final_host": "metronome.com",
+        "home_words_no_js": 1201,
+        "words_source": "oai_searchbot",
+        "hq_hint_de_at": "",
+        "robots_status": "200",
+        "robots_gptbot": "",
+        "robots_oai_searchbot": "",
+        "robots_claudebot": "",
+        "llms_txt": "NO(404)",
+        "sitemap_status": "YES",
+        "sitemap_urls": 273,
+        "vs_pages_count": 2,
+        "vs_examples": "https://metronome.com/compare/metronome-vs-orb https://metronome.com/blog/usage-based-pricing-vs-subscriptions",
+        "sitemap_children_total": 0,
+        "sitemap_children_scanned": 0,
+        "sitemap_partial": "no",
+        "sitemap_tried": "/sitemap.xml:200",
+        "scan_seconds": 2.2
+      }
+    },
+    {
+      "company": "Chargebee",
+      "domain": "chargebee.com",
+      "mentioned_in": 6,
+      "mentioned_qids": "q02 q06 q07 q09 q11 q12",
+      "named_first": 3,
+      "named_first_qids": "q06 q09 q11",
+      "cited_in": 3,
+      "cited_urls": "https://www.chargebee.com/billing/ https://www.chargebee.com/billing/agentic/ https://www.chargebee.com/billing/entitlements/ https://www.chargebee.com/billing/manage-subscriptions/ https://www.chargebee.com/docs/billing/2.0/usage-based-billing/understanding-usages",
+      "linked_in": 4,
+      "hq": "North Bethesda MD, US / Chennai, India",
+      "scan": {
+        "domain": "chargebee.com",
+        "scanned_at": "2026-12-08T15:11:04Z",
+        "browser_home": "200",
+        "oai_searchbot_home": "200",
+        "gptbot_home": "200",
+        "claudebot_home": "200",
+        "final_host": "www.chargebee.com",
+        "home_words_no_js": 2569,
+        "words_source": "oai_searchbot",
+        "hq_hint_de_at": "",
+        "robots_status": "200",
+        "robots_gptbot": "",
+        "robots_oai_searchbot": "",
+        "robots_claudebot": "",
+        "llms_txt": "YES",
+        "sitemap_status": "YES",
+        "sitemap_urls": 607,
+        "vs_pages_count": 18,
+        "vs_examples": "https://www.chargebee.com/compare-competitors/ https://www.chargebee.com/compare-competitors/anz-zuora-offer/ https://www.chargebee.com/compare-competitors/bold-commerce/",
+        "sitemap_children_total": 0,
+        "sitemap_children_scanned": 0,
+        "sitemap_partial": "no",
+        "sitemap_tried": "/sitemap.xml:200",
+        "scan_seconds": 2.3
+      }
+    },
+    {
+      "company": "Maxio",
+      "domain": "maxio.com",
+      "mentioned_in": 1,
+      "mentioned_qids": "q07",
+      "named_first": 1,
+      "named_first_qids": "q07",
+      "cited_in": 0,
+      "cited_urls": "",
+      "linked_in": 1,
+      "hq": "Atlanta GA, US",
+      "scan": {
+        "domain": "maxio.com",
+        "scanned_at": "2026-12-08T15:11:04Z",
+        "browser_home": "200",
+        "oai_searchbot_home": "200",
+        "gptbot_home": "200",
+        "claudebot_home": "200",
+        "final_host": "www.maxio.com",
+        "home_words_no_js": 1113,
+        "words_source": "oai_searchbot",
+        "hq_hint_de_at": "",
+        "robots_status": "200",
+        "robots_gptbot": "",
+        "robots_oai_searchbot": "",
+        "robots_claudebot": "",
+        "llms_txt": "YES",
+        "sitemap_status": "YES(index)",
+        "sitemap_urls": 586,
+        "vs_pages_count": 30,
+        "vs_examples": "https://www.maxio.com/maxio-vs-cacheflow https://www.maxio.com/maxio-vs-recurly https://www.maxio.com/maxio-vs-stripe-billing",
+        "sitemap_children_total": 12,
+        "sitemap_children_scanned": 5,
+        "sitemap_partial": "yes",
+        "sitemap_tried": "/sitemap_index.xml:200",
+        "scan_seconds": 1.9
+      }
+    },
+    {
+      "company": "Recurly",
+      "domain": "recurly.com",
+      "mentioned_in": 0,
+      "mentioned_qids": "",
+      "named_first": 0,
+      "named_first_qids": "",
+      "cited_in": 0,
+      "cited_urls": "",
+      "linked_in": 0,
+      "hq": "San Francisco, US",
+      "scan": {
+        "domain": "recurly.com",
+        "scanned_at": "2026-12-08T15:11:04Z",
+        "browser_home": "200",
+        "oai_searchbot_home": "200",
+        "gptbot_home": "200",
+        "claudebot_home": "200",
+        "final_host": "recurly.com",
+        "home_words_no_js": 1321,
+        "words_source": "oai_searchbot",
+        "hq_hint_de_at": "",
+        "robots_status": "200",
+        "robots_gptbot": "",
+        "robots_oai_searchbot": "",
+        "robots_claudebot": "",
+        "llms_txt": "YES",
+        "sitemap_status": "YES",
+        "sitemap_urls": 1321,
+        "vs_pages_count": 19,
+        "vs_examples": "https://recurly.com/build-vs-buy-telehealth-billing/ https://recurly.com/compare/recurly-vs-ordergroove/ https://recurly.com/compare/recurly-vs-zuora/",
+        "sitemap_children_total": 0,
+        "sitemap_children_scanned": 0,
+        "sitemap_partial": "no",
+        "sitemap_tried": "/sitemap.xml:200",
+        "scan_seconds": 3.6
+      }
+    },
+    {
+      "company": "Zuora",
+      "domain": "zuora.com",
+      "mentioned_in": 0,
+      "mentioned_qids": "",
+      "named_first": 0,
+      "named_first_qids": "",
+      "cited_in": 0,
+      "cited_urls": "",
+      "linked_in": 0,
+      "hq": "Redwood City CA, US",
+      "scan": {
+        "domain": "zuora.com",
+        "scanned_at": "2026-12-08T15:11:04Z",
+        "browser_home": "502",
+        "oai_searchbot_home": "200",
+        "gptbot_home": "200",
+        "claudebot_home": "200",
+        "final_host": "www.zuora.com",
+        "home_words_no_js": 1774,
+        "words_source": "oai_searchbot",
+        "hq_hint_de_at": "",
+        "robots_status": "502",
+        "robots_gptbot": "",
+        "robots_oai_searchbot": "",
+        "robots_claudebot": "",
+        "llms_txt": "NO(404)",
+        "sitemap_status": "YES(index)",
+        "sitemap_urls": 0,
+        "vs_pages_count": 0,
+        "vs_examples": "",
+        "sitemap_children_total": 30,
+        "sitemap_children_scanned": 0,
+        "sitemap_partial": "yes",
+        "sitemap_tried": "/sitemap.xml:200[oai-ua]",
+        "scan_seconds": 11.6
+      }
+    },
+    {
+      "company": "Stigg",
+      "domain": "stigg.io",
+      "mentioned_in": 1,
+      "mentioned_qids": "q11",
+      "named_first": 0,
+      "named_first_qids": "",
+      "cited_in": 0,
+      "cited_urls": "",
+      "linked_in": 1,
+      "hq": "Tel Aviv, Israel",
+      "scan": {
+        "domain": "stigg.io",
+        "scanned_at": "2026-12-08T15:11:04Z",
+        "browser_home": "200",
+        "oai_searchbot_home": "200",
+        "gptbot_home": "200",
+        "claudebot_home": "200",
+        "final_host": "www.stigg.io",
+        "home_words_no_js": 816,
+        "words_source": "oai_searchbot",
+        "hq_hint_de_at": "",
+        "robots_status": "200",
+        "robots_gptbot": "",
+        "robots_oai_searchbot": "",
+        "robots_claudebot": "",
+        "llms_txt": "YES",
+        "sitemap_status": "YES",
+        "sitemap_urls": 257,
+        "vs_pages_count": 18,
+        "vs_examples": "https://www.stigg.io/blog-posts/amberflo-alternatives https://www.stigg.io/blog-posts/chargebee-vs-metronome https://www.stigg.io/blog-posts/chargebee-vs-zuora",
+        "sitemap_children_total": 0,
+        "sitemap_children_scanned": 0,
+        "sitemap_partial": "no",
+        "sitemap_tried": "/sitemap.xml:200",
+        "scan_seconds": 2.5
+      }
+    },
+    {
+      "company": "Amberflo",
+      "domain": "amberflo.io",
+      "mentioned_in": 1,
+      "mentioned_qids": "q08",
+      "named_first": 0,
+      "named_first_qids": "",
+      "cited_in": 1,
+      "cited_urls": "https://amberflo.io/pricing",
+      "linked_in": 1,
+      "hq": "Santa Clara CA, US",
+      "scan": {
+        "domain": "amberflo.io",
+        "scanned_at": "2026-12-08T15:11:06Z",
+        "browser_home": "409",
+        "oai_searchbot_home": "ERR(ssl)",
+        "gptbot_home": "ERR(ssl)",
+        "claudebot_home": "ERR(ssl)",
+        "final_host": "amberflo.io",
+        "home_words_no_js": "",
+        "words_source": "none",
+        "hq_hint_de_at": "",
+        "robots_status": "ERR(ssl)",
+        "robots_gptbot": "",
+        "robots_oai_searchbot": "",
+        "robots_claudebot": "",
+        "llms_txt": "NO(ERR(ssl))",
+        "sitemap_status": "NO(ERR(ssl)[oai-ua])",
+        "sitemap_urls": "",
+        "vs_pages_count": "",
+        "vs_examples": "",
+        "sitemap_children_total": "",
+        "sitemap_children_scanned": "",
+        "sitemap_partial": "",
+        "sitemap_tried": "/sitemap.xml:ERR(ssl)[oai-ua] /sitemap_index.xml:ERR(ssl)[oai-ua]",
+        "scan_seconds": 1.5
+      }
+    },
+    {
+      "company": "m3ter",
+      "domain": "m3ter.com",
+      "mentioned_in": 0,
+      "mentioned_qids": "",
+      "named_first": 0,
+      "named_first_qids": "",
+      "cited_in": 0,
+      "cited_urls": "",
+      "linked_in": 0,
+      "hq": "London, UK",
+      "scan": {
+        "domain": "m3ter.com",
+        "scanned_at": "2026-12-08T15:11:06Z",
+        "browser_home": "200",
+        "oai_searchbot_home": "200",
+        "gptbot_home": "200",
+        "claudebot_home": "200",
+        "final_host": "www.m3ter.com",
+        "home_words_no_js": 894,
+        "words_source": "oai_searchbot",
+        "hq_hint_de_at": "",
+        "robots_status": "200",
+        "robots_gptbot": "",
+        "robots_oai_searchbot": "",
+        "robots_claudebot": "",
+        "llms_txt": "NO(404)",
+        "sitemap_status": "YES",
+        "sitemap_urls": 199,
+        "vs_pages_count": 2,
+        "vs_examples": "https://www.m3ter.com/blog/growth-trends-in-consumption-vs-subscription-saas https://www.m3ter.com/blog/saas-accounting-systems-quickbooks-vs-netsuite-upgrade",
+        "sitemap_children_total": 0,
+        "sitemap_children_scanned": 0,
+        "sitemap_partial": "no",
+        "sitemap_tried": "/sitemap.xml:200",
+        "scan_seconds": 2.2
+      }
+    },
+    {
+      "company": "Sequence",
+      "domain": "sequencehq.com",
+      "mentioned_in": 0,
+      "mentioned_qids": "",
+      "named_first": 0,
+      "named_first_qids": "",
+      "cited_in": 0,
+      "cited_urls": "",
+      "linked_in": 0,
+      "hq": "London, UK / New York, US",
+      "scan": {
+        "domain": "sequencehq.com",
+        "scanned_at": "2026-12-08T15:11:06Z",
+        "browser_home": "200",
+        "oai_searchbot_home": "200",
+        "gptbot_home": "200",
+        "claudebot_home": "200",
+        "final_host": "www.sequencehq.com",
+        "home_words_no_js": 2942,
+        "words_source": "oai_searchbot",
+        "hq_hint_de_at": "",
+        "robots_status": "404",
+        "robots_gptbot": "",
+        "robots_oai_searchbot": "",
+        "robots_claudebot": "",
+        "llms_txt": "YES",
+        "sitemap_status": "YES",
+        "sitemap_urls": 377,
+        "vs_pages_count": 6,
+        "vs_examples": "https://www.sequencehq.com/changelog/cpq/automation-quote-pricing-comparison https://www.sequencehq.com/blog/sequence-collect-2026-deterministic-vs-ai https://www.sequencehq.com/blog/how-pylon-prices-different-ai-products-agents-vs-assistants",
+        "sitemap_children_total": 0,
+        "sitemap_children_scanned": 0,
+        "sitemap_partial": "no",
+        "sitemap_tried": "/sitemap.xml:200",
+        "scan_seconds": 1.8
+      }
+    },
+    {
+      "company": "Tabs",
+      "domain": "tabs.com",
+      "mentioned_in": 1,
+      "mentioned_qids": "q07",
+      "named_first": 0,
+      "named_first_qids": "",
+      "cited_in": 1,
+      "cited_urls": "https://www.tabs.com/blog/saas-billing-software-for-complex-revenue",
+      "linked_in": 1,
+      "hq": "New York, US",
+      "scan": {
+        "domain": "tabs.com",
+        "scanned_at": "2026-12-08T15:11:06Z",
+        "browser_home": "200",
+        "oai_searchbot_home": "200",
+        "gptbot_home": "200",
+        "claudebot_home": "200",
+        "final_host": "www.tabs.com",
+        "home_words_no_js": 936,
+        "words_source": "oai_searchbot",
+        "hq_hint_de_at": "",
+        "robots_status": "200",
+        "robots_gptbot": "",
+        "robots_oai_searchbot": "",
+        "robots_claudebot": "",
+        "llms_txt": "YES",
+        "sitemap_status": "YES",
+        "sitemap_urls": 453,
+        "vs_pages_count": 12,
+        "vs_examples": "https://www.tabs.com/blog/tabs-vs-orb https://www.tabs.com/blog/bookings-vs-billings-guide https://www.tabs.com/comparison/tabs-vs-stripe-billing",
+        "sitemap_children_total": 0,
+        "sitemap_children_scanned": 0,
+        "sitemap_partial": "no",
+        "sitemap_tried": "/sitemap.xml:200",
+        "scan_seconds": 1.8
+      }
+    },
+    {
+      "company": "Campfire",
+      "domain": "campfire.ai",
+      "mentioned_in": 0,
+      "mentioned_qids": "",
+      "named_first": 0,
+      "named_first_qids": "",
+      "cited_in": 0,
+      "cited_urls": "",
+      "linked_in": 0,
+      "hq": "San Francisco, US",
+      "scan": {
+        "domain": "campfire.ai",
+        "scanned_at": "2026-12-08T15:11:06Z",
+        "browser_home": "200",
+        "oai_searchbot_home": "200",
+        "gptbot_home": "200",
+        "claudebot_home": "200",
+        "final_host": "campfire.ai",
+        "home_words_no_js": 481,
+        "words_source": "oai_searchbot",
+        "hq_hint_de_at": "",
+        "robots_status": "200",
+        "robots_gptbot": "",
+        "robots_oai_searchbot": "",
+        "robots_claudebot": "",
+        "llms_txt": "YES",
+        "sitemap_status": "YES",
+        "sitemap_urls": 377,
+        "vs_pages_count": 34,
+        "vs_examples": "https://campfire.ai/blog/chatgpt-vs-product-integrated-ai https://campfire.ai/resources/accounting-automation-build-vs-buy https://campfire.ai/resources/accounting-engineer-vs-finance-systems-analyst",
+        "sitemap_children_total": 0,
+        "sitemap_children_scanned": 0,
+        "sitemap_partial": "no",
+        "sitemap_tried": "/sitemap.xml:200",
+        "scan_seconds": 2.2
+      }
+    },
+    {
+      "company": "FastSpring",
+      "domain": "fastspring.com",
+      "mentioned_in": 1,
+      "mentioned_qids": "q05",
+      "named_first": 0,
+      "named_first_qids": "",
+      "cited_in": 1,
+      "cited_urls": "https://fastspring.com/merchant-of-record/",
+      "linked_in": 1,
+      "hq": "Santa Barbara CA, US",
+      "scan": {
+        "domain": "fastspring.com",
+        "scanned_at": "2026-12-08T15:11:06Z",
+        "browser_home": "200",
+        "oai_searchbot_home": "200",
+        "gptbot_home": "200",
+        "claudebot_home": "200",
+        "final_host": "fastspring.com",
+        "home_words_no_js": 1217,
+        "words_source": "oai_searchbot",
+        "hq_hint_de_at": "",
+        "robots_status": "200",
+        "robots_gptbot": "",
+        "robots_oai_searchbot": "",
+        "robots_claudebot": "",
+        "llms_txt": "YES",
+        "sitemap_status": "YES(index)",
+        "sitemap_urls": 940,
+        "vs_pages_count": 20,
+        "vs_examples": "https://fastspring.com/blog/paypal-alternative/ https://fastspring.com/blog/paypal-fees-how-they-work-and-alternative-solutions/ https://fastspring.com/blog/subscription-vs-pay-per-use-saas/",
+        "sitemap_children_total": 4,
+        "sitemap_children_scanned": 4,
+        "sitemap_partial": "no",
+        "sitemap_tried": "/sitemap_index.xml:200",
+        "scan_seconds": 1.5
+      }
+    },
+    {
+      "company": "Creem",
+      "domain": "creem.io",
+      "mentioned_in": 1,
+      "mentioned_qids": "q03",
+      "named_first": 1,
+      "named_first_qids": "q03",
+      "cited_in": 0,
+      "cited_urls": "",
+      "linked_in": 1,
+      "hq": "Tallinn, Estonia",
+      "scan": {
+        "domain": "creem.io",
+        "scanned_at": "2026-12-08T15:11:07Z",
+        "browser_home": "200",
+        "oai_searchbot_home": "200",
+        "gptbot_home": "200",
+        "claudebot_home": "200",
+        "final_host": "www.creem.io",
+        "home_words_no_js": 2085,
+        "words_source": "oai_searchbot",
+        "hq_hint_de_at": "",
+        "robots_status": "200",
+        "robots_gptbot": "",
+        "robots_oai_searchbot": "",
+        "robots_claudebot": "",
+        "llms_txt": "NO(html soft-404)",
+        "sitemap_status": "YES",
+        "sitemap_urls": 1058,
+        "vs_pages_count": 46,
+        "vs_examples": "https://www.creem.io/comparisons/migrate-from-lemon-squeezy https://www.creem.io/comparisons/stripe https://www.creem.io/comparisons/lemon-squeezy",
+        "sitemap_children_total": 0,
+        "sitemap_children_scanned": 0,
+        "sitemap_partial": "no",
+        "sitemap_tried": "/sitemap.xml:200",
+        "scan_seconds": 2.3
+      }
+    },
+    {
+      "company": "Dodo Payments",
+      "domain": "dodopayments.com",
+      "mentioned_in": 1,
+      "mentioned_qids": "q03",
+      "named_first": 0,
+      "named_first_qids": "",
+      "cited_in": 0,
+      "cited_urls": "",
+      "linked_in": 1,
+      "hq": "Bengaluru, India",
+      "scan": {
+        "domain": "dodopayments.com",
+        "scanned_at": "2026-12-08T15:11:07Z",
+        "browser_home": "200",
+        "oai_searchbot_home": "200",
+        "gptbot_home": "200",
+        "claudebot_home": "200",
+        "final_host": "dodopayments.com",
+        "home_words_no_js": 1036,
+        "words_source": "oai_searchbot",
+        "hq_hint_de_at": "",
+        "robots_status": "200",
+        "robots_gptbot": "",
+        "robots_oai_searchbot": "",
+        "robots_claudebot": "",
+        "llms_txt": "YES",
+        "sitemap_status": "YES(index)",
+        "sitemap_urls": 5362,
+        "vs_pages_count": 591,
+        "vs_examples": "https://dodopayments.com/blogs/sales-tax-vs-excise-tax https://dodopayments.com/blogs/acquiring-bank-vs-issuing-bank https://dodopayments.com/blogs/invoice-vs-receipt",
+        "sitemap_children_total": 3,
+        "sitemap_children_scanned": 3,
+        "sitemap_partial": "no",
+        "sitemap_tried": "/sitemap-index.xml:200",
+        "scan_seconds": 1.3
+      }
+    },
+    {
+      "company": "Schematic",
+      "domain": "schematichq.com",
+      "mentioned_in": 0,
+      "mentioned_qids": "",
+      "named_first": 0,
+      "named_first_qids": "",
+      "cited_in": 0,
+      "cited_urls": "",
+      "linked_in": 0,
+      "hq": "Boulder CO, US",
+      "scan": {
+        "domain": "schematichq.com",
+        "scanned_at": "2026-12-08T15:11:07Z",
+        "browser_home": "200",
+        "oai_searchbot_home": "200",
+        "gptbot_home": "200",
+        "claudebot_home": "200",
+        "final_host": "schematichq.com",
+        "home_words_no_js": 2351,
+        "words_source": "oai_searchbot",
+        "hq_hint_de_at": "",
+        "robots_status": "200",
+        "robots_gptbot": "",
+        "robots_oai_searchbot": "",
+        "robots_claudebot": "",
+        "llms_txt": "YES",
+        "sitemap_status": "YES",
+        "sitemap_urls": 395,
+        "vs_pages_count": 32,
+        "vs_examples": "https://schematichq.com/use-cases/stripe-usage-metering-alternative https://schematichq.com/blog/stigg-vs-orb https://schematichq.com/blog/rollout-vs-launchdarkly",
+        "sitemap_children_total": 0,
+        "sitemap_children_scanned": 0,
+        "sitemap_partial": "no",
+        "sitemap_tried": "/sitemap.xml:200",
+        "scan_seconds": 1.5
+      }
+    },
+    {
+      "company": "Orb",
+      "domain": "withorb.com",
+      "mentioned_in": 4,
+      "mentioned_qids": "q01 q06 q08 q12",
+      "named_first": 1,
+      "named_first_qids": "q12",
+      "cited_in": 2,
+      "cited_urls": "https://www.withorb.com/pricing https://www.withorb.com/pricing?sid=e54a1a93-3bca-416d-bf2c-a17dcfca3cf8 https://www.withorb.com/pricing?sid=f6ccb6e3-20c8-4aac-b499-9d168bd593ff https://www.withorb.com/products/usage-based-billing-engine",
+      "linked_in": 2,
+      "hq": "San Francisco, US",
+      "scan": {
+        "domain": "withorb.com",
+        "scanned_at": "2026-12-08T15:11:07Z",
+        "browser_home": "200",
+        "oai_searchbot_home": "200",
+        "gptbot_home": "200",
+        "claudebot_home": "200",
+        "final_host": "www.withorb.com",
+        "home_words_no_js": 1393,
+        "words_source": "oai_searchbot",
+        "hq_hint_de_at": "",
+        "robots_status": "200",
+        "robots_gptbot": "",
+        "robots_oai_searchbot": "",
+        "robots_claudebot": "",
+        "llms_txt": "NO(404)",
+        "sitemap_status": "YES",
+        "sitemap_urls": 620,
+        "vs_pages_count": 48,
+        "vs_examples": "https://www.withorb.com/blog/dodo-payments-alternatives https://www.withorb.com/blog/amberflo-alternatives https://www.withorb.com/blog/stripe-billing-vs-amberflo-vs-orb",
+        "sitemap_children_total": 0,
+        "sitemap_children_scanned": 0,
+        "sitemap_partial": "no",
+        "sitemap_tried": "/sitemap.xml:200",
+        "scan_seconds": 4.1
+      }
+    }
+  ],
+  "other_brands_named": [
+    [
+      "Solvimon",
+      1
+    ],
+    [
+      "Flexprice",
+      1
+    ],
+    [
+      "OpenMeter",
+      1
+    ],
+    [
+      "Kill Bill",
+      1
+    ],
+    [
+      "UniBee",
+      1
+    ],
+    [
+      "Stripe Managed Payments",
+      1
+    ],
+    [
+      "PayPro Global",
+      1
+    ],
+    [
+      "Ordway",
+      1
+    ],
+    [
+      "OneBill",
+      1
+    ],
+    [
+      "Hyperline",
+      1
+    ],
+    [
+      "Aforo",
+      1
+    ],
+    [
+      "Macropay",
+      1
+    ]
+  ],
+  "third_party_domains_cited": [
+    [
+      "tiun.io",
+      3
+    ],
+    [
+      "abaxus.software",
+      2
+    ],
+    [
+      "hyperline.co",
+      2
+    ],
+    [
+      "deployopen.com",
+      1
+    ],
+    [
+      "itechguides.com",
+      1
+    ],
+    [
+      "usage-based-billing-software.com",
+      1
+    ],
+    [
+      "paymentreview.com",
+      1
+    ],
+    [
+      "leverprice.com",
+      1
+    ],
+    [
+      "recurringpayments.eu",
+      1
+    ],
+    [
+      "usebuildstack.com",
+      1
+    ],
+    [
+      "complianceaiscout.com",
+      1
+    ],
+    [
+      "remwm.com",
+      1
+    ],
+    [
+      "ebrands.com",
+      1
+    ],
+    [
+      "fintechblues.com",
+      1
+    ],
+    [
+      "software-online-review.com",
+      1
+    ],
+    [
+      "stackscout.net",
+      1
+    ],
+    [
+      "plgos.com",
+      1
+    ],
+    [
+      "saas-expert.com",
+      1
+    ],
+    [
+      "remio.ai",
+      1
+    ],
+    [
+      "truerev.com",
+      1
+    ],
+    [
+      "ciopages.com",
+      1
+    ],
+    [
+      "onebillsoftware.com",
+      1
+    ],
+    [
+      "aforo.ai",
+      1
+    ],
+    [
+      "macropay.ai",
+      1
+    ],
+    [
+      "polar.apidocumentation.com",
+      1
+    ],
+    [
+      "aibilling.dev",
+      1
+    ],
+    [
+      "irp.cdn-website.com",
+      1
+    ],
+    [
+      "bunny.com",
+      1
+    ],
+    [
+      "clocknext.com",
+      1
+    ],
+    [
+      "astracia.com",
+      1
+    ],
+    [
+      "github.com",
+      1
+    ]
+  ]
+}

@@ -1,0 +1,24 @@
+company,domain,mentioned_in,mentioned_qids,named_first,named_first_qids,cited_in,cited_urls,browser_home,oai_searchbot_home,gptbot_home,claudebot_home,home_words_no_js,llms_txt,robots_gptbot,robots_oai_searchbot,sitemap_status,sitemap_urls,vs_pages_count,sitemap_partial,scanned_at
+Vanta,vanta.com,10,q01 q02 q04 q05 q06 q07 q08 q10 q11 q12,4,q05 q06 q11 q12,4,https://help.vanta.com/en/articles/14667543-vanta-eu-and-aus-regions-sign-in-integrations-and-data-residency https://trust.vanta.com/linear https://www.vanta.com/collection/soc-2/soc-2-audit-timeline https://www.vanta.com/collection/soc-2/soc-2-for-startups https://www.vanta.com/features https://www.vanta.com/products/automated-compliance https://www.vanta.com/products/hipaa https://www.vanta.com/products/iso-27001 https://www.vanta.com/products/soc-2,200,200,200,200,1782,NO(404),,,YES,3314,60,no,2026-12-08T03:45:14Z
+Drata,drata.com,10,q01 q02 q04 q05 q06 q07 q08 q10 q11 q12,1,q08,4,https://drata.com/frameworks/hipaa https://drata.com/frameworks/iso-27001 https://drata.com/frameworks/soc-2 https://drata.com/learn/ai/audit-compliance-software https://drata.com/learn/compare/best-compliance-automation-software https://drata.com/learn/compare/secureframe-vs-vanta-vs-drata https://drata.com/products/compliance https://help.drata.com/en/articles/5329593-frameworks,200,403(challenge),403(challenge),200,1839,YES,,,YES,1682,51,no,2026-12-08T03:45:14Z
+Secureframe,secureframe.com,9,q01 q02 q04 q06 q07 q08 q09 q10 q12,1,q10,1,https://secureframe.com/frameworks/hipaa https://secureframe.com/products/secureframe-comply,200,200,200,200,753,YES,,,YES(index),9445,200,no,2026-12-08T03:45:14Z
+Sprinto,sprinto.com,8,q01 q02 q04 q05 q06 q08 q10 q11,1,q01,4,https://sprinto.com/frameworks/hipaa/ https://sprinto.com/frameworks/soc-2/ https://sprinto.com/healthtech-compliance/ https://sprinto.com/iso-42001/choosing-a-platform-for-aims/ https://sprinto.com/security/,403(challenge),200,403,403,2159,YES,,,YES(index),1394,107,yes,2026-12-08T03:45:14Z
+Thoropass,thoropass.com,3,q02 q04 q10,1,q02,0,,200,200,200,200,2380,NO(404),,,YES,797,12,no,2026-12-08T03:45:14Z
+Scytale,scytale.ai,3,q03 q04 q10,0,,0,,200,200,200,200,2142,YES,,,YES(index),743,64,yes,2026-12-08T03:45:16Z
+Oneleet,oneleet.com,2,q02 q03,1,q03,1,https://www.oneleet.com/,200,200,200,200,2677,YES,,,YES,117,2,no,2026-12-08T03:45:14Z
+Comp AI,trycomp.ai,2,q02 q04,1,q04,0,,200,200,200,200,1240,NO(404),,,YES,263,17,no,2026-12-08T03:45:16Z
+Scrut Automation,scrut.io,1,q02,0,,0,,200,200,200,200,2762,YES,,,YES,1320,41,no,2026-12-08T03:45:14Z
+Strike Graph,strikegraph.com,1,q10,0,,0,,200,200,200,200,985,NO(404),,,YES,501,14,no,2026-12-08T03:45:14Z
+Carbide,carbidesecure.com,1,q10,0,,1,https://carbidesecure.com/product/subscription-plans/,200,200,200,200,1593,YES,,,YES,361,6,no,2026-12-08T03:45:15Z
+Delve,delve.co,1,q10,0,,0,,200,200,200,200,1450,NO(404),,,YES,45,2,no,2026-12-08T03:45:15Z
+Conveyor,conveyor.com,1,q07,1,q07,0,,200,200,200,200,1282,NO(404),,,YES,173,18,no,2026-12-08T03:45:18Z
+Hyperproof,hyperproof.io,0,,0,,0,,200,200,200,200,996,YES,,,YES(index),623,9,no,2026-12-08T03:45:14Z
+Anecdotes,anecdotes.ai,0,,0,,0,,200,200,200,200,1900,YES,,,YES,380,4,no,2026-12-08T03:45:14Z
+TrustCloud,trustcloud.ai,0,,0,,0,,200,200,200,200,1365,YES,,,YES(index),513,13,yes,2026-12-08T03:45:14Z
+AuditBoard,auditboard.com,0,,0,,0,,200,200,200,200,592,YES,,,YES,2072,19,no,2026-12-08T03:45:14Z
+Centraleyes,centraleyes.com,0,,0,,0,,200,200,200,403(challenge),1489,YES,,,YES(index),1145,25,yes,2026-12-08T03:45:14Z
+Cypago,cypago.com,0,,0,,0,,200,200,200,200,1775,NO(html soft-404),,,YES(index),180,3,yes,2026-12-08T03:45:16Z
+Akitra,akitra.com,0,,0,,0,,200,403,403,403,756,YES,,,YES(index),930,25,yes,2026-12-08T03:45:16Z
+Kertos,kertos.io,0,,0,,0,,200,200,200,200,1902,YES,,,YES,833,30,no,2026-12-08T03:45:16Z
+Probo,probo.com,0,,0,,0,,200,200,200,200,1566,YES,,,YES(index),595,7,no,2026-12-08T03:45:16Z
+ComplyJet,complyjet.com,0,,0,,1,https://www.complyjet.com/blog/best-iso-42001-compliance-software,200,200,200,200,2191,NO(404),,,YES,432,53,no,2026-12-08T03:45:18Z

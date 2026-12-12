@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use these datasets in a study, article, or newsletter, please cite Wren GEO as below."
+title: "ChatGPT B2B SaaS Visibility Audits & Open GEO Datasets (December 2026)"
+authors:
+  - name: "Wren GEO (Rnify Limited)"
+    website: "https://wrengeo.com"
+date-released: 2026-12-08
+url: "https://wrengeo.com/proof"
+repository-code: "https://github.com/ahmetrnn/chatgpt-b2b-saas-audits-2026"
+license: CC-BY-4.0
+keywords:
+  - generative-engine-optimization
+  - geo
+  - chatgpt-search
+  - ai-visibility
+  - b2b-saas
+  - open-dataset

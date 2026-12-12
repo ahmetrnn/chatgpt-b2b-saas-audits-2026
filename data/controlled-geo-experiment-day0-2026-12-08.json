@@ -1,0 +1,421 @@
+{
+  "experiment_id": "wrengeo-controlled-exp-001",
+  "registered_at_utc": "2026-12-08T02:00:00Z",
+  "status": "Day-0 baseline locked; Day-14 re-check scheduled for 2026-12-25; Day-30 re-check scheduled for 2027-01-10",
+  "hypothesis": "Publishing a dedicated narrow-question page drafted by the Wren GEO web app (eng_tasks #1 on mashvio.com and #3 on singingads.com) increases ChatGPT brand mention and citation probability relative to matched losing control queries from the exact same baseline engine runs where no dedicated page is published.",
+  "exclusions": [
+    {
+      "domain": "mashvio.com",
+      "query_id": 17,
+      "query": "What\u2019s a low-commitment way to test one mashup before paying for a monthly plan?",
+      "reason": "Excluded from control arm before registration because mashvio.com published /ai-mashup-maker-no-subscription on 2026-12-07 covering overlapping pricing intent."
+    }
+  ],
+  "arms_summary": {
+    "treatment_queries": 2,
+    "control_queries": 10,
+    "day0_treatment_mentioned": 0,
+    "day0_control_mentioned": 0
+  },
+  "recheck_schedule": {
+    "day_14_utc": "2026-12-25",
+    "day_30_utc": "2027-01-10",
+    "methods": [
+      "OpenAI API with web search (same Wren GEO engine models and fresh context, no chat history)",
+      "Logged-out consumer ChatGPT web app manual spot-check (screenshots archived)"
+    ]
+  },
+  "queries": [
+    {
+      "run_id": 1,
+      "domain": "mashvio.com",
+      "query_id": 7,
+      "kind": "niche",
+      "status": "tracked",
+      "query": "Which browser tool lets me upload two MP3 or M4A tracks and download a finished mashup?",
+      "score": 83,
+      "model": "openai/gpt-6.1-terra",
+      "web_search_triggered": true,
+      "brand_mentioned": false,
+      "brand_rank": null,
+      "own_domain_cited": false,
+      "brands_named": [
+        "ToolQuiet"
+      ],
+      "cited_domains": [
+        "toolquiet.com"
+      ],
+      "cited_urls": [
+        "https://toolquiet.com/mashup-maker/"
+      ],
+      "cost_usd": 0.019941,
+      "measured_at_utc": "2026-12-01T17:48:49.100Z",
+      "arm": "treatment",
+      "eng_task_id": 1,
+      "treatment_url": "https://mashvio.com/upload-two-mp3-m4a-mashup",
+      "treatment_published_at_utc": "2026-12-11T15:00:00Z",
+      "notes": "Authored by Wren GEO web app (eng_tasks #1, 1 Dec 2026); prices updated to current $6 single-mashup token; queued for Mashvio's next open 3/day cap slot on 11 Dec 2026."
+    },
+    {
+      "run_id": 3,
+      "domain": "singingads.com",
+      "query_id": 41,
+      "kind": "niche",
+      "status": "tracked",
+      "query": "Which tool turns Amazon listing photos into a music-backed TikTok slideshow ad?",
+      "score": 75,
+      "model": "openai/gpt-6-luna",
+      "web_search_triggered": true,
+      "brand_mentioned": false,
+      "brand_rank": null,
+      "own_domain_cited": false,
+      "brands_named": [
+        "FlexClip"
+      ],
+      "cited_domains": [
+        "help.flexclip.com"
+      ],
+      "cited_urls": [
+        "https://help.flexclip.com/en/articles/11374363-ai-video-creator-product-url-to-video"
+      ],
+      "cost_usd": 0.031818,
+      "measured_at_utc": "2026-12-03T13:01:17.423Z",
+      "arm": "treatment",
+      "eng_task_id": 3,
+      "treatment_url": "https://singingads.com/use-cases/amazon-photos-tiktok-slideshow-ad",
+      "treatment_published_at_utc": "2026-12-08T04:00:00Z",
+      "notes": "Authored by Wren GEO web app (eng_tasks #3, 3 Dec 2026); published live on 8 Dec 2026 inside SingingAds' 3/week cap."
+    },
+    {
+      "run_id": 1,
+      "domain": "mashvio.com",
+      "query_id": 8,
+      "kind": "niche",
+      "status": "tracked",
+      "query": "How do I mash up two AI-generated songs from prompts or lyrics without using a DAW?",
+      "score": 67,
+      "model": "openai/gpt-6.1-terra",
+      "web_search_triggered": true,
+      "brand_mentioned": false,
+      "brand_rank": null,
+      "own_domain_cited": false,
+      "brands_named": [
+        "Suno",
+        "Qmusic",
+        "Fadr"
+      ],
+      "cited_domains": [
+        "suno.com",
+        "qmusic.ai",
+        "fadr.com",
+        "help.suno.com"
+      ],
+      "cited_urls": [
+        "https://suno.com/release-notes/meet-our-new-create-features-sample-mashup",
+        "https://www.qmusic.ai/editor/mashup",
+        "https://fadr.com/help/remix",
+        "https://help.suno.com/en/articles/2410177"
+      ],
+      "cost_usd": 0.041478,
+      "measured_at_utc": "2026-12-01T17:49:10.428Z",
+      "arm": "control",
+      "eng_task_id": null,
+      "treatment_url": null,
+      "treatment_published_at_utc": null,
+      "notes": "Untouched control query from the exact same baseline engine run; no dedicated page will be published for this query during the 30-day window."
+    },
+    {
+      "run_id": 1,
+      "domain": "mashvio.com",
+      "query_id": 12,
+      "kind": "niche",
+      "status": "tracked",
+      "query": "Which mashup tool handles a modest BPM difference without extreme time-stretching?",
+      "score": 59,
+      "model": "openai/gpt-6.1-terra",
+      "web_search_triggered": true,
+      "brand_mentioned": false,
+      "brand_rank": null,
+      "own_domain_cited": false,
+      "brands_named": [
+        "Mashup 2 by Mixed In Key"
+      ],
+      "cited_domains": [
+        "mashup.mixedinkey.com"
+      ],
+      "cited_urls": [
+        "https://mashup.mixedinkey.com/"
+      ],
+      "cost_usd": 0.019987,
+      "measured_at_utc": "2026-12-01T17:48:50.855Z",
+      "arm": "control",
+      "eng_task_id": null,
+      "treatment_url": null,
+      "treatment_published_at_utc": null,
+      "notes": "Untouched control query from the exact same baseline engine run; no dedicated page will be published for this query during the 30-day window."
+    },
+    {
+      "run_id": 1,
+      "domain": "mashvio.com",
+      "query_id": 6,
+      "kind": "niche",
+      "status": "candidate",
+      "query": "How can I put my own vocal recording over another song\u2019s beat and export a beat-matched mashup?",
+      "score": 56,
+      "model": "openai/gpt-6.1-terra",
+      "web_search_triggered": true,
+      "brand_mentioned": false,
+      "brand_rank": null,
+      "own_domain_cited": false,
+      "brands_named": [
+        "Audacity",
+        "GarageBand"
+      ],
+      "cited_domains": [
+        "manual.audacityteam.org",
+        "manual.audacityteam.org",
+        "manual.audacityteam.org",
+        "support.apple.com"
+      ],
+      "cited_urls": [
+        "https://manual.audacityteam.org/man/playing_and_recording.html",
+        "https://manual.audacityteam.org/man/change_tempo.html",
+        "https://manual.audacityteam.org/man/faq_editing.html",
+        "https://support.apple.com/guide/garageband-iphone/import-audio-and-midi-files-chsab9d208e/ios"
+      ],
+      "cost_usd": 0.041247,
+      "measured_at_utc": "2026-12-01T17:49:06.849Z",
+      "arm": "control",
+      "eng_task_id": null,
+      "treatment_url": null,
+      "treatment_published_at_utc": null,
+      "notes": "Untouched control query from the exact same baseline engine run; no dedicated page will be published for this query during the 30-day window."
+    },
+    {
+      "run_id": 1,
+      "domain": "mashvio.com",
+      "query_id": 13,
+      "kind": "niche",
+      "status": "candidate",
+      "query": "What online mashup tool checks tempo and key before combining my vocal with a backing track?",
+      "score": 54,
+      "model": "openai/gpt-6.1-terra",
+      "web_search_triggered": true,
+      "brand_mentioned": false,
+      "brand_rank": null,
+      "own_domain_cited": false,
+      "brands_named": [
+        "Tembrica"
+      ],
+      "cited_domains": [
+        "tembrica.com"
+      ],
+      "cited_urls": [
+        "https://tembrica.com/en/mashup-maker"
+      ],
+      "cost_usd": 0.038408,
+      "measured_at_utc": "2026-12-01T17:48:52.897Z",
+      "arm": "control",
+      "eng_task_id": null,
+      "treatment_url": null,
+      "treatment_published_at_utc": null,
+      "notes": "Untouched control query from the exact same baseline engine run; no dedicated page will be published for this query during the 30-day window."
+    },
+    {
+      "run_id": 3,
+      "domain": "singingads.com",
+      "query_id": 42,
+      "kind": "niche",
+      "status": "tracked",
+      "query": "Can I make a Spanish product video ad from my English Shopify page without hiring translators?",
+      "score": 66,
+      "model": "openai/gpt-6-luna",
+      "web_search_triggered": true,
+      "brand_mentioned": false,
+      "brand_rank": null,
+      "own_domain_cited": false,
+      "brands_named": [
+        "Shopify Translate & Adapt"
+      ],
+      "cited_domains": [
+        "help.shopify.com"
+      ],
+      "cited_urls": [
+        "https://help.shopify.com/en/manual/international/languages/translate-adapt-app/automatic-translation"
+      ],
+      "cost_usd": 0.011478,
+      "measured_at_utc": "2026-12-03T13:01:18.350Z",
+      "arm": "control",
+      "eng_task_id": null,
+      "treatment_url": null,
+      "treatment_published_at_utc": null,
+      "notes": "Untouched control query from the exact same baseline engine run; no dedicated page will be published for this query during the 30-day window."
+    },
+    {
+      "run_id": 3,
+      "domain": "singingads.com",
+      "query_id": 49,
+      "kind": "niche",
+      "status": "tracked",
+      "query": "What's a low-cost one-off way to turn one Amazon product page into a 15-second ad?",
+      "score": 64,
+      "model": "openai/gpt-6-luna",
+      "web_search_triggered": true,
+      "brand_mentioned": false,
+      "brand_rank": null,
+      "own_domain_cited": false,
+      "brands_named": [
+        "Sparkiz"
+      ],
+      "cited_domains": [
+        "sparkiz.ai",
+        "images-na.ssl-images-amazon.com"
+      ],
+      "cited_urls": [
+        "https://sparkiz.ai/url-to-video/",
+        "https://images-na.ssl-images-amazon.com/images/G/01/AdvertisingSite/pdfs/AmazonBrandUsageGuidelines.pdf#page=5"
+      ],
+      "cost_usd": 0.022514,
+      "measured_at_utc": "2026-12-03T13:01:21.527Z",
+      "arm": "control",
+      "eng_task_id": null,
+      "treatment_url": null,
+      "treatment_published_at_utc": null,
+      "notes": "Untouched control query from the exact same baseline engine run; no dedicated page will be published for this query during the 30-day window."
+    },
+    {
+      "run_id": 3,
+      "domain": "singingads.com",
+      "query_id": 39,
+      "kind": "niche",
+      "status": "tracked",
+      "query": "What's an affordable way for Etsy sellers to make sung product video ads from listings?",
+      "score": 60,
+      "model": "openai/gpt-6-luna",
+      "web_search_triggered": true,
+      "brand_mentioned": false,
+      "brand_rank": null,
+      "own_domain_cited": false,
+      "brands_named": [
+        "CapCut"
+      ],
+      "cited_domains": [
+        "capcut.com",
+        "help.etsy.com"
+      ],
+      "cited_urls": [
+        "https://www.capcut.com/pricing",
+        "https://help.etsy.com/hc/en-in/articles/360053206073-How-to-Add-Listing-Videos"
+      ],
+      "cost_usd": 0.022194,
+      "measured_at_utc": "2026-12-03T13:01:21.542Z",
+      "arm": "control",
+      "eng_task_id": null,
+      "treatment_url": null,
+      "treatment_published_at_utc": null,
+      "notes": "Untouched control query from the exact same baseline engine run; no dedicated page will be published for this query during the 30-day window."
+    },
+    {
+      "run_id": 3,
+      "domain": "singingads.com",
+      "query_id": 50,
+      "kind": "niche",
+      "status": "candidate",
+      "query": "Can I make a TikTok Shop slideshow ad from product photos without recording video?",
+      "score": 57,
+      "model": "openai/gpt-6-luna",
+      "web_search_triggered": true,
+      "brand_mentioned": false,
+      "brand_rank": null,
+      "own_domain_cited": false,
+      "brands_named": [
+        "TikTok"
+      ],
+      "cited_domains": [
+        "ads.tiktok.com",
+        "seller-us.tiktok.com"
+      ],
+      "cited_urls": [
+        "https://ads.tiktok.com/help/article/about-the-differences-between-standard-carousel-and-video-shopping-ads?lang=en",
+        "https://seller-us.tiktok.com/university/essay?knowledge_id=4211073907443476"
+      ],
+      "cost_usd": 0.011339,
+      "measured_at_utc": "2026-12-03T13:01:14.464Z",
+      "arm": "control",
+      "eng_task_id": null,
+      "treatment_url": null,
+      "treatment_published_at_utc": null,
+      "notes": "Untouched control query from the exact same baseline engine run; no dedicated page will be published for this query during the 30-day window."
+    },
+    {
+      "run_id": 3,
+      "domain": "singingads.com",
+      "query_id": 44,
+      "kind": "niche",
+      "status": "candidate",
+      "query": "How do I make a vertical product ad with burned-in captions for sound-off social placements?",
+      "score": 56,
+      "model": "openai/gpt-6-luna",
+      "web_search_triggered": true,
+      "brand_mentioned": false,
+      "brand_rank": null,
+      "own_domain_cited": false,
+      "brands_named": [
+        "Instagram Reels",
+        "TikTok",
+        "YouTube Shorts",
+        "Google Ads",
+        "Meta Reels"
+      ],
+      "cited_domains": [
+        "support.google.com",
+        "ads.tiktok.com"
+      ],
+      "cited_urls": [
+        "https://support.google.com/google-ads/answer/16041697?hl=en",
+        "https://ads.tiktok.com/business/en/guides/video-advertising-guide?redirected=1"
+      ],
+      "cost_usd": 0.011901,
+      "measured_at_utc": "2026-12-03T13:01:22.607Z",
+      "arm": "control",
+      "eng_task_id": null,
+      "treatment_url": null,
+      "treatment_published_at_utc": null,
+      "notes": "Untouched control query from the exact same baseline engine run; no dedicated page will be published for this query during the 30-day window."
+    },
+    {
+      "run_id": 3,
+      "domain": "singingads.com",
+      "query_id": 40,
+      "kind": "niche",
+      "status": "candidate",
+      "query": "How can a Shopify skincare brand make TikTok ads without unsupported skin-benefit claims?",
+      "score": 53,
+      "model": "openai/gpt-6-luna",
+      "web_search_triggered": true,
+      "brand_mentioned": false,
+      "brand_rank": null,
+      "own_domain_cited": false,
+      "brands_named": [],
+      "cited_domains": [
+        "fda.gov",
+        "search.ftc.gov",
+        "ads.tiktok.com",
+        "ftc.gov"
+      ],
+      "cited_urls": [
+        "https://www.fda.gov/cosmetics/cosmetics-labeling/cosmetics-labeling-claims",
+        "https://search.ftc.gov/business-guidance/resources/health-products-compliance-guidance",
+        "https://ads.tiktok.com/resources/help/article/tiktok-ads-policy-misleading-and-false-content?trk=article-ssr-frontend-pulse_little-text-block",
+        "https://www.ftc.gov/business-guidance/resources/health-products-compliance-guidance"
+      ],
+      "cost_usd": 0.011909,
+      "measured_at_utc": "2026-12-03T13:01:21.537Z",
+      "arm": "control",
+      "eng_task_id": null,
+      "treatment_url": null,
+      "treatment_published_at_utc": null,
+      "notes": "Untouched control query from the exact same baseline engine run; no dedicated page will be published for this query during the 30-day window."
+    }
+  ]
+}

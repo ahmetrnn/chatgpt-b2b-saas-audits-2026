@@ -1,0 +1,23 @@
+company,domain,mentioned_in,mentioned_qids,named_first,named_first_qids,cited_in,cited_urls,browser_home,oai_searchbot_home,gptbot_home,claudebot_home,home_words_no_js,llms_txt,robots_gptbot,robots_oai_searchbot,sitemap_status,sitemap_urls,vs_pages_count,sitemap_partial,scanned_at
+Stripe Billing,stripe.com,8,q01 q02 q04 q06 q07 q08 q11 q12,2,q01 q08,5,https://docs.stripe.com/payments/existing-customers?platform=web&ui=stripe-hosted https://stripe.com/billing/pricing https://stripe.com/billing/usage-based-billing https://stripe.com/blog/introducing-credits-for-usage-based-billing https://stripe.com/managed-payments https://stripe.com/pricing https://support.stripe.com/questions/billing-credits-pricing-understanding-credit-funding-and-applications?locale=en-GB https://support.stripe.com/questions/block-payments-from-tax-unsupported-countries,200,200,200,200,1960,YES,,,YES(index),4865,51,yes,2026-12-08T15:11:04Z
+Chargebee,chargebee.com,6,q02 q06 q07 q09 q11 q12,3,q06 q09 q11,3,https://www.chargebee.com/billing/ https://www.chargebee.com/billing/agentic/ https://www.chargebee.com/billing/entitlements/ https://www.chargebee.com/billing/manage-subscriptions/ https://www.chargebee.com/docs/billing/2.0/usage-based-billing/understanding-usages,200,200,200,200,2569,YES,,,YES,607,18,no,2026-12-08T15:11:04Z
+Lago,getlago.com,5,q01 q02 q06 q08 q12,1,q02,2,https://getlago.com/ https://getlago.com/credits https://getlago.com/pricing,200,200,200,200,2020,YES,,,YES,368,22,no,2026-12-08T15:11:04Z
+Orb,withorb.com,4,q01 q06 q08 q12,1,q12,2,https://www.withorb.com/pricing https://www.withorb.com/pricing?sid=e54a1a93-3bca-416d-bf2c-a17dcfca3cf8 https://www.withorb.com/pricing?sid=f6ccb6e3-20c8-4aac-b499-9d168bd593ff https://www.withorb.com/products/usage-based-billing-engine,200,200,200,200,1393,NO(404),,,YES,620,48,no,2026-12-08T15:11:07Z
+Paddle,paddle.com,3,q03 q05 q10,2,q05 q10,2,https://www.paddle.com/help/manage/get-paid/when-and-how-do-i-get-paid https://www.paddle.com/help/sell/tax/how-paddle-handles-vat-on-your-behalf https://www.paddle.com/help/start/intro-to-paddle/which-countries-are-supported-by-paddle https://www.paddle.com/pricing?refer=similarlabs_bookkeeping_paddle,200,200,200,200,831,NO(404),,,YES(index),1179,55,no,2026-12-08T15:11:04Z
+Lemon Squeezy,lemonsqueezy.com,3,q03 q05 q10,0,,1,https://www.lemonsqueezy.com/ https://www.lemonsqueezy.com/pricing,200,200,403,403,1064,NO(404),,,YES,21,0,no,2026-12-08T15:11:04Z
+Metronome,metronome.com,3,q01 q08 q12,0,,2,https://metronome.com/pricing https://metronome.com/solutions/ai,200,200,200,200,1201,NO(404),,,YES,273,2,no,2026-12-08T15:11:04Z
+Polar,polar.sh,2,q03 q10,0,,1,https://polar.sh/resources/pricing,200,200,200,200,1283,YES,,,YES,45,3,no,2026-12-08T15:11:04Z
+Maxio,maxio.com,1,q07,1,q07,0,,200,200,200,200,1113,YES,,,YES(index),586,30,yes,2026-12-08T15:11:04Z
+Stigg,stigg.io,1,q11,0,,0,,200,200,200,200,816,YES,,,YES,257,18,no,2026-12-08T15:11:04Z
+Amberflo,amberflo.io,1,q08,0,,1,https://amberflo.io/pricing,409,ERR(ssl),ERR(ssl),ERR(ssl),,NO(ERR(ssl)),,,NO(ERR(ssl)[oai-ua]),,,,2026-12-08T15:11:06Z
+Tabs,tabs.com,1,q07,0,,1,https://www.tabs.com/blog/saas-billing-software-for-complex-revenue,200,200,200,200,936,YES,,,YES,453,12,no,2026-12-08T15:11:06Z
+FastSpring,fastspring.com,1,q05,0,,1,https://fastspring.com/merchant-of-record/,200,200,200,200,1217,YES,,,YES(index),940,20,no,2026-12-08T15:11:06Z
+Creem,creem.io,1,q03,1,q03,0,,200,200,200,200,2085,NO(html soft-404),,,YES,1058,46,no,2026-12-08T15:11:07Z
+Dodo Payments,dodopayments.com,1,q03,0,,0,,200,200,200,200,1036,YES,,,YES(index),5362,591,no,2026-12-08T15:11:07Z
+Autumn,useautumn.com,0,,0,,0,,200,200,200,200,1535,YES,,,YES,44,4,no,2026-12-08T15:11:04Z
+Recurly,recurly.com,0,,0,,0,,200,200,200,200,1321,YES,,,YES,1321,19,no,2026-12-08T15:11:04Z
+Zuora,zuora.com,0,,0,,0,,502,200,200,200,1774,NO(404),,,YES(index),0,0,yes,2026-12-08T15:11:04Z
+m3ter,m3ter.com,0,,0,,0,,200,200,200,200,894,NO(404),,,YES,199,2,no,2026-12-08T15:11:06Z
+Sequence,sequencehq.com,0,,0,,0,,200,200,200,200,2942,YES,,,YES,377,6,no,2026-12-08T15:11:06Z
+Campfire,campfire.ai,0,,0,,0,,200,200,200,200,481,YES,,,YES,377,34,no,2026-12-08T15:11:06Z
+Schematic,schematichq.com,0,,0,,0,,200,200,200,200,2351,YES,,,YES,395,32,no,2026-12-08T15:11:07Z

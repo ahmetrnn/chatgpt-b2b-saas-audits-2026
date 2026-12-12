@@ -1,0 +1,1237 @@
+{
+  "title": "E-Signature & Document Workflow APIs: ChatGPT audit",
+  "category": "esignature-api",
+  "publisher": "Wren GEO (wrengeo.com)",
+  "disclosure": "Wren GEO sells GEO services; no vendor paid for or reviewed this data.",
+  "chatgpt_run": {
+    "surface": "chatgpt.com logged-out, Web search on, fresh chat",
+    "first_question_at": "2026-12-08T15:03:07.541Z",
+    "last_question_at": "2026-12-08T15:12:07.120Z",
+    "models_reported": {
+      "gpt-6": 2,
+      "gpt-6-mini": 10
+    }
+  },
+  "crawl_at": "2026-12-08T15:15:19Z",
+  "definitions": {
+    "mentioned": "vendor name or alias appears anywhere in the answer",
+    "named_first": "first product ChatGPT tagged as an entity in the answer",
+    "cited": "a citation in the answer resolves to a URL on the vendor's domain"
+  },
+  "questions": [
+    {
+      "qid": "q01",
+      "question": "What is a self-hosted open-source alternative to DocuSign that a SaaS company can run on its own servers?",
+      "asked_at": "2026-12-08T15:03:07.541Z",
+      "model": "gpt-6",
+      "web_search_used": true,
+      "conversation_id": "6b181c28-a278-83ea-9c1e-b3d031dacc24",
+      "sources_consulted_count": 12,
+      "named_first": "Documenso",
+      "vendors_named": [
+        "DocuSeal",
+        "OpenSign"
+      ],
+      "other_brands": [
+        "Documenso",
+        "LibreSign"
+      ],
+      "cited_urls": [
+        "https://opensourcepicks.com/alternatives/docusign/",
+        "https://opensourcepicks.com/categories/e-signature/",
+        "https://opensourcehunter.com/open-source-docusign-alternatives/"
+      ]
+    },
+    {
+      "qid": "q02",
+      "question": "Which e-signature API offers pay-as-you-go pricing with no monthly minimum for a small SaaS app?",
+      "asked_at": "2026-12-08T15:04:45.781Z",
+      "model": "gpt-6",
+      "web_search_used": true,
+      "conversation_id": "6b181c87-8c94-83ea-bcb3-22a531aa315c",
+      "sources_consulted_count": 16,
+      "named_first": "Firma.dev",
+      "vendors_named": [
+        "SignWell"
+      ],
+      "other_brands": [
+        "Firma.dev",
+        "IgniSign",
+        "Sign API"
+      ],
+      "cited_urls": [
+        "https://firma.dev/pricing",
+        "https://www.signwell.com/api/",
+        "https://www.ignisign.io/",
+        "https://signapi.dev/en-gb/pricing"
+      ]
+    },
+    {
+      "qid": "q03",
+      "question": "Which embedded e-signature API does not charge per envelope or penalize high signing volume?",
+      "asked_at": "2026-12-08T15:05:45.873Z",
+      "model": "gpt-6-mini",
+      "web_search_used": true,
+      "conversation_id": "6b181cc3-06e0-83ea-a703-f43f150556db",
+      "sources_consulted_count": 24,
+      "named_first": "Documenso",
+      "vendors_named": [
+        "DocuSeal"
+      ],
+      "other_brands": [
+        "Documenso",
+        "SigPen",
+        "InfinitDoc"
+      ],
+      "cited_urls": [
+        "https://www.docuseal.com/pricing",
+        "https://documenso.com/self-hosted",
+        "https://www.sigpen.com/developers",
+        "https://infinitdoc.com/developers"
+      ]
+    },
+    {
+      "qid": "q04",
+      "question": "What is an affordable HIPAA-compliant e-signature tool for a small healthcare practice that will sign a BAA?",
+      "asked_at": "2026-12-08T15:06:44.388Z",
+      "model": "gpt-6-mini",
+      "web_search_used": true,
+      "conversation_id": "6b181cfb-ca48-83ea-b05f-c051bd5146f7",
+      "sources_consulted_count": 21,
+      "named_first": "SignWell",
+      "vendors_named": [
+        "SignWell",
+        "BoldSign",
+        "DocuSign",
+        "Dropbox Sign",
+        "PandaDoc"
+      ],
+      "other_brands": [
+        "Zoho Sign"
+      ],
+      "cited_urls": [
+        "https://www.signwell.com/security/",
+        "https://www.signwell.com/pricing/",
+        "https://www.boldsign.com/solutions/electronic-signature-for-healthcare-solutions/",
+        "https://support.boldsign.com/kb/article/21902/how-to-enable-hipaa-compliance-in-boldsign",
+        "https://boldsign.com/electronic-signature-pricing/",
+        "https://www.zoho.com/sign/compliance-with-hipaa.html",
+        "https://www.zoho.com/sign/esign-software.html",
+        "https://signatures.com/buyers-guides/which-e-signature-platforms-support-hipaa-compliance-and-at-what-tier/",
+        "https://www.curvecompliance.com/hipaa-compliant-e-signature"
+      ]
+    },
+    {
+      "qid": "q05",
+      "question": "Which e-signature provider supports eIDAS qualified electronic signatures (QES) for B2B contracts in the EU?",
+      "asked_at": "2026-12-08T15:07:34.816Z",
+      "model": "gpt-6-mini",
+      "web_search_used": true,
+      "conversation_id": "6b181d2e-1968-83ea-9735-7676406e34d7",
+      "sources_consulted_count": 25,
+      "named_first": "Skribble",
+      "vendors_named": [
+        "Skribble",
+        "DocuSign",
+        "Adobe Sign"
+      ],
+      "other_brands": [
+        "Namirial"
+      ],
+      "cited_urls": [
+        "https://ec.europa.eu/digital-building-blocks/sites/spaces/DIGITAL/pages/880312429/eSignature%2BFAQ",
+        "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02014R0910-20241018",
+        "https://www.skribble.com/en-eu/electronic-signature-software/",
+        "https://www2.skribble.com/en-eu/qes-software/",
+        "https://support.docusign.com/s/document-item?_LANG=enus&bundleId=xcm1643837555908&language=en_US&topicId=ref8d0f9ae4-02fd-475b-94de-53d4bb94884d.html",
+        "https://support.docusign.com/s/document-item?_LANG=enus&bundleId=xww1594245808169&language=en_US&topicId=iek1617724891136.html",
+        "https://www.namirial.com/en/company/certifications/",
+        "https://digital-strategy.ec.europa.eu/en/policies/eu-trusted-lists",
+        "https://single-market-economy.ec.europa.eu/document/download/a71b5d30-ed8b-4c27-809d-757cf5e6030f_en?filename=dpp_registry_user_guide_for_economic_operators.pdf&prefLang=el#page=33"
+      ]
+    },
+    {
+      "qid": "q06",
+      "question": "Which tool combines a secure investor data room with NDA signing before access for a startup fundraise?",
+      "asked_at": "2026-12-08T15:08:10.640Z",
+      "model": "gpt-6-mini",
+      "web_search_used": true,
+      "conversation_id": "6b181d59-2260-83ea-9f50-64d215cef1a2",
+      "sources_consulted_count": 17,
+      "named_first": "Digify",
+      "vendors_named": [],
+      "other_brands": [
+        "Digify",
+        "DocSend",
+        "Grow"
+      ],
+      "cited_urls": [
+        "https://digify.com/fundraising.html",
+        "https://digify.com/one-click-nda.html",
+        "https://www.docsend.com/",
+        "https://grow.webel.ai/product/data-room"
+      ]
+    },
+    {
+      "qid": "q07",
+      "question": "Which interactive web-based proposal tool lets B2B sales teams send proposals that buyers can accept and sign online?",
+      "asked_at": "2026-12-08T15:08:35.964Z",
+      "model": "gpt-6-mini",
+      "web_search_used": true,
+      "conversation_id": "6b181d72-0498-83ea-8df9-3ca10b60a0e1",
+      "sources_consulted_count": 12,
+      "named_first": "Qwilr",
+      "vendors_named": [
+        "Qwilr"
+      ],
+      "other_brands": [],
+      "cited_urls": [
+        "https://qwilr.com/role/sales-teams/",
+        "https://qwilr.com/welcome/proposals/",
+        "https://www.getaccept.com/product/proposal-software",
+        "https://www.getaccept.com/lp/proposal-software-a"
+      ]
+    },
+    {
+      "qid": "q08",
+      "question": "How can I embed PDF document signing inside my SaaS app with a React component and a Node.js backend?",
+      "asked_at": "2026-12-08T15:09:01.504Z",
+      "model": "gpt-6-mini",
+      "web_search_used": true,
+      "conversation_id": "6b181d8c-09fc-83ea-a56e-14722fa73b12",
+      "sources_consulted_count": 12,
+      "named_first": "",
+      "vendors_named": [
+        "DocuSign",
+        "Dropbox Sign"
+      ],
+      "other_brands": [],
+      "cited_urls": [
+        "https://developers.docusign.com/docs/esign-rest-api/how-to/request-signature-in-app-embedded",
+        "https://developers.hellosign.com/docs/walkthroughs/embedded-signing",
+        "https://sign.dropbox.com/blog/getting-started-with-the-hellosign-api-using-node-js"
+      ]
+    },
+    {
+      "qid": "q09",
+      "question": "DocuSign vs SignWell vs DocuSeal: which fits a 20-person SaaS company that needs an e-signature API?",
+      "asked_at": "2026-12-08T15:09:58.861Z",
+      "model": "gpt-6-mini",
+      "web_search_used": true,
+      "conversation_id": "6b181dc5-4598-83ea-bbdf-85aceb34839b",
+      "sources_consulted_count": 10,
+      "named_first": "DocuSign",
+      "vendors_named": [
+        "DocuSign",
+        "SignWell",
+        "DocuSeal"
+      ],
+      "other_brands": [],
+      "cited_urls": [
+        "https://www.signwell.com/api/",
+        "https://www.signwell.com/api-pricing/",
+        "https://www.docuseal.com/pricing",
+        "https://www.docuseal.com/signing-api",
+        "https://ecom.docusign.com/plans-and-pricing/developer"
+      ]
+    },
+    {
+      "qid": "q10",
+      "question": "What is a cheaper alternative to DocuSign for a small business that sends about 50 contracts a month?",
+      "asked_at": "2026-12-08T15:10:48.758Z",
+      "model": "gpt-6-mini",
+      "web_search_used": true,
+      "conversation_id": "6b181df7-3634-83ea-8e87-046373e40516",
+      "sources_consulted_count": 20,
+      "named_first": "BoldSign",
+      "vendors_named": [
+        "BoldSign",
+        "SignWell",
+        "Dropbox Sign",
+        "DocuSign"
+      ],
+      "other_brands": [
+        "Zoho Sign"
+      ],
+      "cited_urls": [
+        "https://boldsign.com/electronic-signature-pricing/",
+        "https://www.signwell.com/pricing/",
+        "https://signaturely.com/docusign-pricing",
+        "https://signatures.com/buyers-guides/how-much-does-e-signature-software-cost-2026-pricing-compared/"
+      ]
+    },
+    {
+      "qid": "q11",
+      "question": "Which white-label e-signature API can a vertical SaaS platform embed under its own brand?",
+      "asked_at": "2026-12-08T15:11:28.123Z",
+      "model": "gpt-6-mini",
+      "web_search_used": true,
+      "conversation_id": "6b181e1e-b518-83ea-95ee-ba3442ae2fb3",
+      "sources_consulted_count": 17,
+      "named_first": "SignWell",
+      "vendors_named": [
+        "SignWell",
+        "Dropbox Sign",
+        "SignNow",
+        "BoldSign"
+      ],
+      "other_brands": [
+        "Documenso"
+      ],
+      "cited_urls": [
+        "https://www.signwell.com/api/",
+        "https://www.signwell.com/solutions/embedded-signatures/",
+        "https://www.signwell.com/api/?via=integrations",
+        "https://sign.dropbox.com/products/dropbox-sign-api",
+        "https://sign.dropbox.com/en-GB/products/dropbox-sign-api/pricing",
+        "https://sign.dropbox.com/developers",
+        "https://www.signnow.com/developers/signnow-partner-integration-guide",
+        "https://www.signwell.com/resources/white-label-electronic-signature-software/",
+        "https://boldsign.com/embedded-signatures/",
+        "https://unified.to/blog/12_e_signature_apis_to_integrate_with_in_2026_docusign_adobe_acrobat_sign_dropbox_sign_and_unified_e_signature_apis",
+        "https://www.nodshake.com/guides/white-label-esignature"
+      ]
+    },
+    {
+      "qid": "q12",
+      "question": "Which e-signature API lets AI agents send documents for signature programmatically, for example through an MCP server?",
+      "asked_at": "2026-12-08T15:12:07.120Z",
+      "model": "gpt-6-mini",
+      "web_search_used": true,
+      "conversation_id": "6b181e45-d044-83ea-b847-e1d7083bdc27",
+      "sources_consulted_count": 15,
+      "named_first": "DocuSign",
+      "vendors_named": [
+        "DocuSign",
+        "BoldSign",
+        "SignWell",
+        "Dropbox Sign"
+      ],
+      "other_brands": [
+        "SignatureAPI"
+      ],
+      "cited_urls": [
+        "https://developers.docusign.com/platform/mcp-server/mcp-tools",
+        "https://dxe-demo.docusign.com/blog/developers/docusign-mcp-server-general-availability",
+        "https://developers.boldsign.com/boldsign-mcp-server/overview/",
+        "https://www.signwell.com/mcp/",
+        "https://www.signwell.com/solutions/ai-agents-and-workflows/",
+        "https://signatureapi.com/blog/mcp-server"
+      ]
+    }
+  ],
+  "companies": [
+    {
+      "company": "DocuSign",
+      "domain": "docusign.com",
+      "mentioned_in": 6,
+      "mentioned_qids": "q04 q05 q08 q09 q10 q12",
+      "named_first": 2,
+      "named_first_qids": "q09 q12",
+      "cited_in": 4,
+      "cited_urls": "https://developers.docusign.com/docs/esign-rest-api/how-to/request-signature-in-app-embedded https://developers.docusign.com/platform/mcp-server/mcp-tools https://dxe-demo.docusign.com/blog/developers/docusign-mcp-server-general-availability https://ecom.docusign.com/plans-and-pricing/developer https://support.docusign.com/s/document-item?_LANG=enus&bundleId=xcm1643837555908&language=en_US&topicId=ref8d0f9ae4-02fd-475b-94de-53d4bb94884d.html https://support.docusign.com/s/document-item?_LANG=enus&bundleId=xww1594245808169&language=en_US&topicId=iek1617724891136.html",
+      "linked_in": 4,
+      "hq": "San Francisco CA, US",
+      "scan": {
+        "domain": "docusign.com",
+        "scanned_at": "2026-12-08T15:14:38Z",
+        "browser_home": "200",
+        "oai_searchbot_home": "200",
+        "gptbot_home": "200",
+        "claudebot_home": "200",
+        "final_host": "www.docusign.com",
+        "home_words_no_js": 1963,
+        "words_source": "oai_searchbot",
+        "hq_hint_de_at": "",
+        "robots_status": "200",
+        "robots_gptbot": "",
+        "robots_oai_searchbot": "",
+        "robots_claudebot": "",
+        "llms_txt": "NO(404)",
+        "sitemap_status": "YES(index)",
+        "sitemap_urls": 2021,
+        "vs_pages_count": 8,
+        "vs_examples": "https://www.docusign.com/en-gb/blog/docusign-vs-llms-docusigns-ai-advantage https://www.docusign.com/en-gb/blog/digital-signature-online-vs-electronic-signature https://www.docusign.com/en-gb/vs/docusign-vs-adobe-sign",
+        "sitemap_children_total": 64,
+        "sitemap_children_scanned": 4,
+        "sitemap_partial": "yes",
+        "sitemap_tried": "/sitemap.xml:200",
+        "scan_seconds": 4.5
+      }
+    },
+    {
+      "company": "PandaDoc",
+      "domain": "pandadoc.com",
+      "mentioned_in": 1,
+      "mentioned_qids": "q04",
+      "named_first": 0,
+      "named_first_qids": "",
+      "cited_in": 0,
+      "cited_urls": "",
+      "linked_in": 0,
+      "hq": "San Francisco CA, US",
+      "scan": {
+        "domain": "pandadoc.com",
+        "scanned_at": "2026-12-08T15:14:38Z",
+        "browser_home": "200",
+        "oai_searchbot_home": "200",
+        "gptbot_home": "200",
+        "claudebot_home": "200",
+        "final_host": "www.pandadoc.com",
+        "home_words_no_js": 1183,
+        "words_source": "oai_searchbot",
+        "hq_hint_de_at": "",
+        "robots_status": "200",
+        "robots_gptbot": "",
+        "robots_oai_searchbot": "",
+        "robots_claudebot": "",
+        "llms_txt": "YES",
+        "sitemap_status": "YES(index)",
+        "sitemap_urls": 4543,
+        "vs_pages_count": 228,
+        "vs_examples": "https://www.pandadoc.com/developer-api/signnow-api-vs-pandadoc-api/ https://www.pandadoc.com/developer-api/eversign-api-vs-pandadoc-api/ https://www.pandadoc.com/developer-api/adobe-sign-api-vs-pandadoc-api/",
+        "sitemap_children_total": 5,
+        "sitemap_children_scanned": 4,
+        "sitemap_partial": "no",
+        "sitemap_tried": "/sitemap_index.xml:200",
+        "scan_seconds": 41.1
+      }
+    },
+    {
+      "company": "Dropbox Sign",
+      "domain": "sign.dropbox.com",
+      "mentioned_in": 5,
+      "mentioned_qids": "q04 q08 q10 q11 q12",
+      "named_first": 0,
+      "named_first_qids": "",
+      "cited_in": 2,
+      "cited_urls": "https://developers.hellosign.com/docs/walkthroughs/embedded-signing https://sign.dropbox.com/blog/getting-started-with-the-hellosign-api-using-node-js https://sign.dropbox.com/developers https://sign.dropbox.com/en-GB/products/dropbox-sign-api/pricing https://sign.dropbox.com/products/dropbox-sign-api",
+      "linked_in": 4,
+      "hq": "San Francisco CA, US",
+      "scan": {
+        "domain": "sign.dropbox.com",
+        "scanned_at": "2026-12-08T15:14:38Z",
+        "browser_home": "200",
+        "oai_searchbot_home": "200",
+        "gptbot_home": "200",
+        "claudebot_home": "200",
+        "final_host": "sign.dropbox.com",
+        "home_words_no_js": 536,
+        "words_source": "oai_searchbot",
+        "hq_hint_de_at": "",
+        "robots_status": "200",
+        "robots_gptbot": "",
+        "robots_oai_searchbot": "",
+        "robots_claudebot": "",
+        "llms_txt": "NO(404)",
+        "sitemap_status": "YES",
+        "sitemap_urls": 10667,
+        "vs_pages_count": 109,
+        "vs_examples": "https://sign.dropbox.com/blog/building-vs-buying-an-esignature-api https://sign.dropbox.com/blog/wet-signatures-vs-esignatures https://sign.dropbox.com/blog/when-to-use-a-memorandum-of-understanding-vs-a-contract",
+        "sitemap_children_total": 0,
+        "sitemap_children_scanned": 0,
+        "sitemap_partial": "no",
+        "sitemap_tried": "/sitemap.xml:200",
+        "scan_seconds": 1.8
+      }
+    },
+    {
+      "company": "Adobe Sign",
+      "domain": "adobe.com",
+      "mentioned_in": 1,
+      "mentioned_qids": "q05",
+      "named_first": 0,
+      "named_first_qids": "",
+      "cited_in": 0,
+      "cited_urls": "",
+      "linked_in": 1,
+      "hq": "San Jose CA, US",
+      "scan": {
+        "domain": "adobe.com",
+        "scanned_at": "2026-12-08T15:14:38Z",
+        "browser_home": "403",
+        "oai_searchbot_home": "403",
+        "gptbot_home": "403",
+        "claudebot_home": "403",
+        "final_host": "www.adobe.com",
+        "home_words_no_js": "",
+        "words_source": "none",
+        "hq_hint_de_at": "",
+        "robots_status": "403",
+        "robots_gptbot": "",
+        "robots_oai_searchbot": "",
+        "robots_claudebot": "",
+        "llms_txt": "NO(403)",
+        "sitemap_status": "NO(403[oai-ua])",
+        "sitemap_urls": "",
+        "vs_pages_count": "",
+        "vs_examples": "",
+        "sitemap_children_total": "",
+        "sitemap_children_scanned": "",
+        "sitemap_partial": "",
+        "sitemap_tried": "/sitemap.xml:403[oai-ua] /sitemap_index.xml:403[oai-ua]",
+        "scan_seconds": 3.3
+      }
+    },
+    {
+      "company": "SignWell",
+      "domain": "signwell.com",
+      "mentioned_in": 6,
+      "mentioned_qids": "q02 q04 q09 q10 q11 q12",
+      "named_first": 2,
+      "named_first_qids": "q04 q11",
+      "cited_in": 6,
+      "cited_urls": "https://www.signwell.com/api-pricing/ https://www.signwell.com/api/ https://www.signwell.com/api/?via=integrations https://www.signwell.com/mcp/ https://www.signwell.com/pricing/ https://www.signwell.com/resources/white-label-electronic-signature-software/ https://www.signwell.com/security/ https://www.signwell.com/solutions/ai-agents-and-workflows/ https://www.signwell.com/solutions/embedded-signatures/",
+      "linked_in": 6,
+      "hq": "Portland OR, US",
+      "scan": {
+        "domain": "signwell.com",
+        "scanned_at": "2026-12-08T15:14:38Z",
+        "browser_home": "200",
+        "oai_searchbot_home": "200",
+        "gptbot_home": "200",
+        "claudebot_home": "200",
+        "final_host": "www.signwell.com",
+        "home_words_no_js": 1952,
+        "words_source": "oai_searchbot",
+        "hq_hint_de_at": "",
+        "robots_status": "200",
+        "robots_gptbot": "",
+        "robots_oai_searchbot": "",
+        "robots_claudebot": "",
+        "llms_txt": "YES",
+        "sitemap_status": "YES",
+        "sitemap_urls": 108,
+        "vs_pages_count": 7,
+        "vs_examples": "https://www.signwell.com/adobe-sign-alternative/ https://www.signwell.com/dochub-alternative/ https://www.signwell.com/docusign-alternative/",
+        "sitemap_children_total": 0,
+        "sitemap_children_scanned": 0,
+        "sitemap_partial": "no",
+        "sitemap_tried": "/sitemap.xml:200",
+        "scan_seconds": 5.9
+      }
+    },
+    {
+      "company": "DocuSeal",
+      "domain": "docuseal.com",
+      "mentioned_in": 3,
+      "mentioned_qids": "q01 q03 q09",
+      "named_first": 0,
+      "named_first_qids": "",
+      "cited_in": 2,
+      "cited_urls": "https://www.docuseal.com/pricing https://www.docuseal.com/signing-api",
+      "linked_in": 2,
+      "hq": "Chicago IL, US",
+      "scan": {
+        "domain": "docuseal.com",
+        "scanned_at": "2026-12-08T15:14:38Z",
+        "browser_home": "200",
+        "oai_searchbot_home": "200",
+        "gptbot_home": "200",
+        "claudebot_home": "200",
+        "final_host": "www.docuseal.com",
+        "home_words_no_js": 2073,
+        "words_source": "oai_searchbot",
+        "hq_hint_de_at": "",
+        "robots_status": "200",
+        "robots_gptbot": "",
+        "robots_oai_searchbot": "",
+        "robots_claudebot": "",
+        "llms_txt": "YES",
+        "sitemap_status": "YES",
+        "sitemap_urls": 339,
+        "vs_pages_count": 4,
+        "vs_examples": "https://www.docuseal.com/blog/docuseal-a-free-document-signing-alternative https://www.docuseal.com/blog/why-we-are-bootstrapping-an-open-source-docusign-alternative https://www.docuseal.com/blog/top-5-docusign-alternatives",
+        "sitemap_children_total": 0,
+        "sitemap_children_scanned": 0,
+        "sitemap_partial": "no",
+        "sitemap_tried": "/sitemap.xml:200",
+        "scan_seconds": 2.7
+      }
+    },
+    {
+      "company": "BoldSign",
+      "domain": "boldsign.com",
+      "mentioned_in": 4,
+      "mentioned_qids": "q04 q10 q11 q12",
+      "named_first": 1,
+      "named_first_qids": "q10",
+      "cited_in": 4,
+      "cited_urls": "https://boldsign.com/electronic-signature-pricing/ https://boldsign.com/embedded-signatures/ https://developers.boldsign.com/boldsign-mcp-server/overview/ https://support.boldsign.com/kb/article/21902/how-to-enable-hipaa-compliance-in-boldsign https://www.boldsign.com/solutions/electronic-signature-for-healthcare-solutions/",
+      "linked_in": 4,
+      "hq": "Morrisville NC, US (Syncfusion)",
+      "scan": {
+        "domain": "boldsign.com",
+        "scanned_at": "2026-12-08T15:14:38Z",
+        "browser_home": "200",
+        "oai_searchbot_home": "200",
+        "gptbot_home": "200",
+        "claudebot_home": "200",
+        "final_host": "boldsign.com",
+        "home_words_no_js": 2450,
+        "words_source": "oai_searchbot",
+        "hq_hint_de_at": "",
+        "robots_status": "200",
+        "robots_gptbot": "",
+        "robots_oai_searchbot": "",
+        "robots_claudebot": "",
+        "llms_txt": "YES",
+        "sitemap_status": "YES(index)",
+        "sitemap_urls": 1282,
+        "vs_pages_count": 42,
+        "vs_examples": "https://boldsign.com/alternatives/ https://boldsign.com/alternatives/adobesign/ https://boldsign.com/alternatives/docusign-api/",
+        "sitemap_children_total": 1,
+        "sitemap_children_scanned": 1,
+        "sitemap_partial": "no",
+        "sitemap_tried": "/sitemap.xml:200",
+        "scan_seconds": 1.8
+      }
+    },
+    {
+      "company": "SignNow",
+      "domain": "signnow.com",
+      "mentioned_in": 1,
+      "mentioned_qids": "q11",
+      "named_first": 0,
+      "named_first_qids": "",
+      "cited_in": 1,
+      "cited_urls": "https://www.signnow.com/developers/signnow-partner-integration-guide",
+      "linked_in": 1,
+      "hq": "Boston MA, US (airSlate)",
+      "scan": {
+        "domain": "signnow.com",
+        "scanned_at": "2026-12-08T15:14:38Z",
+        "browser_home": "200",
+        "oai_searchbot_home": "200",
+        "gptbot_home": "200",
+        "claudebot_home": "200",
+        "final_host": "www.signnow.com",
+        "home_words_no_js": 6469,
+        "words_source": "oai_searchbot",
+        "hq_hint_de_at": "",
+        "robots_status": "200",
+        "robots_gptbot": "",
+        "robots_oai_searchbot": "",
+        "robots_claudebot": "",
+        "llms_txt": "YES",
+        "sitemap_status": "YES(index)",
+        "sitemap_urls": 0,
+        "vs_pages_count": 0,
+        "vs_examples": "",
+        "sitemap_children_total": 58,
+        "sitemap_children_scanned": 0,
+        "sitemap_partial": "yes",
+        "sitemap_tried": "/sitemap.xml:200",
+        "scan_seconds": 9.2
+      }
+    },
+    {
+      "company": "SignRequest",
+      "domain": "signrequest.com",
+      "mentioned_in": 0,
+      "mentioned_qids": "",
+      "named_first": 0,
+      "named_first_qids": "",
+      "cited_in": 0,
+      "cited_urls": "",
+      "linked_in": 0,
+      "hq": "Amsterdam, Netherlands (Box-owned)",
+      "scan": {
+        "domain": "signrequest.com",
+        "scanned_at": "2026-12-08T15:14:38Z",
+        "browser_home": "200",
+        "oai_searchbot_home": "200",
+        "gptbot_home": "200",
+        "claudebot_home": "200",
+        "final_host": "signrequest.com",
+        "home_words_no_js": 82,
+        "words_source": "oai_searchbot",
+        "hq_hint_de_at": "",
+        "robots_status": "200",
+        "robots_gptbot": "disallow_all(*)",
+        "robots_oai_searchbot": "disallow_all(*)",
+        "robots_claudebot": "disallow_all(*)",
+        "llms_txt": "NO(404)",
+        "sitemap_status": "YES(index)",
+        "sitemap_urls": 2,
+        "vs_pages_count": 0,
+        "vs_examples": "",
+        "sitemap_children_total": 2,
+        "sitemap_children_scanned": 1,
+        "sitemap_partial": "no",
+        "sitemap_tried": "/sitemap_index.xml:200",
+        "scan_seconds": 3.3
+      }
+    },
+    {
+      "company": "Yousign",
+      "domain": "yousign.com",
+      "mentioned_in": 0,
+      "mentioned_qids": "",
+      "named_first": 0,
+      "named_first_qids": "",
+      "cited_in": 0,
+      "cited_urls": "",
+      "linked_in": 0,
+      "hq": "France (Youtrust SAS)",
+      "scan": {
+        "domain": "yousign.com",
+        "scanned_at": "2026-12-08T15:14:38Z",
+        "browser_home": "200",
+        "oai_searchbot_home": "200",
+        "gptbot_home": "200",
+        "claudebot_home": "200",
+        "final_host": "youtrust.com",
+        "home_words_no_js": 734,
+        "words_source": "oai_searchbot",
+        "hq_hint_de_at": "",
+        "robots_status": "200",
+        "robots_gptbot": "",
+        "robots_oai_searchbot": "",
+        "robots_claudebot": "",
+        "llms_txt": "YES",
+        "sitemap_status": "YES",
+        "sitemap_urls": 2617,
+        "vs_pages_count": 46,
+        "vs_examples": "https://youtrust.com/hellosign-alternative https://youtrust.com/de-de/hellosign-alternativen https://youtrust.com/alternative/universign",
+        "sitemap_children_total": 0,
+        "sitemap_children_scanned": 0,
+        "sitemap_partial": "no",
+        "sitemap_tried": "/sitemap.xml:200",
+        "scan_seconds": 2.0
+      }
+    },
+    {
+      "company": "Skribble",
+      "domain": "skribble.com",
+      "mentioned_in": 1,
+      "mentioned_qids": "q05",
+      "named_first": 1,
+      "named_first_qids": "q05",
+      "cited_in": 1,
+      "cited_urls": "https://www.skribble.com/en-eu/electronic-signature-software/ https://www2.skribble.com/en-eu/qes-software/",
+      "linked_in": 1,
+      "hq": "Zurich, Switzerland",
+      "scan": {
+        "domain": "skribble.com",
+        "scanned_at": "2026-12-08T15:14:38Z",
+        "browser_home": "200",
+        "oai_searchbot_home": "200",
+        "gptbot_home": "200",
+        "claudebot_home": "200",
+        "final_host": "www.skribble.com",
+        "home_words_no_js": 568,
+        "words_source": "oai_searchbot",
+        "hq_hint_de_at": "",
+        "robots_status": "200",
+        "robots_gptbot": "",
+        "robots_oai_searchbot": "",
+        "robots_claudebot": "",
+        "llms_txt": "NO(404)",
+        "sitemap_status": "YES(index)",
+        "sitemap_urls": 1293,
+        "vs_pages_count": 58,
+        "vs_examples": "https://www.skribble.com/en-eu/skribble-in-comparison/ https://www.skribble.com/en-eu/blog/adobesign-alternative/ https://www.skribble.com/en-eu/blog/pandadoc-alternative/",
+        "sitemap_children_total": 5,
+        "sitemap_children_scanned": 5,
+        "sitemap_partial": "no",
+        "sitemap_tried": "/sitemap.xml:200",
+        "scan_seconds": 5.0
+      }
+    },
+    {
+      "company": "OpenSign",
+      "domain": "opensignlabs.com",
+      "mentioned_in": 1,
+      "mentioned_qids": "q01",
+      "named_first": 0,
+      "named_first_qids": "",
+      "cited_in": 0,
+      "cited_urls": "",
+      "linked_in": 1,
+      "hq": "India (Qik Innovations Private Limited)",
+      "scan": {
+        "domain": "opensignlabs.com",
+        "scanned_at": "2026-12-08T15:14:38Z",
+        "browser_home": "200",
+        "oai_searchbot_home": "200",
+        "gptbot_home": "200",
+        "claudebot_home": "200",
+        "final_host": "www.opensignlabs.com",
+        "home_words_no_js": 273,
+        "words_source": "oai_searchbot",
+        "hq_hint_de_at": "",
+        "robots_status": "200",
+        "robots_gptbot": "",
+        "robots_oai_searchbot": "",
+        "robots_claudebot": "",
+        "llms_txt": "NO(404)",
+        "sitemap_status": "YES",
+        "sitemap_urls": 57,
+        "vs_pages_count": 15,
+        "vs_examples": "https://www.opensignlabs.com/free-docusign-alternative https://www.opensignlabs.com/docusign-alternatives https://www.opensignlabs.com/open-source-docusign-alternative",
+        "sitemap_children_total": 0,
+        "sitemap_children_scanned": 0,
+        "sitemap_partial": "no",
+        "sitemap_tried": "/sitemap.xml:200",
+        "scan_seconds": 2.4
+      }
+    },
+    {
+      "company": "Papermark",
+      "domain": "papermark.com",
+      "mentioned_in": 0,
+      "mentioned_qids": "",
+      "named_first": 0,
+      "named_first_qids": "",
+      "cited_in": 0,
+      "cited_urls": "",
+      "linked_in": 0,
+      "hq": "Munich, Germany",
+      "scan": {
+        "domain": "papermark.com",
+        "scanned_at": "2026-12-08T15:14:40Z",
+        "browser_home": "200",
+        "oai_searchbot_home": "200",
+        "gptbot_home": "200",
+        "claudebot_home": "200",
+        "final_host": "www.papermark.com",
+        "home_words_no_js": 783,
+        "words_source": "oai_searchbot",
+        "hq_hint_de_at": "",
+        "robots_status": "200",
+        "robots_gptbot": "",
+        "robots_oai_searchbot": "",
+        "robots_claudebot": "",
+        "llms_txt": "YES",
+        "sitemap_status": "YES",
+        "sitemap_urls": 2639,
+        "vs_pages_count": 88,
+        "vs_examples": "https://www.papermark.com/docsend-alternatives https://www.papermark.com/digify-alternatives https://www.papermark.com/pandadoc-alternatives",
+        "sitemap_children_total": 0,
+        "sitemap_children_scanned": 0,
+        "sitemap_partial": "no",
+        "sitemap_tried": "/sitemap.xml:200",
+        "scan_seconds": 4.6
+      }
+    },
+    {
+      "company": "Qwilr",
+      "domain": "qwilr.com",
+      "mentioned_in": 1,
+      "mentioned_qids": "q07",
+      "named_first": 1,
+      "named_first_qids": "q07",
+      "cited_in": 1,
+      "cited_urls": "https://qwilr.com/role/sales-teams/ https://qwilr.com/welcome/proposals/",
+      "linked_in": 1,
+      "hq": "Sydney, Australia",
+      "scan": {
+        "domain": "qwilr.com",
+        "scanned_at": "2026-12-08T15:14:40Z",
+        "browser_home": "200",
+        "oai_searchbot_home": "200",
+        "gptbot_home": "200",
+        "claudebot_home": "200",
+        "final_host": "qwilr.com",
+        "home_words_no_js": 1080,
+        "words_source": "oai_searchbot",
+        "hq_hint_de_at": "",
+        "robots_status": "200",
+        "robots_gptbot": "",
+        "robots_oai_searchbot": "",
+        "robots_claudebot": "",
+        "llms_txt": "YES",
+        "sitemap_status": "YES",
+        "sitemap_urls": 843,
+        "vs_pages_count": 31,
+        "vs_examples": "https://qwilr.com/blog/adobe-sign-vs-docusign-vs-dropbox-sign/ https://qwilr.com/blog/adobe-sign-vs-docusign/ https://qwilr.com/blog/amendments-vs-addendums/",
+        "sitemap_children_total": 0,
+        "sitemap_children_scanned": 0,
+        "sitemap_partial": "no",
+        "sitemap_tried": "/sitemap.xml:200",
+        "scan_seconds": 3.0
+      }
+    },
+    {
+      "company": "Proposify",
+      "domain": "proposify.com",
+      "mentioned_in": 0,
+      "mentioned_qids": "",
+      "named_first": 0,
+      "named_first_qids": "",
+      "cited_in": 0,
+      "cited_urls": "",
+      "linked_in": 0,
+      "hq": "Halifax NS, Canada",
+      "scan": {
+        "domain": "proposify.com",
+        "scanned_at": "2026-12-08T15:14:40Z",
+        "browser_home": "200",
+        "oai_searchbot_home": "200",
+        "gptbot_home": "200",
+        "claudebot_home": "200",
+        "final_host": "www.proposify.com",
+        "home_words_no_js": 2009,
+        "words_source": "oai_searchbot",
+        "hq_hint_de_at": "",
+        "robots_status": "200",
+        "robots_gptbot": "",
+        "robots_oai_searchbot": "",
+        "robots_claudebot": "",
+        "llms_txt": "NO(404)",
+        "sitemap_status": "YES",
+        "sitemap_urls": 635,
+        "vs_pages_count": 26,
+        "vs_examples": "https://www.proposify.com/blog/loopio-alternatives https://www.proposify.com/blog/hiring-agency-developers-vs-startup-developers https://www.proposify.com/blog/docusign-alternatives",
+        "sitemap_children_total": 0,
+        "sitemap_children_scanned": 0,
+        "sitemap_partial": "no",
+        "sitemap_tried": "/sitemap.xml:200",
+        "scan_seconds": 3.6
+      }
+    },
+    {
+      "company": "Better Proposals",
+      "domain": "betterproposals.io",
+      "mentioned_in": 0,
+      "mentioned_qids": "",
+      "named_first": 0,
+      "named_first_qids": "",
+      "cited_in": 0,
+      "cited_urls": "",
+      "linked_in": 0,
+      "hq": "London, UK",
+      "scan": {
+        "domain": "betterproposals.io",
+        "scanned_at": "2026-12-08T15:14:41Z",
+        "browser_home": "200",
+        "oai_searchbot_home": "200",
+        "gptbot_home": "200",
+        "claudebot_home": "200",
+        "final_host": "betterproposals.io",
+        "home_words_no_js": 1734,
+        "words_source": "oai_searchbot",
+        "hq_hint_de_at": "",
+        "robots_status": "200",
+        "robots_gptbot": "",
+        "robots_oai_searchbot": "",
+        "robots_claudebot": "",
+        "llms_txt": "YES",
+        "sitemap_status": "YES(index)",
+        "sitemap_urls": 481,
+        "vs_pages_count": 40,
+        "vs_examples": "https://betterproposals.io/alternatives/ https://betterproposals.io/alternatives/adobe-sign https://betterproposals.io/alternatives/bidsketch",
+        "sitemap_children_total": 2,
+        "sitemap_children_scanned": 1,
+        "sitemap_partial": "no",
+        "sitemap_tried": "/sitemap.xml:200",
+        "scan_seconds": 1.8
+      }
+    },
+    {
+      "company": "Signbee",
+      "domain": "signb.ee",
+      "mentioned_in": 0,
+      "mentioned_qids": "",
+      "named_first": 0,
+      "named_first_qids": "",
+      "cited_in": 0,
+      "cited_urls": "",
+      "linked_in": 0,
+      "hq": "UK (B2bee Ltd)",
+      "scan": {
+        "domain": "signb.ee",
+        "scanned_at": "2026-12-08T15:14:41Z",
+        "browser_home": "200",
+        "oai_searchbot_home": "200",
+        "gptbot_home": "200",
+        "claudebot_home": "200",
+        "final_host": "signb.ee",
+        "home_words_no_js": 705,
+        "words_source": "oai_searchbot",
+        "hq_hint_de_at": "",
+        "robots_status": "200",
+        "robots_gptbot": "",
+        "robots_oai_searchbot": "",
+        "robots_claudebot": "",
+        "llms_txt": "YES",
+        "sitemap_status": "YES",
+        "sitemap_urls": 510,
+        "vs_pages_count": 95,
+        "vs_examples": "https://signb.ee/blog/open-source-e-signature-api-comparison https://signb.ee/blog/mcp-streamable-http-vs-stdio-remote-agent-signing https://signb.ee/blog/us-ueta-vs-esign-act-state-by-state-developer-guide",
+        "sitemap_children_total": 0,
+        "sitemap_children_scanned": 0,
+        "sitemap_partial": "no",
+        "sitemap_tried": "/sitemap.xml:200",
+        "scan_seconds": 1.5
+      }
+    },
+    {
+      "company": "Verdocs",
+      "domain": "verdocs.com",
+      "mentioned_in": 0,
+      "mentioned_qids": "",
+      "named_first": 0,
+      "named_first_qids": "",
+      "cited_in": 0,
+      "cited_urls": "",
+      "linked_in": 0,
+      "hq": "New York NY, US",
+      "scan": {
+        "domain": "verdocs.com",
+        "scanned_at": "2026-12-08T15:14:42Z",
+        "browser_home": "200",
+        "oai_searchbot_home": "200",
+        "gptbot_home": "200",
+        "claudebot_home": "200",
+        "final_host": "verdocs.com",
+        "home_words_no_js": 1445,
+        "words_source": "oai_searchbot",
+        "hq_hint_de_at": "",
+        "robots_status": "200",
+        "robots_gptbot": "",
+        "robots_oai_searchbot": "",
+        "robots_claudebot": "",
+        "llms_txt": "YES",
+        "sitemap_status": "YES",
+        "sitemap_urls": 181,
+        "vs_pages_count": 43,
+        "vs_examples": "https://verdocs.com/answers/esign-act-vs-ueta https://verdocs.com/compare/docusign https://verdocs.com/compare/adobe-sign",
+        "sitemap_children_total": 0,
+        "sitemap_children_scanned": 0,
+        "sitemap_partial": "no",
+        "sitemap_tried": "/sitemap.xml:200",
+        "scan_seconds": 1.1
+      }
+    },
+    {
+      "company": "SignEasy",
+      "domain": "signeasy.com",
+      "mentioned_in": 0,
+      "mentioned_qids": "",
+      "named_first": 0,
+      "named_first_qids": "",
+      "cited_in": 0,
+      "cited_urls": "",
+      "linked_in": 0,
+      "hq": "Dallas TX, US / Bengaluru, India",
+      "scan": {
+        "domain": "signeasy.com",
+        "scanned_at": "2026-12-08T15:14:42Z",
+        "browser_home": "200",
+        "oai_searchbot_home": "200",
+        "gptbot_home": "403",
+        "claudebot_home": "403",
+        "final_host": "signeasy.com",
+        "home_words_no_js": 1278,
+        "words_source": "oai_searchbot",
+        "hq_hint_de_at": "",
+        "robots_status": "200",
+        "robots_gptbot": "",
+        "robots_oai_searchbot": "",
+        "robots_claudebot": "",
+        "llms_txt": "YES",
+        "sitemap_status": "YES",
+        "sitemap_urls": 1012,
+        "vs_pages_count": 58,
+        "vs_examples": "https://signeasy.com/alternative https://signeasy.com/alternative/adobe-sign-vs-docusign-vs-signeasy https://signeasy.com/alternative/adobe-sign-vs-signnow-vs-signeasy",
+        "sitemap_children_total": 0,
+        "sitemap_children_scanned": 0,
+        "sitemap_partial": "no",
+        "sitemap_tried": "/sitemap.xml:200",
+        "scan_seconds": 1.3
+      }
+    },
+    {
+      "company": "Formstack Sign",
+      "domain": "formstack.com",
+      "mentioned_in": 0,
+      "mentioned_qids": "",
+      "named_first": 0,
+      "named_first_qids": "",
+      "cited_in": 0,
+      "cited_urls": "",
+      "linked_in": 0,
+      "hq": "Indianapolis IN, US (Intellistack, LLC)",
+      "scan": {
+        "domain": "formstack.com",
+        "scanned_at": "2026-12-08T15:14:43Z",
+        "browser_home": "200",
+        "oai_searchbot_home": "200",
+        "gptbot_home": "200",
+        "claudebot_home": "200",
+        "final_host": "formstack.com",
+        "home_words_no_js": 1013,
+        "words_source": "oai_searchbot",
+        "hq_hint_de_at": "",
+        "robots_status": "200",
+        "robots_gptbot": "",
+        "robots_oai_searchbot": "",
+        "robots_claudebot": "",
+        "llms_txt": "YES",
+        "sitemap_status": "YES",
+        "sitemap_urls": 2417,
+        "vs_pages_count": 48,
+        "vs_examples": "https://www.formstack.com/docusign-alternative https://www.formstack.com/alternative/123formbuilder https://www.formstack.com/alternative/adobe-formscentral",
+        "sitemap_children_total": 0,
+        "sitemap_children_scanned": 0,
+        "sitemap_partial": "no",
+        "sitemap_tried": "/sitemap.xml:200",
+        "scan_seconds": 1.7
+      }
+    }
+  ],
+  "other_brands_named": [
+    [
+      "Documenso",
+      3
+    ],
+    [
+      "Zoho Sign",
+      2
+    ],
+    [
+      "LibreSign",
+      1
+    ],
+    [
+      "Firma.dev",
+      1
+    ],
+    [
+      "IgniSign",
+      1
+    ],
+    [
+      "Sign API",
+      1
+    ],
+    [
+      "SigPen",
+      1
+    ],
+    [
+      "InfinitDoc",
+      1
+    ],
+    [
+      "Namirial",
+      1
+    ],
+    [
+      "Digify",
+      1
+    ],
+    [
+      "DocSend",
+      1
+    ],
+    [
+      "Grow",
+      1
+    ],
+    [
+      "SignatureAPI",
+      1
+    ]
+  ],
+  "third_party_domains_cited": [
+    [
+      "opensourcepicks.com",
+      2
+    ],
+    [
+      "zoho.com",
+      2
+    ],
+    [
+      "signatures.com",
+      2
+    ],
+    [
+      "digify.com",
+      2
+    ],
+    [
+      "getaccept.com",
+      2
+    ],
+    [
+      "opensourcehunter.com",
+      1
+    ],
+    [
+      "firma.dev",
+      1
+    ],
+    [
+      "ignisign.io",
+      1
+    ],
+    [
+      "signapi.dev",
+      1
+    ],
+    [
+      "documenso.com",
+      1
+    ],
+    [
+      "sigpen.com",
+      1
+    ],
+    [
+      "infinitdoc.com",
+      1
+    ],
+    [
+      "curvecompliance.com",
+      1
+    ],
+    [
+      "ec.europa.eu",
+      1
+    ],
+    [
+      "eur-lex.europa.eu",
+      1
+    ],
+    [
+      "namirial.com",
+      1
+    ],
+    [
+      "digital-strategy.ec.europa.eu",
+      1
+    ],
+    [
+      "single-market-economy.ec.europa.eu",
+      1
+    ],
+    [
+      "docsend.com",
+      1
+    ],
+    [
+      "grow.webel.ai",
+      1
+    ],
+    [
+      "signaturely.com",
+      1
+    ],
+    [
+      "unified.to",
+      1
+    ],
+    [
+      "nodshake.com",
+      1
+    ],
+    [
+      "signatureapi.com",
+      1
+    ]
+  ]
+}

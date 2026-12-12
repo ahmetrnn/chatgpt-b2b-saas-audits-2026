@@ -1,0 +1,1380 @@
+{
+  "title": "Customer Support & AI Helpdesk: ChatGPT audit",
+  "category": "customer-support-ai-helpdesk",
+  "publisher": "Wren GEO (wrengeo.com)",
+  "disclosure": "Wren GEO sells GEO services; no vendor paid for or reviewed this data.",
+  "chatgpt_run": {
+    "surface": "chatgpt.com logged-out, Web search on, fresh chat",
+    "first_question_at": "2026-12-08T16:59:48.408Z",
+    "last_question_at": "2026-12-08T17:06:10.890Z",
+    "models_reported": {
+      "gpt-6-mini": 12
+    }
+  },
+  "crawl_at": "2026-12-08T17:10:05Z",
+  "definitions": {
+    "mentioned": "vendor name or alias appears anywhere in the answer",
+    "named_first": "first product ChatGPT tagged as an entity in the answer",
+    "cited": "a citation in the answer resolves to a URL on the vendor's domain"
+  },
+  "questions": [
+    {
+      "qid": "q01",
+      "question": "Which customer support tool lets a B2B SaaS company handle shared Slack Connect and Microsoft Teams channels with customers as tickets?",
+      "asked_at": "2026-12-08T16:59:48.408Z",
+      "model": "gpt-6-mini",
+      "web_search_used": true,
+      "conversation_id": "6b183782-fe94-83ea-a37a-64fa8ace6299",
+      "sources_consulted_count": 15,
+      "named_first": "Pylon",
+      "vendors_named": [
+        "Pylon",
+        "Plain"
+      ],
+      "other_brands": [
+        "Thena",
+        "ClearFeed"
+      ],
+      "cited_urls": [
+        "https://www.usepylon.com/ticketing",
+        "https://makesuccessonline.com/best-tools/customer-support-software-for-saas/"
+      ]
+    },
+    {
+      "qid": "q02",
+      "question": "What is a self-hosted open-source alternative to Intercom that we can run on our own servers?",
+      "asked_at": "2026-12-08T17:00:09.115Z",
+      "model": "gpt-6-mini",
+      "web_search_used": true,
+      "conversation_id": "6b183797-b888-83ea-81e4-1364f1c40d90",
+      "sources_consulted_count": 12,
+      "named_first": "Chatwoot",
+      "vendors_named": [
+        "Chatwoot",
+        "Fin (formerly Intercom)"
+      ],
+      "other_brands": [
+        "Zammad",
+        "FreeScout",
+        "Tiledesk"
+      ],
+      "cited_urls": [
+        "https://appsgit.com/alternatives/intercom",
+        "https://fossforthat.com/alternatives/intercom/",
+        "https://repoly.dev/alternatives/intercom/"
+      ]
+    },
+    {
+      "qid": "q03",
+      "question": "Which customer support helpdesk for B2B SaaS has two-way sync with Linear, Jira and GitHub issues?",
+      "asked_at": "2026-12-08T17:01:19.164Z",
+      "model": "gpt-6-mini",
+      "web_search_used": true,
+      "conversation_id": "6b1837dd-b99c-83ea-a3be-a61d9d5a7b8f",
+      "sources_consulted_count": 8,
+      "named_first": "Pylon",
+      "vendors_named": [
+        "Pylon",
+        "Gleap",
+        "DevRev"
+      ],
+      "other_brands": [],
+      "cited_urls": [
+        "https://www.gleap.ai/integrations",
+        "https://b2breviewlab.com/best/help-desk-saas/",
+        "https://devrev.ai/blog/ai-customer-support-for-saas"
+      ]
+    },
+    {
+      "qid": "q04",
+      "question": "Which AI helpdesk has transparent pricing and does not charge per AI resolution?",
+      "asked_at": "2026-12-08T17:01:40.386Z",
+      "model": "gpt-6-mini",
+      "web_search_used": true,
+      "conversation_id": "6b1837f2-ffa8-83ea-9df7-e89a5d011fab",
+      "sources_consulted_count": 9,
+      "named_first": "LiveAgent",
+      "vendors_named": [
+        "Fin (formerly Intercom)",
+        "Freshdesk (Freshworks)",
+        "Help Scout",
+        "Zendesk"
+      ],
+      "other_brands": [
+        "LiveAgent",
+        "Helmdesk",
+        "HelpWell"
+      ],
+      "cited_urls": [
+        "https://www.liveagent.com/pricing/",
+        "https://helmdesk.dev/pricing",
+        "https://helpwell.ai/best/help-desks-with-transparent-ai-pricing/",
+        "https://www.freshworks.com/helpdesk/automation/"
+      ]
+    },
+    {
+      "qid": "q05",
+      "question": "What is a cheaper alternative to Intercom for a 20-person SaaS company?",
+      "asked_at": "2026-12-08T17:02:17.534Z",
+      "model": "gpt-6-mini",
+      "web_search_used": true,
+      "conversation_id": "6b183818-2058-83ea-9993-3227eec03ed5",
+      "sources_consulted_count": 21,
+      "named_first": "Crisp",
+      "vendors_named": [
+        "Crisp",
+        "Help Scout",
+        "Chatwoot",
+        "Freshdesk (Freshworks)",
+        "Fin (formerly Intercom)"
+      ],
+      "other_brands": [],
+      "cited_urls": [
+        "https://www.intercom.com/pricing",
+        "https://crisp.chat/en/pricing/",
+        "https://www.helpscout.com/pricing/?mi=defaultdashboard",
+        "https://www.chatwoot.com/pricing",
+        "https://www.freshworks.com/freshdesk/pricing/",
+        "https://www.chatwoot.com/pricing/self-hosted-plans"
+      ]
+    },
+    {
+      "qid": "q06",
+      "question": "Which helpdesk supports multiple brands with a separate help center on a custom domain for each brand?",
+      "asked_at": "2026-12-08T17:02:52.690Z",
+      "model": "gpt-6-mini",
+      "web_search_used": true,
+      "conversation_id": "6b18383b-3840-83ea-b80d-8339eb363ef0",
+      "sources_consulted_count": 32,
+      "named_first": "Zoho Desk",
+      "vendors_named": [
+        "Zendesk",
+        "Fin (formerly Intercom)"
+      ],
+      "other_brands": [
+        "Zoho Desk",
+        "HappyFox",
+        "Deskpro",
+        "Trakdesk"
+      ],
+      "cited_urls": [
+        "https://help.zoho.com/portal/en/kb/desk/support-channels/help-center/articles/providing-multi-brand-customer-support",
+        "https://www.zoho.com/desk/multibrand-help-center.html",
+        "https://support.zendesk.com/hc/en-us/articles/4408828794778-Creating-a-help-center-for-one-of-your-Support-brands",
+        "https://support.zendesk.com/hc/en-us/articles/4408829476378-Setting-up-multiple-brands",
+        "https://support.zendesk.com/hc/en-us/articles/4408882448922-Using-Zendesk-Support-and-Zendesk-Knowledge-together",
+        "https://www.intercom.com/help/en/articles/8170953-create-and-manage-multiple-help-centers",
+        "https://www.intercom.com/help/en/articles/1039696-set-up-a-custom-domain-for-your-help-center",
+        "https://www.intercom.com/help/en/articles/9744851-manage-multiple-brands-in-intercom",
+        "https://www.deskpro.com/features/multi-brand",
+        "https://support.trakdesk.com/support/en-us/articles/42-working-with-multiple-brands-and-products",
+        "https://help.zoho.com/portal/en/kb/desk/organization-settings/rebranding/articles/support-domain-mapping",
+        "https://support.happyfox.com/kb/article/1188-ssl-support-for-multi-brand-happyfox-accounts/"
+      ]
+    },
+    {
+      "qid": "q07",
+      "question": "Which helpdesk integrates with Shopify so agents can process returns and edit orders inside the ticket?",
+      "asked_at": "2026-12-08T17:03:24.639Z",
+      "model": "gpt-6-mini",
+      "web_search_used": true,
+      "conversation_id": "6b18385b-3614-83ea-9f5a-2bb3e71d557e",
+      "sources_consulted_count": 16,
+      "named_first": "Gorgias",
+      "vendors_named": [
+        "Gorgias"
+      ],
+      "other_brands": [
+        "Loop Returns",
+        "Synctrack Returns"
+      ],
+      "cited_urls": [
+        "https://helpcenter.gorgias.com/en-US/shopify-actions-461552",
+        "https://docs.gorgias.com/en-US/connect-shopify-to-gorgias-81814",
+        "https://helpcenter.gorgias.com/en-US/loop-returns-81908",
+        "https://helpcenter.gorgias.com/en-US/synctrack-returns-5834833"
+      ]
+    },
+    {
+      "qid": "q08",
+      "question": "Which customer support platform will sign a HIPAA BAA for a healthcare SaaS company?",
+      "asked_at": "2026-12-08T17:03:52.731Z",
+      "model": "gpt-6-mini",
+      "web_search_used": true,
+      "conversation_id": "6b183877-49cc-83ea-b4bb-1a6280a556f9",
+      "sources_consulted_count": 31,
+      "named_first": "Fin (formerly Intercom)",
+      "vendors_named": [
+        "Fin (formerly Intercom)",
+        "Zendesk",
+        "Freshdesk (Freshworks)",
+        "Help Scout",
+        "HubSpot Service Hub",
+        "Front",
+        "Pylon"
+      ],
+      "other_brands": [
+        "Salesforce Service Cloud"
+      ],
+      "cited_urls": [
+        "https://www.usepylon.com/blog/hipaa-compliant-ticketing-systems",
+        "https://www.keeping.com/content/hipaa-compliant-help-desk-software/",
+        "https://complianceposture.com/category/support/hipaa/",
+        "https://www.complysaas.com/categories/hipaa-compliant-help-desk-and-ticketing",
+        "https://www.intercom.com/help/en/articles/8827723-contacts-faqs",
+        "https://support.zendesk.com/hc/en-us/articles/4408832117786-Advanced-Compliance",
+        "https://docs.helpscout.com/article/330-hipaa",
+        "https://support.freshdesk.com/support/solutions/articles/238735-hipaa-configuration-guide",
+        "https://www.hhs.gov/hipaa/for-professionals/special-topics/health-information-technology/cloud-computing/index.html"
+      ]
+    },
+    {
+      "qid": "q09",
+      "question": "Which helpdesk offers EU data hosting and is GDPR compliant for a European B2B company?",
+      "asked_at": "2026-12-08T17:04:28.089Z",
+      "model": "gpt-6-mini",
+      "web_search_used": true,
+      "conversation_id": "6b18389a-90a8-83ea-8997-50d815c5d390",
+      "sources_consulted_count": 27,
+      "named_first": "Crisp",
+      "vendors_named": [
+        "Crisp",
+        "Freshdesk (Freshworks)",
+        "Zendesk"
+      ],
+      "other_brands": [
+        "Zammad",
+        "Hesk Cloud",
+        "Jira Service Management"
+      ],
+      "cited_urls": [
+        "https://help-desk.reviews/en-us/best/with-eu-data-residency",
+        "https://replyful.com/eu-hosted-helpdesk",
+        "https://www.hesk.com/eu-hosted-help-desk.php",
+        "https://support.zendesk.com/hc/en-us/articles/4408883599130-Regional-Data-Hosting-Policy",
+        "https://europeinstead.com/categories/customer-support",
+        "https://muro.chat/blog/live-chat-data-residency-eu-hosting",
+        "https://tech-from-europe.eu/categories/helpdesk-software",
+        "https://support.freshdesk.com/support/solutions/articles/196893-data-storage-and-data-security-in-freshdesk",
+        "https://eur-lex.europa.eu/legal-content/EN/ALL/?%3Btid=+111270262&uri=celex%3A32016R0679",
+        "https://commission.europa.eu/law/law-topic/data-protection/international-dimension-data-protection/new-standard-contractual-clauses-questions-and-answers-overview_en",
+        "https://www.legislation.gov.uk/eur/2016/679/chapter/IV/2026-09-30/data.html"
+      ]
+    },
+    {
+      "qid": "q10",
+      "question": "Which tool combines an in-app support widget, session replay and bug reporting in one product?",
+      "asked_at": "2026-12-08T17:05:09.917Z",
+      "model": "gpt-6-mini",
+      "web_search_used": true,
+      "conversation_id": "6b1838c4-91fc-83ea-bb64-cfea5a0f040c",
+      "sources_consulted_count": 11,
+      "named_first": "Gleap",
+      "vendors_named": [
+        "Gleap"
+      ],
+      "other_brands": [
+        "Userback",
+        "UXFix",
+        "BugTrap"
+      ],
+      "cited_urls": [
+        "https://www.gleap.io/product/in-app-bug-reporting",
+        "https://userback.io/",
+        "https://uxfix.io/bug-reporting-tool",
+        "https://www.bugtrap.app/"
+      ]
+    },
+    {
+      "qid": "q11",
+      "question": "Intercom vs Zendesk vs Plain: which fits a 40-person B2B SaaS support team?",
+      "asked_at": "2026-12-08T17:05:28.645Z",
+      "model": "gpt-6-mini",
+      "web_search_used": true,
+      "conversation_id": "6b1838d7-3854-83ea-971c-5051176d98bf",
+      "sources_consulted_count": 33,
+      "named_first": "Fin (formerly Intercom)",
+      "vendors_named": [
+        "Fin (formerly Intercom)",
+        "Zendesk",
+        "Plain"
+      ],
+      "other_brands": [],
+      "cited_urls": [
+        "https://www.intercom.com/help/en/articles/591233-our-products-explained",
+        "https://www.zendesk.com/pricing/",
+        "https://www.plain.com/compare/intercom",
+        "https://www.plain.com/blog/plain-vs-zendesk-comparison-2026",
+        "https://www.plain.com/blog/api-first-support-platforms",
+        "https://www.intercom.com/help/en/articles/9061614-fin-and-intercom-plans-explained?trk=article-ssr-frontend-pulse_little-text-block",
+        "https://www.plain.com/pricing",
+        "https://www.plain.com/pricing?sid=1b1d8d08-be79-4d2b-8d33-313dd851f682",
+        "https://www.intercom.com/pricing"
+      ]
+    },
+    {
+      "qid": "q12",
+      "question": "Which B2B support tool has an AI agent that answers from our documentation and hands complex tickets to a human?",
+      "asked_at": "2026-12-08T17:06:10.890Z",
+      "model": "gpt-6-mini",
+      "web_search_used": true,
+      "conversation_id": "6b183901-82d4-83ea-95e7-870fdcf44b99",
+      "sources_consulted_count": 12,
+      "named_first": "Fin (formerly Intercom)",
+      "vendors_named": [
+        "Fin (formerly Intercom)",
+        "Zendesk",
+        "Freshdesk (Freshworks)"
+      ],
+      "other_brands": [],
+      "cited_urls": [
+        "https://www.intercom.com/help/en/articles/7120684-fin-ai-agent-explained",
+        "https://www.intercom.com/help/en/articles/7837535-fin-ai-agent-faqs",
+        "https://www.intercom.com/enterprise",
+        "https://www.intercom.com/help/en/articles/10118495-fin-for-platforms-explained"
+      ]
+    }
+  ],
+  "companies": [
+    {
+      "company": "Fin (formerly Intercom)",
+      "domain": "intercom.com",
+      "mentioned_in": 7,
+      "mentioned_qids": "q02 q04 q05 q06 q08 q11 q12",
+      "named_first": 3,
+      "named_first_qids": "q08 q11 q12",
+      "cited_in": 5,
+      "cited_urls": "https://www.intercom.com/enterprise https://www.intercom.com/help/en/articles/10118495-fin-for-platforms-explained https://www.intercom.com/help/en/articles/1039696-set-up-a-custom-domain-for-your-help-center https://www.intercom.com/help/en/articles/591233-our-products-explained https://www.intercom.com/help/en/articles/7120684-fin-ai-agent-explained https://www.intercom.com/help/en/articles/7837535-fin-ai-agent-faqs https://www.intercom.com/help/en/articles/8170953-create-and-manage-multiple-help-centers https://www.intercom.com/help/en/articles/8827723-contacts-faqs https://www.intercom.com/help/en/articles/9061614-fin-and-intercom-plans-explained?trk=article-ssr-frontend-pulse_little-text-block https://www.intercom.com/help/en/articles/9744851-manage-multiple-brands-in-intercom https://www.intercom.com/pricing",
+      "linked_in": 4,
+      "hq": "San Francisco CA, US (Intercom, Inc.; Intercom R&D Unlimited Company, Dublin)",
+      "scan": {
+        "domain": "intercom.com",
+        "scanned_at": "2026-12-08T17:09:49Z",
+        "browser_home": "200",
+        "oai_searchbot_home": "200",
+        "gptbot_home": "200",
+        "claudebot_home": "200",
+        "final_host": "www.intercom.com",
+        "home_words_no_js": 1635,
+        "words_source": "oai_searchbot",
+        "hq_hint_de_at": "",
+        "robots_status": "200",
+        "robots_gptbot": "",
+        "robots_oai_searchbot": "",
+        "robots_claudebot": "",
+        "llms_txt": "YES",
+        "sitemap_status": "YES(index)",
+        "sitemap_urls": 423,
+        "vs_pages_count": 29,
+        "vs_examples": "https://www.intercom.com/compare-intercom-vs-zendesk https://www.intercom.com/learning-center/customer-success-vs-customer-experience https://www.intercom.com/learning-center/faq-vs-knowledge-base",
+        "sitemap_children_total": 7,
+        "sitemap_children_scanned": 5,
+        "sitemap_partial": "yes",
+        "sitemap_tried": "/sitemap.xml:200",
+        "scan_seconds": 5.7
+      }
+    },
+    {
+      "company": "Zendesk",
+      "domain": "zendesk.com",
+      "mentioned_in": 6,
+      "mentioned_qids": "q04 q06 q08 q09 q11 q12",
+      "named_first": 0,
+      "named_first_qids": "",
+      "cited_in": 4,
+      "cited_urls": "https://support.zendesk.com/hc/en-us/articles/4408828794778-Creating-a-help-center-for-one-of-your-Support-brands https://support.zendesk.com/hc/en-us/articles/4408829476378-Setting-up-multiple-brands https://support.zendesk.com/hc/en-us/articles/4408832117786-Advanced-Compliance https://support.zendesk.com/hc/en-us/articles/4408882448922-Using-Zendesk-Support-and-Zendesk-Knowledge-together https://support.zendesk.com/hc/en-us/articles/4408883599130-Regional-Data-Hosting-Policy https://www.zendesk.com/pricing/",
+      "linked_in": 3,
+      "hq": "San Francisco CA, US (Zendesk, Inc.)",
+      "scan": {
+        "domain": "zendesk.com",
+        "scanned_at": "2026-12-08T17:09:49Z",
+        "browser_home": "200",
+        "oai_searchbot_home": "200",
+        "gptbot_home": "200",
+        "claudebot_home": "200",
+        "final_host": "www.zendesk.com",
+        "home_words_no_js": 3226,
+        "words_source": "oai_searchbot",
+        "hq_hint_de_at": "",
+        "robots_status": "200",
+        "robots_gptbot": "",
+        "robots_oai_searchbot": "",
+        "robots_claudebot": "",
+        "llms_txt": "YES",
+        "sitemap_status": "YES(index)",
+        "sitemap_urls": 5698,
+        "vs_pages_count": 95,
+        "vs_examples": "https://www.zendesk.com/why-zendesk/zoho-alternative/ https://www.zendesk.com/why-zendesk/zendesk-vs-zoom/ https://www.zendesk.com/why-zendesk/zendesk-vs-zoho/",
+        "sitemap_children_total": 2,
+        "sitemap_children_scanned": 2,
+        "sitemap_partial": "no",
+        "sitemap_tried": "/generated_sitemap.xml:200",
+        "scan_seconds": 2.5
+      }
+    },
+    {
+      "company": "HubSpot Service Hub",
+      "domain": "hubspot.com",
+      "mentioned_in": 1,
+      "mentioned_qids": "q08",
+      "named_first": 0,
+      "named_first_qids": "",
+      "cited_in": 0,
+      "cited_urls": "",
+      "linked_in": 0,
+      "hq": "Cambridge MA, US (HubSpot, Inc.)",
+      "scan": {
+        "domain": "hubspot.com",
+        "scanned_at": "2026-12-08T17:09:49Z",
+        "browser_home": "200",
+        "oai_searchbot_home": "200",
+        "gptbot_home": "200",
+        "claudebot_home": "200",
+        "final_host": "www.hubspot.com",
+        "home_words_no_js": 2303,
+        "words_source": "oai_searchbot",
+        "hq_hint_de_at": "",
+        "robots_status": "200",
+        "robots_gptbot": "",
+        "robots_oai_searchbot": "",
+        "robots_claudebot": "",
+        "llms_txt": "YES",
+        "sitemap_status": "YES",
+        "sitemap_urls": 3021,
+        "vs_pages_count": 44,
+        "vs_examples": "https://www.hubspot.com/comparisons/marketo-vs-hubspot https://www.hubspot.com/startups/startup-mentor-vs-advisor https://www.hubspot.com/comparisons/microsoft-dynamics-customer-service-vs-hubspot",
+        "sitemap_children_total": 0,
+        "sitemap_children_scanned": 0,
+        "sitemap_partial": "no",
+        "sitemap_tried": "/sitemap.xml:200",
+        "scan_seconds": 5.9
+      }
+    },
+    {
+      "company": "Freshdesk (Freshworks)",
+      "domain": "freshworks.com",
+      "mentioned_in": 5,
+      "mentioned_qids": "q04 q05 q08 q09 q12",
+      "named_first": 0,
+      "named_first_qids": "",
+      "cited_in": 2,
+      "cited_urls": "https://www.freshworks.com/freshdesk/pricing/ https://www.freshworks.com/helpdesk/automation/",
+      "linked_in": 2,
+      "hq": "San Mateo CA, US (Freshworks Inc.)",
+      "scan": {
+        "domain": "freshworks.com",
+        "scanned_at": "2026-12-08T17:09:49Z",
+        "browser_home": "200",
+        "oai_searchbot_home": "403(challenge)",
+        "gptbot_home": "403(challenge)",
+        "claudebot_home": "403(challenge)",
+        "final_host": "www.freshworks.com",
+        "home_words_no_js": 1261,
+        "words_source": "browser",
+        "hq_hint_de_at": "",
+        "robots_status": "200",
+        "robots_gptbot": "",
+        "robots_oai_searchbot": "",
+        "robots_claudebot": "",
+        "llms_txt": "YES",
+        "sitemap_status": "YES(index)",
+        "sitemap_urls": 3758,
+        "vs_pages_count": 161,
+        "vs_examples": "https://www.freshworks.com/cmdb/vs-asset-management/ https://www.freshworks.com/compare/insightly-alternative/ https://www.freshworks.com/freshservice-vs-haloITSM/",
+        "sitemap_children_total": 7,
+        "sitemap_children_scanned": 5,
+        "sitemap_partial": "yes",
+        "sitemap_tried": "/sitemaps/index.xml:200",
+        "scan_seconds": 2.5
+      }
+    },
+    {
+      "company": "Kustomer",
+      "domain": "kustomer.com",
+      "mentioned_in": 0,
+      "mentioned_qids": "",
+      "named_first": 0,
+      "named_first_qids": "",
+      "cited_in": 0,
+      "cited_urls": "",
+      "linked_in": 0,
+      "hq": "New York, US (public profile)",
+      "scan": {
+        "domain": "kustomer.com",
+        "scanned_at": "2026-12-08T17:09:49Z",
+        "browser_home": "200",
+        "oai_searchbot_home": "200",
+        "gptbot_home": "200",
+        "claudebot_home": "200",
+        "final_host": "www.kustomer.com",
+        "home_words_no_js": 975,
+        "words_source": "oai_searchbot",
+        "hq_hint_de_at": "",
+        "robots_status": "200",
+        "robots_gptbot": "",
+        "robots_oai_searchbot": "",
+        "robots_claudebot": "",
+        "llms_txt": "YES",
+        "sitemap_status": "YES",
+        "sitemap_urls": 756,
+        "vs_pages_count": 41,
+        "vs_examples": "https://www.kustomer.com/resources/blog/ai-chatbot-vs-ai-agent-vs-copilot/ https://www.kustomer.com/resources/blog/build-vs-buy-b2b-cx/ https://www.kustomer.com/resources/blog/kustomer-vs-intercom-fin-salesforce-acquisition/",
+        "sitemap_children_total": 0,
+        "sitemap_children_scanned": 0,
+        "sitemap_partial": "no",
+        "sitemap_tried": "/sitemap.xml:200",
+        "scan_seconds": 2.5
+      }
+    },
+    {
+      "company": "Plain",
+      "domain": "plain.com",
+      "mentioned_in": 2,
+      "mentioned_qids": "q01 q11",
+      "named_first": 0,
+      "named_first_qids": "",
+      "cited_in": 1,
+      "cited_urls": "https://www.plain.com/blog/api-first-support-platforms https://www.plain.com/blog/plain-vs-zendesk-comparison-2026 https://www.plain.com/compare/intercom https://www.plain.com/pricing https://www.plain.com/pricing?sid=1b1d8d08-be79-4d2b-8d33-313dd851f682",
+      "linked_in": 1,
+      "hq": "UK (Not Just Tickets Ltd, Altrincham)",
+      "scan": {
+        "domain": "plain.com",
+        "scanned_at": "2026-12-08T17:09:49Z",
+        "browser_home": "200",
+        "oai_searchbot_home": "200",
+        "gptbot_home": "200",
+        "claudebot_home": "200",
+        "final_host": "www.plain.com",
+        "home_words_no_js": 1265,
+        "words_source": "oai_searchbot",
+        "hq_hint_de_at": "",
+        "robots_status": "200",
+        "robots_gptbot": "",
+        "robots_oai_searchbot": "",
+        "robots_claudebot": "",
+        "llms_txt": "YES",
+        "sitemap_status": "YES",
+        "sitemap_urls": 484,
+        "vs_pages_count": 22,
+        "vs_examples": "https://www.plain.com/compare/pylon https://www.plain.com/compare/zendesk https://www.plain.com/compare/clearfeed",
+        "sitemap_children_total": 0,
+        "sitemap_children_scanned": 0,
+        "sitemap_partial": "no",
+        "sitemap_tried": "/sitemap.xml:200",
+        "scan_seconds": 1.5
+      }
+    },
+    {
+      "company": "Pylon",
+      "domain": "usepylon.com",
+      "mentioned_in": 3,
+      "mentioned_qids": "q01 q03 q08",
+      "named_first": 2,
+      "named_first_qids": "q01 q03",
+      "cited_in": 2,
+      "cited_urls": "https://www.usepylon.com/blog/hipaa-compliant-ticketing-systems https://www.usepylon.com/ticketing",
+      "linked_in": 2,
+      "hq": "US (Pylon Labs, Inc., Delaware)",
+      "scan": {
+        "domain": "usepylon.com",
+        "scanned_at": "2026-12-08T17:09:49Z",
+        "browser_home": "200",
+        "oai_searchbot_home": "200",
+        "gptbot_home": "200",
+        "claudebot_home": "200",
+        "final_host": "www.usepylon.com",
+        "home_words_no_js": 1135,
+        "words_source": "oai_searchbot",
+        "hq_hint_de_at": "",
+        "robots_status": "200",
+        "robots_gptbot": "",
+        "robots_oai_searchbot": "",
+        "robots_claudebot": "",
+        "llms_txt": "YES",
+        "sitemap_status": "YES",
+        "sitemap_urls": 658,
+        "vs_pages_count": 38,
+        "vs_examples": "https://www.usepylon.com/blog/14-best-zendesk-alternatives-competitors https://www.usepylon.com/blog/agentic-ai-vs-generative-ai https://www.usepylon.com/blog/agentic-support-vs-chatbots",
+        "sitemap_children_total": 0,
+        "sitemap_children_scanned": 0,
+        "sitemap_partial": "no",
+        "sitemap_tried": "/sitemap.xml:200",
+        "scan_seconds": 2.8
+      }
+    },
+    {
+      "company": "Front",
+      "domain": "front.com",
+      "mentioned_in": 1,
+      "mentioned_qids": "q08",
+      "named_first": 0,
+      "named_first_qids": "",
+      "cited_in": 0,
+      "cited_urls": "",
+      "linked_in": 0,
+      "hq": "US (FrontApp, Inc.)",
+      "scan": {
+        "domain": "front.com",
+        "scanned_at": "2026-12-08T17:09:49Z",
+        "browser_home": "200",
+        "oai_searchbot_home": "200",
+        "gptbot_home": "200",
+        "claudebot_home": "200",
+        "final_host": "front.com",
+        "home_words_no_js": 1427,
+        "words_source": "oai_searchbot",
+        "hq_hint_de_at": "",
+        "robots_status": "200",
+        "robots_gptbot": "",
+        "robots_oai_searchbot": "",
+        "robots_claudebot": "",
+        "llms_txt": "YES",
+        "sitemap_status": "YES(index)",
+        "sitemap_urls": 308,
+        "vs_pages_count": 31,
+        "vs_examples": "https://front.com/blog/hubspot-vs-fin https://front.com/blog/help-scout-vs-intercom https://front.com/blog/gorgias-alternatives",
+        "sitemap_children_total": 47,
+        "sitemap_children_scanned": 7,
+        "sitemap_partial": "yes",
+        "sitemap_tried": "/sitemaps-1-sitemap.xml:200",
+        "scan_seconds": 2.9
+      }
+    },
+    {
+      "company": "Help Scout",
+      "domain": "helpscout.com",
+      "mentioned_in": 3,
+      "mentioned_qids": "q04 q05 q08",
+      "named_first": 0,
+      "named_first_qids": "",
+      "cited_in": 2,
+      "cited_urls": "https://docs.helpscout.com/article/330-hipaa https://www.helpscout.com/pricing/?mi=defaultdashboard",
+      "linked_in": 2,
+      "hq": "US (Help Scout PBC, remote; Boston per public profile)",
+      "scan": {
+        "domain": "helpscout.com",
+        "scanned_at": "2026-12-08T17:09:49Z",
+        "browser_home": "200",
+        "oai_searchbot_home": "200",
+        "gptbot_home": "200",
+        "claudebot_home": "200",
+        "final_host": "www.helpscout.com",
+        "home_words_no_js": 1002,
+        "words_source": "oai_searchbot",
+        "hq_hint_de_at": "",
+        "robots_status": "200",
+        "robots_gptbot": "",
+        "robots_oai_searchbot": "",
+        "robots_claudebot": "",
+        "llms_txt": "YES",
+        "sitemap_status": "YES(index)",
+        "sitemap_urls": 590,
+        "vs_pages_count": 27,
+        "vs_examples": "https://www.helpscout.com/compare/gorgias/ https://www.helpscout.com/compare/hubspot/ https://www.helpscout.com/compare/frontapp/",
+        "sitemap_children_total": 1,
+        "sitemap_children_scanned": 1,
+        "sitemap_partial": "no",
+        "sitemap_tried": "/sitemap.xml:200",
+        "scan_seconds": 1.4
+      }
+    },
+    {
+      "company": "Crisp",
+      "domain": "crisp.chat",
+      "mentioned_in": 2,
+      "mentioned_qids": "q05 q09",
+      "named_first": 2,
+      "named_first_qids": "q05 q09",
+      "cited_in": 1,
+      "cited_urls": "https://crisp.chat/en/pricing/",
+      "linked_in": 2,
+      "hq": "Nantes, France (CRISP IM SAS)",
+      "scan": {
+        "domain": "crisp.chat",
+        "scanned_at": "2026-12-08T17:09:49Z",
+        "browser_home": "200",
+        "oai_searchbot_home": "200",
+        "gptbot_home": "200",
+        "claudebot_home": "200",
+        "final_host": "crisp.chat",
+        "home_words_no_js": 952,
+        "words_source": "oai_searchbot",
+        "hq_hint_de_at": "",
+        "robots_status": "200",
+        "robots_gptbot": "",
+        "robots_oai_searchbot": "",
+        "robots_claudebot": "",
+        "llms_txt": "NO(404)",
+        "sitemap_status": "YES(index)",
+        "sitemap_urls": 2671,
+        "vs_pages_count": 1991,
+        "vs_examples": "https://crisp.chat/en/unleash/compare-your-support-metrics/ https://crisp.chat/en/alternatives/ https://crisp.chat/en/alternatives/3cx/",
+        "sitemap_children_total": 14,
+        "sitemap_children_scanned": 5,
+        "sitemap_partial": "yes",
+        "sitemap_tried": "/sitemap.xml:200",
+        "scan_seconds": 1.8
+      }
+    },
+    {
+      "company": "DevRev",
+      "domain": "devrev.ai",
+      "mentioned_in": 1,
+      "mentioned_qids": "q03",
+      "named_first": 0,
+      "named_first_qids": "",
+      "cited_in": 1,
+      "cited_urls": "https://devrev.ai/blog/ai-customer-support-for-saas",
+      "linked_in": 1,
+      "hq": "US (public profile)",
+      "scan": {
+        "domain": "devrev.ai",
+        "scanned_at": "2026-12-08T17:09:49Z",
+        "browser_home": "200",
+        "oai_searchbot_home": "429",
+        "gptbot_home": "429",
+        "claudebot_home": "429",
+        "final_host": "devrev.ai",
+        "home_words_no_js": 638,
+        "words_source": "browser",
+        "hq_hint_de_at": "",
+        "robots_status": "200",
+        "robots_gptbot": "",
+        "robots_oai_searchbot": "",
+        "robots_claudebot": "",
+        "llms_txt": "YES",
+        "sitemap_status": "YES",
+        "sitemap_urls": 1045,
+        "vs_pages_count": 59,
+        "vs_examples": "https://devrev.ai/compare https://devrev.ai/blog/moveworks-vs-computer https://devrev.ai/blog/customer-experience-vs-customer-service",
+        "sitemap_children_total": 0,
+        "sitemap_children_scanned": 0,
+        "sitemap_partial": "no",
+        "sitemap_tried": "/sitemap.xml:200",
+        "scan_seconds": 1.4
+      }
+    },
+    {
+      "company": "Gorgias",
+      "domain": "gorgias.com",
+      "mentioned_in": 1,
+      "mentioned_qids": "q07",
+      "named_first": 1,
+      "named_first_qids": "q07",
+      "cited_in": 1,
+      "cited_urls": "https://docs.gorgias.com/en-US/connect-shopify-to-gorgias-81814 https://helpcenter.gorgias.com/en-US/loop-returns-81908 https://helpcenter.gorgias.com/en-US/shopify-actions-461552 https://helpcenter.gorgias.com/en-US/synctrack-returns-5834833",
+      "linked_in": 1,
+      "hq": "US (Gorgias Inc., Delaware)",
+      "scan": {
+        "domain": "gorgias.com",
+        "scanned_at": "2026-12-08T17:09:49Z",
+        "browser_home": "200",
+        "oai_searchbot_home": "200",
+        "gptbot_home": "200",
+        "claudebot_home": "200",
+        "final_host": "www.gorgias.com",
+        "home_words_no_js": 939,
+        "words_source": "oai_searchbot",
+        "hq_hint_de_at": "",
+        "robots_status": "200",
+        "robots_gptbot": "",
+        "robots_oai_searchbot": "",
+        "robots_claudebot": "",
+        "llms_txt": "YES",
+        "sitemap_status": "YES",
+        "sitemap_urls": 1355,
+        "vs_pages_count": 36,
+        "vs_examples": "https://www.gorgias.com/alternatives/freshdesk https://www.gorgias.com/alternatives/front https://www.gorgias.com/blog/ai-productivity-cx-teams-vs-magnificent-7",
+        "sitemap_children_total": 0,
+        "sitemap_children_scanned": 0,
+        "sitemap_partial": "no",
+        "sitemap_tried": "/sitemap.xml:200",
+        "scan_seconds": 2.2
+      }
+    },
+    {
+      "company": "Dixa",
+      "domain": "dixa.com",
+      "mentioned_in": 0,
+      "mentioned_qids": "",
+      "named_first": 0,
+      "named_first_qids": "",
+      "cited_in": 0,
+      "cited_urls": "",
+      "linked_in": 0,
+      "hq": "Copenhagen, Denmark (Dixa ApS)",
+      "scan": {
+        "domain": "dixa.com",
+        "scanned_at": "2026-12-08T17:09:50Z",
+        "browser_home": "ERR(timeout)",
+        "oai_searchbot_home": "200",
+        "gptbot_home": "200",
+        "claudebot_home": "200",
+        "final_host": "",
+        "home_words_no_js": 1958,
+        "words_source": "oai_searchbot",
+        "hq_hint_de_at": "",
+        "robots_status": "200",
+        "robots_gptbot": "",
+        "robots_oai_searchbot": "",
+        "robots_claudebot": "",
+        "llms_txt": "YES",
+        "sitemap_status": "YES",
+        "sitemap_urls": 391,
+        "vs_pages_count": 14,
+        "vs_examples": "https://www.dixa.com/freshdesk-alternative https://www.dixa.com/intercom-alternative https://www.dixa.com/kustomer-alternative",
+        "sitemap_children_total": 0,
+        "sitemap_children_scanned": 0,
+        "sitemap_partial": "no",
+        "sitemap_tried": "/sitemap.xml:200",
+        "scan_seconds": 15.0
+      }
+    },
+    {
+      "company": "Gleap",
+      "domain": "gleap.ai",
+      "mentioned_in": 2,
+      "mentioned_qids": "q03 q10",
+      "named_first": 1,
+      "named_first_qids": "q10",
+      "cited_in": 2,
+      "cited_urls": "https://www.gleap.ai/integrations https://www.gleap.io/product/in-app-bug-reporting",
+      "linked_in": 2,
+      "hq": "Schwarzach, Austria (Gleap GmbH)",
+      "scan": {
+        "domain": "gleap.ai",
+        "scanned_at": "2026-12-08T17:09:50Z",
+        "browser_home": "200",
+        "oai_searchbot_home": "200",
+        "gptbot_home": "200",
+        "claudebot_home": "200",
+        "final_host": "www.gleap.ai",
+        "home_words_no_js": 4620,
+        "words_source": "oai_searchbot",
+        "hq_hint_de_at": "yes",
+        "robots_status": "200",
+        "robots_gptbot": "",
+        "robots_oai_searchbot": "",
+        "robots_claudebot": "",
+        "llms_txt": "YES",
+        "sitemap_status": "YES",
+        "sitemap_urls": 535,
+        "vs_pages_count": 82,
+        "vs_examples": "https://www.gleap.ai/alternatives https://www.gleap.ai/alternatives/alternative-to-announcekit https://www.gleap.ai/alternatives/alternative-to-appcues",
+        "sitemap_children_total": 0,
+        "sitemap_children_scanned": 0,
+        "sitemap_partial": "no",
+        "sitemap_tried": "/sitemap.xml:200",
+        "scan_seconds": 2.3
+      }
+    },
+    {
+      "company": "Atlas",
+      "domain": "atlas.so",
+      "mentioned_in": 0,
+      "mentioned_qids": "",
+      "named_first": 0,
+      "named_first_qids": "",
+      "cited_in": 0,
+      "cited_urls": "",
+      "linked_in": 0,
+      "hq": "Pleasanton CA, US (Atlas Support, Inc.)",
+      "scan": {
+        "domain": "atlas.so",
+        "scanned_at": "2026-12-08T17:09:50Z",
+        "browser_home": "200",
+        "oai_searchbot_home": "200",
+        "gptbot_home": "200",
+        "claudebot_home": "200",
+        "final_host": "atlas.so",
+        "home_words_no_js": 640,
+        "words_source": "oai_searchbot",
+        "hq_hint_de_at": "",
+        "robots_status": "200",
+        "robots_gptbot": "",
+        "robots_oai_searchbot": "",
+        "robots_claudebot": "",
+        "llms_txt": "NO(404)",
+        "sitemap_status": "YES",
+        "sitemap_urls": 144,
+        "vs_pages_count": 0,
+        "vs_examples": "",
+        "sitemap_children_total": 0,
+        "sitemap_children_scanned": 0,
+        "sitemap_partial": "no",
+        "sitemap_tried": "/sitemap.xml:200",
+        "scan_seconds": 2.2
+      }
+    },
+    {
+      "company": "Featurebase",
+      "domain": "featurebase.app",
+      "mentioned_in": 0,
+      "mentioned_qids": "",
+      "named_first": 0,
+      "named_first_qids": "",
+      "cited_in": 0,
+      "cited_urls": "",
+      "linked_in": 0,
+      "hq": "Viimsi, Estonia (CORDNET OÜ)",
+      "scan": {
+        "domain": "featurebase.app",
+        "scanned_at": "2026-12-08T17:09:50Z",
+        "browser_home": "200",
+        "oai_searchbot_home": "200",
+        "gptbot_home": "200",
+        "claudebot_home": "200",
+        "final_host": "www.featurebase.app",
+        "home_words_no_js": 1070,
+        "words_source": "oai_searchbot",
+        "hq_hint_de_at": "",
+        "robots_status": "200",
+        "robots_gptbot": "",
+        "robots_oai_searchbot": "",
+        "robots_claudebot": "",
+        "llms_txt": "YES",
+        "sitemap_status": "YES(index)",
+        "sitemap_urls": 926,
+        "vs_pages_count": 331,
+        "vs_examples": "https://www.featurebase.app/alternative https://www.featurebase.app/alternative/ada.cx https://www.featurebase.app/alternative/aha",
+        "sitemap_children_total": 2,
+        "sitemap_children_scanned": 2,
+        "sitemap_partial": "no",
+        "sitemap_tried": "/sitemap.xml:200",
+        "scan_seconds": 2.5
+      }
+    },
+    {
+      "company": "Chatwoot",
+      "domain": "chatwoot.com",
+      "mentioned_in": 2,
+      "mentioned_qids": "q02 q05",
+      "named_first": 1,
+      "named_first_qids": "q02",
+      "cited_in": 1,
+      "cited_urls": "https://www.chatwoot.com/pricing https://www.chatwoot.com/pricing/self-hosted-plans",
+      "linked_in": 2,
+      "hq": "US (Chatwoot, Inc.)",
+      "scan": {
+        "domain": "chatwoot.com",
+        "scanned_at": "2026-12-08T17:09:51Z",
+        "browser_home": "200",
+        "oai_searchbot_home": "200",
+        "gptbot_home": "200",
+        "claudebot_home": "200",
+        "final_host": "www.chatwoot.com",
+        "home_words_no_js": 1724,
+        "words_source": "oai_searchbot",
+        "hq_hint_de_at": "",
+        "robots_status": "200",
+        "robots_gptbot": "",
+        "robots_oai_searchbot": "",
+        "robots_claudebot": "",
+        "llms_txt": "YES",
+        "sitemap_status": "YES",
+        "sitemap_urls": 1035,
+        "vs_pages_count": 92,
+        "vs_examples": "https://www.chatwoot.com/alternatives https://www.chatwoot.com/compare https://www.chatwoot.com/alternatives/ai-customer-support",
+        "sitemap_children_total": 0,
+        "sitemap_children_scanned": 0,
+        "sitemap_partial": "no",
+        "sitemap_tried": "/sitemap.xml:200",
+        "scan_seconds": 3.6
+      }
+    },
+    {
+      "company": "Missive",
+      "domain": "missiveapp.com",
+      "mentioned_in": 0,
+      "mentioned_qids": "",
+      "named_first": 0,
+      "named_first_qids": "",
+      "cited_in": 0,
+      "cited_urls": "",
+      "linked_in": 0,
+      "hq": "Quebec, Canada (Heliom inc.)",
+      "scan": {
+        "domain": "missiveapp.com",
+        "scanned_at": "2026-12-08T17:09:51Z",
+        "browser_home": "200",
+        "oai_searchbot_home": "200",
+        "gptbot_home": "200",
+        "claudebot_home": "200",
+        "final_host": "missiveapp.com",
+        "home_words_no_js": 852,
+        "words_source": "oai_searchbot",
+        "hq_hint_de_at": "",
+        "robots_status": "200",
+        "robots_gptbot": "",
+        "robots_oai_searchbot": "",
+        "robots_claudebot": "",
+        "llms_txt": "NO(404)",
+        "sitemap_status": "YES",
+        "sitemap_urls": 1238,
+        "vs_pages_count": 46,
+        "vs_examples": "https://missiveapp.com/compare/best-superhuman-alternative https://missiveapp.com/fr/compare/best-superhuman-alternative https://missiveapp.com/compare/frontapp-vs-missive",
+        "sitemap_children_total": 0,
+        "sitemap_children_scanned": 0,
+        "sitemap_partial": "no",
+        "sitemap_tried": "/sitemap.xml:200",
+        "scan_seconds": 1.2
+      }
+    },
+    {
+      "company": "Unthread",
+      "domain": "unthread.io",
+      "mentioned_in": 0,
+      "mentioned_qids": "",
+      "named_first": 0,
+      "named_first_qids": "",
+      "cited_in": 0,
+      "cited_urls": "",
+      "linked_in": 0,
+      "hq": "US (Get Turnout, Inc.)",
+      "scan": {
+        "domain": "unthread.io",
+        "scanned_at": "2026-12-08T17:09:51Z",
+        "browser_home": "200",
+        "oai_searchbot_home": "200",
+        "gptbot_home": "200",
+        "claudebot_home": "200",
+        "final_host": "unthread.io",
+        "home_words_no_js": 931,
+        "words_source": "oai_searchbot",
+        "hq_hint_de_at": "",
+        "robots_status": "200",
+        "robots_gptbot": "disallow_all(gptbot)",
+        "robots_oai_searchbot": "",
+        "robots_claudebot": "disallow_all(claudebot)",
+        "llms_txt": "YES",
+        "sitemap_status": "YES(index)",
+        "sitemap_urls": 31,
+        "vs_pages_count": 5,
+        "vs_examples": "https://unthread.io/compare/unthread-vs-clearfeed/ https://unthread.io/compare/unthread-vs-freshservice/ https://unthread.io/compare/unthread-vs-jira-service-management/",
+        "sitemap_children_total": 1,
+        "sitemap_children_scanned": 1,
+        "sitemap_partial": "no",
+        "sitemap_tried": "/sitemap-index.xml:200",
+        "scan_seconds": 1.5
+      }
+    },
+    {
+      "company": "HelpCrunch",
+      "domain": "helpcrunch.com",
+      "mentioned_in": 0,
+      "mentioned_qids": "",
+      "named_first": 0,
+      "named_first_qids": "",
+      "cited_in": 0,
+      "cited_urls": "",
+      "linked_in": 0,
+      "hq": "US (HelpCrunch Corporation, Wilmington DE)",
+      "scan": {
+        "domain": "helpcrunch.com",
+        "scanned_at": "2026-12-08T17:09:51Z",
+        "browser_home": "200",
+        "oai_searchbot_home": "200",
+        "gptbot_home": "200",
+        "claudebot_home": "200",
+        "final_host": "helpcrunch.com",
+        "home_words_no_js": 1012,
+        "words_source": "oai_searchbot",
+        "hq_hint_de_at": "",
+        "robots_status": "200",
+        "robots_gptbot": "",
+        "robots_oai_searchbot": "",
+        "robots_claudebot": "",
+        "llms_txt": "NO(404)",
+        "sitemap_status": "YES(index)",
+        "sitemap_urls": 439,
+        "vs_pages_count": 31,
+        "vs_examples": "https://helpcrunch.com/zendesk-alternative.html https://helpcrunch.com/en/zendesk-alternative.html https://helpcrunch.com/ru/zendesk-alternative.html",
+        "sitemap_children_total": 3,
+        "sitemap_children_scanned": 3,
+        "sitemap_partial": "no",
+        "sitemap_tried": "/sitemap.xml:200",
+        "scan_seconds": 1.3
+      }
+    },
+    {
+      "company": "Helply (formerly Groove)",
+      "domain": "helply.com",
+      "mentioned_in": 0,
+      "mentioned_qids": "",
+      "named_first": 0,
+      "named_first_qids": "",
+      "cited_in": 0,
+      "cited_urls": "",
+      "linked_in": 0,
+      "hq": "US (Helply, Inc.)",
+      "scan": {
+        "domain": "helply.com",
+        "scanned_at": "2026-12-08T17:09:51Z",
+        "browser_home": "200",
+        "oai_searchbot_home": "200",
+        "gptbot_home": "200",
+        "claudebot_home": "200",
+        "final_host": "helply.com",
+        "home_words_no_js": 4013,
+        "words_source": "oai_searchbot",
+        "hq_hint_de_at": "",
+        "robots_status": "200",
+        "robots_gptbot": "",
+        "robots_oai_searchbot": "",
+        "robots_claudebot": "",
+        "llms_txt": "YES",
+        "sitemap_status": "YES",
+        "sitemap_urls": 419,
+        "vs_pages_count": 70,
+        "vs_examples": "https://helply.com/compare/zendesk https://helply.com/compare/intercom https://helply.com/compare/pylon",
+        "sitemap_children_total": 0,
+        "sitemap_children_scanned": 0,
+        "sitemap_partial": "no",
+        "sitemap_tried": "/sitemap.xml:200",
+        "scan_seconds": 1.2
+      }
+    },
+    {
+      "company": "Tidio",
+      "domain": "tidio.com",
+      "mentioned_in": 0,
+      "mentioned_qids": "",
+      "named_first": 0,
+      "named_first_qids": "",
+      "cited_in": 0,
+      "cited_urls": "",
+      "linked_in": 0,
+      "hq": "San Francisco CA, US (Tidio LLC; Tidio Poland in the group)",
+      "scan": {
+        "domain": "tidio.com",
+        "scanned_at": "2026-12-08T17:09:52Z",
+        "browser_home": "200",
+        "oai_searchbot_home": "200",
+        "gptbot_home": "200",
+        "claudebot_home": "200",
+        "final_host": "www.tidio.com",
+        "home_words_no_js": 1875,
+        "words_source": "oai_searchbot",
+        "hq_hint_de_at": "",
+        "robots_status": "200",
+        "robots_gptbot": "",
+        "robots_oai_searchbot": "",
+        "robots_claudebot": "",
+        "llms_txt": "YES",
+        "sitemap_status": "YES(index)",
+        "sitemap_urls": 940,
+        "vs_pages_count": 41,
+        "vs_examples": "https://www.tidio.com/de/vs/gorgias/ https://www.tidio.com/de/vs/intercom/ https://www.tidio.com/de/vs/live-chat/",
+        "sitemap_children_total": 4,
+        "sitemap_children_scanned": 4,
+        "sitemap_partial": "no",
+        "sitemap_tried": "/sitemap/sitemap.xml:200",
+        "scan_seconds": 2.3
+      }
+    }
+  ],
+  "other_brands_named": [
+    [
+      "Zammad",
+      2
+    ],
+    [
+      "Thena",
+      1
+    ],
+    [
+      "ClearFeed",
+      1
+    ],
+    [
+      "FreeScout",
+      1
+    ],
+    [
+      "Tiledesk",
+      1
+    ],
+    [
+      "LiveAgent",
+      1
+    ],
+    [
+      "Helmdesk",
+      1
+    ],
+    [
+      "HelpWell",
+      1
+    ],
+    [
+      "Zoho Desk",
+      1
+    ],
+    [
+      "HappyFox",
+      1
+    ],
+    [
+      "Deskpro",
+      1
+    ],
+    [
+      "Trakdesk",
+      1
+    ],
+    [
+      "Loop Returns",
+      1
+    ],
+    [
+      "Synctrack Returns",
+      1
+    ],
+    [
+      "Salesforce Service Cloud",
+      1
+    ],
+    [
+      "Hesk Cloud",
+      1
+    ],
+    [
+      "Jira Service Management",
+      1
+    ],
+    [
+      "Userback",
+      1
+    ],
+    [
+      "UXFix",
+      1
+    ],
+    [
+      "BugTrap",
+      1
+    ]
+  ],
+  "third_party_domains_cited": [
+    [
+      "help.zoho.com",
+      2
+    ],
+    [
+      "support.freshdesk.com",
+      2
+    ],
+    [
+      "makesuccessonline.com",
+      1
+    ],
+    [
+      "appsgit.com",
+      1
+    ],
+    [
+      "fossforthat.com",
+      1
+    ],
+    [
+      "repoly.dev",
+      1
+    ],
+    [
+      "b2breviewlab.com",
+      1
+    ],
+    [
+      "liveagent.com",
+      1
+    ],
+    [
+      "helmdesk.dev",
+      1
+    ],
+    [
+      "helpwell.ai",
+      1
+    ],
+    [
+      "zoho.com",
+      1
+    ],
+    [
+      "deskpro.com",
+      1
+    ],
+    [
+      "support.trakdesk.com",
+      1
+    ],
+    [
+      "support.happyfox.com",
+      1
+    ],
+    [
+      "keeping.com",
+      1
+    ],
+    [
+      "complianceposture.com",
+      1
+    ],
+    [
+      "complysaas.com",
+      1
+    ],
+    [
+      "hhs.gov",
+      1
+    ],
+    [
+      "help-desk.reviews",
+      1
+    ],
+    [
+      "replyful.com",
+      1
+    ],
+    [
+      "hesk.com",
+      1
+    ],
+    [
+      "europeinstead.com",
+      1
+    ],
+    [
+      "muro.chat",
+      1
+    ],
+    [
+      "tech-from-europe.eu",
+      1
+    ],
+    [
+      "eur-lex.europa.eu",
+      1
+    ],
+    [
+      "commission.europa.eu",
+      1
+    ],
+    [
+      "legislation.gov.uk",
+      1
+    ],
+    [
+      "userback.io",
+      1
+    ],
+    [
+      "uxfix.io",
+      1
+    ],
+    [
+      "bugtrap.app",
+      1
+    ]
+  ]
+}
