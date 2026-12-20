@@ -1,0 +1,67 @@
+domain,window_from,window_to,bot,role,hits,unique_paths,errors,note
+finishviomusic.com,2026-12-20T00:17:19Z,2026-12-20T18:39:00Z,GoogleOther,training,149,119,0,pre-audit launch day
+finishviomusic.com,2026-12-20T00:17:19Z,2026-12-20T18:39:00Z,Meta-ExternalAgent,training,125,120,0,pre-audit launch day
+finishviomusic.com,2026-12-20T00:17:19Z,2026-12-20T18:39:00Z,GPTBot,training,121,120,0,pre-audit launch day
+finishviomusic.com,2026-12-20T00:17:19Z,2026-12-20T18:39:00Z,Googlebot,search,81,60,0,pre-audit launch day
+finishviomusic.com,2026-12-20T00:17:19Z,2026-12-20T18:39:00Z,OAI-SearchBot,index,11,8,0,pre-audit launch day
+finishviomusic.com,2026-12-20T00:17:19Z,2026-12-20T18:39:00Z,PerplexityBot,index,4,4,0,pre-audit launch day
+finishviomusic.com,2026-12-20T00:17:19Z,2026-12-20T18:39:00Z,bingbot,search,4,3,0,pre-audit launch day
+finishviomusic.com,2026-12-20T00:17:19Z,2026-12-20T18:39:00Z,meta-webindexer,index,4,4,0,pre-audit launch day
+finishviomusic.com,2026-12-20T00:17:19Z,2026-12-20T18:39:00Z,facebookexternalhit,search,2,1,0,pre-audit launch day
+finishviomusic.com,2026-12-20T00:17:19Z,2026-12-20T18:39:00Z,ClaudeBot,training,1,1,0,pre-audit launch day
+mashvio.com,2026-11-05T13:22:45Z,2026-12-20T19:11:50Z,meta-webindexer,index,8425,2628,0,46 days
+mashvio.com,2026-11-05T13:22:45Z,2026-12-20T19:11:50Z,OAI-SearchBot,index,1026,863,0,46 days
+mashvio.com,2026-11-05T13:22:45Z,2026-12-20T19:11:50Z,ChatGPT-User,asked,371,34,0,46 days
+mashvio.com,2026-11-05T13:22:45Z,2026-12-20T19:11:50Z,Googlebot,search,341,87,0,46 days
+mashvio.com,2026-11-05T13:22:45Z,2026-12-20T19:11:50Z,Amazonbot,training,289,169,0,46 days
+mashvio.com,2026-11-05T13:22:45Z,2026-12-20T19:11:50Z,ClaudeBot,training,212,184,0,46 days
+mashvio.com,2026-11-05T13:22:45Z,2026-12-20T19:11:50Z,bingbot,search,205,65,0,46 days
+mashvio.com,2026-11-05T13:22:45Z,2026-12-20T19:11:50Z,GPTBot,training,194,169,0,46 days
+mashvio.com,2026-11-05T13:22:45Z,2026-12-20T19:11:50Z,Meta-ExternalAgent,training,183,177,0,46 days
+mashvio.com,2026-11-05T13:22:45Z,2026-12-20T19:11:50Z,facebookexternalhit,search,101,6,0,46 days
+mashvio.com,2026-11-05T13:22:45Z,2026-12-20T19:11:50Z,GoogleOther,training,75,71,0,46 days
+mashvio.com,2026-11-05T13:22:45Z,2026-12-20T19:11:50Z,PerplexityBot,index,40,13,0,46 days
+mashvio.com,2026-11-05T13:22:45Z,2026-12-20T19:11:50Z,Applebot,search,27,15,0,46 days
+mashvio.com,2026-11-05T13:22:45Z,2026-12-20T19:11:50Z,CCBot,training,11,11,0,46 days
+mashvio.com,2026-11-05T13:22:45Z,2026-12-20T19:11:50Z,DuckAssistBot,asked,4,2,0,46 days
+mashvio.com,2026-11-05T13:22:45Z,2026-12-20T19:11:50Z,Claude-SearchBot,index,1,1,0,46 days
+mashvio.com,2026-11-05T13:22:45Z,2026-12-20T19:11:50Z,Claude-User,asked,1,1,0,46 days
+mashvio.com,2026-11-05T13:22:45Z,2026-12-20T19:11:50Z,Perplexity-User,asked,1,1,0,46 days
+singingads.com,2026-10-17,2026-12-20,Googlebot,search,1715,329,0,top 12 verified named bots
+singingads.com,2026-10-17,2026-12-20,Amazonbot,training,1560,312,0,top 12 verified named bots
+singingads.com,2026-10-17,2026-12-20,Bytespider,training,1321,302,0,top 12 verified named bots
+singingads.com,2026-10-17,2026-12-20,ClaudeBot,training,1307,364,0,top 12 verified named bots
+singingads.com,2026-10-17,2026-12-20,OAI-SearchBot,index,1071,278,0,top 12 verified named bots
+singingads.com,2026-10-17,2026-12-20,ChatGPT-User,asked,979,85,0,top 12 verified named bots
+singingads.com,2026-10-17,2026-12-20,PerplexityBot,index,878,306,0,top 12 verified named bots
+singingads.com,2026-10-17,2026-12-20,Bingbot,search,731,325,0,top 12 verified named bots
+singingads.com,2026-10-17,2026-12-20,GPTBot,training,618,373,0,top 12 verified named bots
+singingads.com,2026-10-17,2026-12-20,Meta-ExternalAgent,training,560,348,0,top 12 verified named bots
+singingads.com,2026-10-17,2026-12-20,YandexBot,search,537,260,0,top 12 verified named bots
+singingads.com,2026-10-17,2026-12-20,Applebot,search,512,342,0,top 12 verified named bots
+singingads.com,2026-10-17,2026-12-20,fake:* (22 labels),fake,9157,,0,spoofed AI/search UA strings
+singingads.com,2026-10-17,2026-12-20,other (2 labels),other,32069,,0,unclassified bot traffic
+citedcv.com,2026-10-08,2026-12-20,other-bot,other,22528,535,28,74 days
+citedcv.com,2026-10-08,2026-12-20,SemrushBot,seo,6227,538,30,74 days
+citedcv.com,2026-10-08,2026-12-20,PerplexityBot,index,3869,516,1,74 days
+citedcv.com,2026-10-08,2026-12-20,OAI-SearchBot,index,3656,391,1,74 days
+citedcv.com,2026-10-08,2026-12-20,Googlebot,search,2897,517,2,74 days
+citedcv.com,2026-10-08,2026-12-20,Amazonbot,training,2235,498,0,74 days
+citedcv.com,2026-10-08,2026-12-20,ChatGPT-User,asked,2218,118,0,74 days
+citedcv.com,2026-10-08,2026-12-20,YandexBot,search,1470,461,0,74 days
+citedcv.com,2026-10-08,2026-12-20,ClaudeBot,training,1248,516,0,74 days
+citedcv.com,2026-10-08,2026-12-20,Bingbot,search,1103,483,9,74 days
+citedcv.com,2026-10-08,2026-12-20,meta-externalagent,training,498,478,0,74 days
+citedcv.com,2026-10-08,2026-12-20,Applebot,search,493,472,0,74 days
+citedcv.com,2026-10-08,2026-12-20,GPTBot,training,436,304,0,74 days
+citedcv.com,2026-10-08,2026-12-20,link-preview,preview,361,21,0,74 days
+citedcv.com,2026-10-08,2026-12-20,GoogleOther,training,326,267,0,74 days
+citedcv.com,2026-10-08,2026-12-20,DuckDuckBot,search,123,21,0,74 days
+citedcv.com,2026-10-08,2026-12-20,Claude-User,asked,121,10,1,74 days
+citedcv.com,2026-10-08,2026-12-20,Baiduspider,search,92,85,1,74 days
+citedcv.com,2026-10-08,2026-12-20,DuckAssistBot,asked,76,21,0,74 days
+citedcv.com,2026-10-08,2026-12-20,Bytespider,training,10,6,0,74 days
+citedcv.com,2026-10-08,2026-12-20,YouBot,index,5,2,0,74 days
+citedcv.com,2026-10-08,2026-12-20,cohere-ai,training,1,1,0,74 days
+citedcv.com,2026-10-08,2026-12-20,Claude-SearchBot,index,1,1,1,74 days
+citedcv.com,2026-10-08,2026-12-20,CCBot,training,1,1,0,74 days

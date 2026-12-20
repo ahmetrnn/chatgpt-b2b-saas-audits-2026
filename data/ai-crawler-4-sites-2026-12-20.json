@@ -1,0 +1,557 @@
+{
+  "dataset": "ai-crawler-4-sites-2026-12-20",
+  "publisher": "Wren GEO (Rnify Limited, UK)",
+  "url": "https://wrengeo.com/research/ai-crawler-4-sites-2026",
+  "extracted_at": "2026-12-20T19:13:00Z",
+  "disclosure": "All four domains are owned and operated by Rnify Limited (the team behind Wren GEO). This is transparent first-party server log data, not an independent customer study.",
+  "privacy_note": "Aggregate counts only. No IP addresses, user emails, order IDs, session cookies or user-level records are included.",
+  "totals": {
+    "domains": 4,
+    "total_logged_bot_hits": 115711,
+    "markdown_twin_hits_across_sites_with_md": 559,
+    "spoofed_fake_ua_hits_detected_on_singingads": 9157
+  },
+  "sites": [
+    {
+      "domain": "finishviomusic.com",
+      "product": "Finishvio Music",
+      "category": "In-browser loop extender and track finisher",
+      "window_utc": {
+        "from": "2026-12-20T00:17:19Z",
+        "to": "2026-12-20T18:39:00Z"
+      },
+      "days_note": "Launch day (~18.4 hours, pre-audit cutoff)",
+      "total_bot_hits": 502,
+      "path_types": {
+        "html_or_other": 290,
+        "markdown_twin": 182,
+        "robots_txt": 23,
+        "sitemap_xml": 5,
+        "llms_txt": 1,
+        "llms_full_txt": 1
+      },
+      "bots": [
+        {
+          "bot": "GoogleOther",
+          "role": "training",
+          "hits": 149,
+          "unique_paths": 119,
+          "errors": 0
+        },
+        {
+          "bot": "Meta-ExternalAgent",
+          "role": "training",
+          "hits": 125,
+          "unique_paths": 120,
+          "errors": 0
+        },
+        {
+          "bot": "GPTBot",
+          "role": "training",
+          "hits": 121,
+          "unique_paths": 120,
+          "errors": 0
+        },
+        {
+          "bot": "Googlebot",
+          "role": "search",
+          "hits": 81,
+          "unique_paths": 60,
+          "errors": 0
+        },
+        {
+          "bot": "OAI-SearchBot",
+          "role": "index",
+          "hits": 11,
+          "unique_paths": 8,
+          "errors": 0
+        },
+        {
+          "bot": "PerplexityBot",
+          "role": "index",
+          "hits": 4,
+          "unique_paths": 4,
+          "errors": 0
+        },
+        {
+          "bot": "bingbot",
+          "role": "search",
+          "hits": 4,
+          "unique_paths": 3,
+          "errors": 0
+        },
+        {
+          "bot": "meta-webindexer",
+          "role": "index",
+          "hits": 4,
+          "unique_paths": 4,
+          "errors": 0
+        },
+        {
+          "bot": "facebookexternalhit",
+          "role": "search",
+          "hits": 2,
+          "unique_paths": 1,
+          "errors": 0
+        },
+        {
+          "bot": "ClaudeBot",
+          "role": "training",
+          "hits": 1,
+          "unique_paths": 1,
+          "errors": 0
+        }
+      ]
+    },
+    {
+      "domain": "mashvio.com",
+      "product": "Mashvio",
+      "category": "Audio mashup web app",
+      "window_utc": {
+        "from": "2026-11-05T13:22:45Z",
+        "to": "2026-12-20T19:11:50Z"
+      },
+      "days_note": "46 days",
+      "total_bot_hits": 11507,
+      "path_types": {
+        "html_or_other": 10705,
+        "markdown_twin": 377,
+        "robots_txt": 329,
+        "sitemap_xml": 94,
+        "llms_txt": 2,
+        "llms_full_txt": 0
+      },
+      "bots": [
+        {
+          "bot": "meta-webindexer",
+          "role": "index",
+          "hits": 8425,
+          "unique_paths": 2628,
+          "errors": 0
+        },
+        {
+          "bot": "OAI-SearchBot",
+          "role": "index",
+          "hits": 1026,
+          "unique_paths": 863,
+          "errors": 0
+        },
+        {
+          "bot": "ChatGPT-User",
+          "role": "asked",
+          "hits": 371,
+          "unique_paths": 34,
+          "errors": 0
+        },
+        {
+          "bot": "Googlebot",
+          "role": "search",
+          "hits": 341,
+          "unique_paths": 87,
+          "errors": 0
+        },
+        {
+          "bot": "Amazonbot",
+          "role": "training",
+          "hits": 289,
+          "unique_paths": 169,
+          "errors": 0
+        },
+        {
+          "bot": "ClaudeBot",
+          "role": "training",
+          "hits": 212,
+          "unique_paths": 184,
+          "errors": 0
+        },
+        {
+          "bot": "bingbot",
+          "role": "search",
+          "hits": 205,
+          "unique_paths": 65,
+          "errors": 0
+        },
+        {
+          "bot": "GPTBot",
+          "role": "training",
+          "hits": 194,
+          "unique_paths": 169,
+          "errors": 0
+        },
+        {
+          "bot": "Meta-ExternalAgent",
+          "role": "training",
+          "hits": 183,
+          "unique_paths": 177,
+          "errors": 0
+        },
+        {
+          "bot": "facebookexternalhit",
+          "role": "search",
+          "hits": 101,
+          "unique_paths": 6,
+          "errors": 0
+        },
+        {
+          "bot": "GoogleOther",
+          "role": "training",
+          "hits": 75,
+          "unique_paths": 71,
+          "errors": 0
+        },
+        {
+          "bot": "PerplexityBot",
+          "role": "index",
+          "hits": 40,
+          "unique_paths": 13,
+          "errors": 0
+        },
+        {
+          "bot": "Applebot",
+          "role": "search",
+          "hits": 27,
+          "unique_paths": 15,
+          "errors": 0
+        },
+        {
+          "bot": "CCBot",
+          "role": "training",
+          "hits": 11,
+          "unique_paths": 11,
+          "errors": 0
+        },
+        {
+          "bot": "DuckAssistBot",
+          "role": "asked",
+          "hits": 4,
+          "unique_paths": 2,
+          "errors": 0
+        },
+        {
+          "bot": "Claude-SearchBot",
+          "role": "index",
+          "hits": 1,
+          "unique_paths": 1,
+          "errors": 0
+        },
+        {
+          "bot": "Claude-User",
+          "role": "asked",
+          "hits": 1,
+          "unique_paths": 1,
+          "errors": 0
+        },
+        {
+          "bot": "Perplexity-User",
+          "role": "asked",
+          "hits": 1,
+          "unique_paths": 1,
+          "errors": 0
+        }
+      ]
+    },
+    {
+      "domain": "singingads.com",
+      "product": "SingingAds",
+      "category": "AI singing video ad maker",
+      "window_utc": {
+        "from": "2026-10-17",
+        "to": "2026-12-20"
+      },
+      "days_note": "65 days (47 distinct bot labels incl. 22 spoofed fake:* UAs and 2 generic other labels)",
+      "total_bot_hits": 53707,
+      "role_totals": {
+        "other": 32069,
+        "fake": 9157,
+        "training": 5714,
+        "search": 3571,
+        "index": 2008,
+        "asked": 1188
+      },
+      "path_types": {
+        "html_or_other": 49319,
+        "markdown_twin": 0,
+        "robots_txt": 3405,
+        "sitemap_xml": 790,
+        "llms_txt": 191,
+        "llms_full_txt": 2
+      },
+      "top_verified_bots": [
+        {
+          "bot": "Googlebot",
+          "role": "search",
+          "hits": 1715,
+          "unique_paths": 329,
+          "errors": 0
+        },
+        {
+          "bot": "Amazonbot",
+          "role": "training",
+          "hits": 1560,
+          "unique_paths": 312,
+          "errors": 0
+        },
+        {
+          "bot": "Bytespider",
+          "role": "training",
+          "hits": 1321,
+          "unique_paths": 302,
+          "errors": 0
+        },
+        {
+          "bot": "ClaudeBot",
+          "role": "training",
+          "hits": 1307,
+          "unique_paths": 364,
+          "errors": 0
+        },
+        {
+          "bot": "OAI-SearchBot",
+          "role": "index",
+          "hits": 1071,
+          "unique_paths": 278,
+          "errors": 0
+        },
+        {
+          "bot": "ChatGPT-User",
+          "role": "asked",
+          "hits": 979,
+          "unique_paths": 85,
+          "errors": 0
+        },
+        {
+          "bot": "PerplexityBot",
+          "role": "index",
+          "hits": 878,
+          "unique_paths": 306,
+          "errors": 0
+        },
+        {
+          "bot": "Bingbot",
+          "role": "search",
+          "hits": 731,
+          "unique_paths": 325,
+          "errors": 0
+        },
+        {
+          "bot": "GPTBot",
+          "role": "training",
+          "hits": 618,
+          "unique_paths": 373,
+          "errors": 0
+        },
+        {
+          "bot": "Meta-ExternalAgent",
+          "role": "training",
+          "hits": 560,
+          "unique_paths": 348,
+          "errors": 0
+        },
+        {
+          "bot": "YandexBot",
+          "role": "search",
+          "hits": 537,
+          "unique_paths": 260,
+          "errors": 0
+        },
+        {
+          "bot": "Applebot",
+          "role": "search",
+          "hits": 512,
+          "unique_paths": 342,
+          "errors": 0
+        }
+      ]
+    },
+    {
+      "domain": "citedcv.com",
+      "product": "CitedCV",
+      "category": "Source-grounded CV builder",
+      "window_utc": {
+        "from": "2026-10-08",
+        "to": "2026-12-20"
+      },
+      "days_note": "74 days (74 HTTP error responses across 49,995 bot hits = 0.15%)",
+      "total_bot_hits": 49995,
+      "total_errors": 74,
+      "path_types": {
+        "html_or_other": 45534,
+        "markdown_twin": 0,
+        "robots_txt": 3932,
+        "sitemap_xml": 500,
+        "llms_txt": 22,
+        "llms_full_txt": 7
+      },
+      "bots": [
+        {
+          "bot": "other-bot",
+          "role": "other",
+          "hits": 22528,
+          "unique_paths": 535,
+          "errors": 28
+        },
+        {
+          "bot": "SemrushBot",
+          "role": "seo",
+          "hits": 6227,
+          "unique_paths": 538,
+          "errors": 30
+        },
+        {
+          "bot": "PerplexityBot",
+          "role": "index",
+          "hits": 3869,
+          "unique_paths": 516,
+          "errors": 1
+        },
+        {
+          "bot": "OAI-SearchBot",
+          "role": "index",
+          "hits": 3656,
+          "unique_paths": 391,
+          "errors": 1
+        },
+        {
+          "bot": "Googlebot",
+          "role": "search",
+          "hits": 2897,
+          "unique_paths": 517,
+          "errors": 2
+        },
+        {
+          "bot": "Amazonbot",
+          "role": "training",
+          "hits": 2235,
+          "unique_paths": 498,
+          "errors": 0
+        },
+        {
+          "bot": "ChatGPT-User",
+          "role": "asked",
+          "hits": 2218,
+          "unique_paths": 118,
+          "errors": 0
+        },
+        {
+          "bot": "YandexBot",
+          "role": "search",
+          "hits": 1470,
+          "unique_paths": 461,
+          "errors": 0
+        },
+        {
+          "bot": "ClaudeBot",
+          "role": "training",
+          "hits": 1248,
+          "unique_paths": 516,
+          "errors": 0
+        },
+        {
+          "bot": "Bingbot",
+          "role": "search",
+          "hits": 1103,
+          "unique_paths": 483,
+          "errors": 9
+        },
+        {
+          "bot": "meta-externalagent",
+          "role": "training",
+          "hits": 498,
+          "unique_paths": 478,
+          "errors": 0
+        },
+        {
+          "bot": "Applebot",
+          "role": "search",
+          "hits": 493,
+          "unique_paths": 472,
+          "errors": 0
+        },
+        {
+          "bot": "GPTBot",
+          "role": "training",
+          "hits": 436,
+          "unique_paths": 304,
+          "errors": 0
+        },
+        {
+          "bot": "link-preview",
+          "role": "preview",
+          "hits": 361,
+          "unique_paths": 21,
+          "errors": 0
+        },
+        {
+          "bot": "GoogleOther",
+          "role": "training",
+          "hits": 326,
+          "unique_paths": 267,
+          "errors": 0
+        },
+        {
+          "bot": "DuckDuckBot",
+          "role": "search",
+          "hits": 123,
+          "unique_paths": 21,
+          "errors": 0
+        },
+        {
+          "bot": "Claude-User",
+          "role": "asked",
+          "hits": 121,
+          "unique_paths": 10,
+          "errors": 1
+        },
+        {
+          "bot": "Baiduspider",
+          "role": "search",
+          "hits": 92,
+          "unique_paths": 85,
+          "errors": 1
+        },
+        {
+          "bot": "DuckAssistBot",
+          "role": "asked",
+          "hits": 76,
+          "unique_paths": 21,
+          "errors": 0
+        },
+        {
+          "bot": "Bytespider",
+          "role": "training",
+          "hits": 10,
+          "unique_paths": 6,
+          "errors": 0
+        },
+        {
+          "bot": "YouBot",
+          "role": "index",
+          "hits": 5,
+          "unique_paths": 2,
+          "errors": 0
+        },
+        {
+          "bot": "cohere-ai",
+          "role": "training",
+          "hits": 1,
+          "unique_paths": 1,
+          "errors": 0
+        },
+        {
+          "bot": "Claude-SearchBot",
+          "role": "index",
+          "hits": 1,
+          "unique_paths": 1,
+          "errors": 1
+        },
+        {
+          "bot": "CCBot",
+          "role": "training",
+          "hits": 1,
+          "unique_paths": 1,
+          "errors": 0
+        }
+      ]
+    }
+  ]
+}

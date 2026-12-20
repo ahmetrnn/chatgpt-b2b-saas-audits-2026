@@ -35,6 +35,16 @@ Every question was run on **8 December 2026** in logged-out `chatgpt.com` with W
 - **Raw Data:** [CSV](data/controlled-geo-experiment-day0-2026-12-08.csv) · [JSON](data/controlled-geo-experiment-day0-2026-12-08.json)
 - **Design:** `2` treatment pages vs `10` untouched losing control queries locked at Day-0 (`0/2` treatment, `0/10` control). Scheduled live re-checks: **Day 14 (`25 Dec 2026`)** and **Day 30 (`10 Jan 2027`)** — wins and misses both appended openly.
 
+### 4. First-Party 4-Site AI Crawler Log Benchmark (`115,711` logged bot hits, `20 Dec 2026`)
+- **Write-up:** [4-Site AI Crawler Benchmark](https://wrengeo.com/research/ai-crawler-4-sites-2026)
+- **Individual cases:** [Finishvio Music](https://wrengeo.com/case-studies/finishvio) · [Mashvio](https://wrengeo.com/case-studies/mashvio) · [SingingAds](https://wrengeo.com/case-studies/singingads) · [CitedCV](https://wrengeo.com/case-studies/citedcv)
+- **Raw Data:** [CSV](data/ai-crawler-4-sites-2026-12-20.csv) · [JSON](data/ai-crawler-4-sites-2026-12-20.json)
+- **Highlights (zero PII, aggregate counts only):**
+  - On Finishvio Music's launch day (`20 Dec 2026`, `18.4h` pre-audit cutoff), `GPTBot`, `Meta-ExternalAgent`, and `GoogleOther` fetched **182 `?format=md` Markdown twins out of 502 total bot hits (`36.3%`)** vs `1` hit on `/llms.txt`.
+  - IP verification on SingingAds (`65 days`, `53,707` logged hits) flagged **9,157 spoofed hits (`17.0%`)** across `22` `fake:*` user-agent labels (`fake:Googlebot`: `1,546`; `fake:OAI-SearchBot`: `442`; `fake:ChatGPT-User`: `440`; `fake:GPTBot`: `435`).
+  - `ChatGPT-User` touched far fewer unique paths than `OAI-SearchBot` across all established sites (`34` vs `863` on Mashvio; `118` vs `391` on CitedCV; `85` vs `278` on SingingAds).
+  - *Disclosure:* All four domains (`finishviomusic.com`, `mashvio.com`, `singingads.com`, `citedcv.com`) are owned and operated by Rnify Limited (the team behind Wren GEO). This is transparent first-party server log data, not an independent customer study.
+
 ---
 
 ## Free Tools & Methodology
